@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T08:59:49.246Z",
+  "updatedAt": "2026-11-29T09:53:59.511Z",
   "daily": [
     {
       "id": "daily-2026-11-29",
@@ -723,6 +723,14 @@
     }
   ],
   "weekly": [
+    {
+      "id": "weekly-2026-W48",
+      "type": "weekly",
+      "date": "2026-11-29",
+      "title": "Weekly Current Affairs — Week 48, 2026",
+      "path": "content/weekly/2026-W48.json",
+      "questionCount": 100
+    },
     {
       "id": "weekly-2026-W47",
       "type": "weekly",
