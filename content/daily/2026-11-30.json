@@ -1,0 +1,788 @@
+{
+  "id": "daily-2026-11-30",
+  "type": "daily",
+  "date": "2026-11-30",
+  "title": "Current Affairs — 30 Nov 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-11-30-q1",
+      "question": "A retired Enforcement Directorate (ED) officer, B.A. Naik, was recently sentenced to four years rigorous imprisonment in a 2012 bribery case. He was posted at which ED office at the time of the alleged incident?",
+      "options": [
+        "Kozhikode",
+        "Mumbai",
+        "Bengaluru",
+        "Chennai"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "Retired Enforcement Directorate (ED) officer B.A. Naik was sentenced to four years rigorous imprisonment in a 2012 bribery case. At the time of the alleged incident, he was posted at the ED’s Kozhikode sub-zonal office.",
+      "background": "The case involved Mr. Naik allegedly demanding a bribe of ₹2 lakh from a Malappuram-based man in exchange for returning ₹10 lakh seized from his house and closing a case related to alleged possession of unaccounted money.",
+      "examRelevance": "B.A. Naik, retired ED officer, sentenced to 4 years RI for bribery, was posted at Kozhikode.",
+      "tags": [
+        "ED",
+        "Bribery",
+        "Kozhikode",
+        "B.A. Naik"
+      ],
+      "source": {
+        "title": "Retired ED officer gets 4 years RI in 2012 bribery case in Keralam",
+        "url": "https://www.thehindu.com/news/national/kerala/retired-ed-officer-gets-4-years-ri-in-2012-bribery-case-in-keralam/article71760591.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q2",
+      "question": "A benami banking racket amounting to ₹8.55 crore was recently unearthed in which district of Telangana?",
+      "options": [
+        "Warangal",
+        "Nizamabad",
+        "Adilabad",
+        "Karimnagar"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "A benami banking racket, involving the siphoning off of ₹8.55 crore by opening accounts in the names of workers, was recently unearthed in Telangana’s Adilabad district.",
+      "background": "The main accused in the case has been sent to judicial custody, while his brother, an accomplice, is currently on the run. The duo had allegedly siphoned off the amount in the name of their daily-wage workers.",
+      "examRelevance": "₹8.55 crore benami banking racket unearthed in Adilabad, Telangana.",
+      "tags": [
+        "Benami Racket",
+        "Banking Fraud",
+        "Telangana",
+        "Adilabad"
+      ],
+      "source": {
+        "title": "₹8.55-crore benami banking racket unearthed in Telangana’s Adilabad; accounts opened on workers’ names",
+        "url": "https://www.thehindu.com/news/national/telangana/855-crore-benami-banking-racket-unearthed-in-telanganas-adilabad-accounts-opened-on-workers-names/article71760223.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q3",
+      "question": "How much ex gratia was announced by Prime Minister Narendra Modi for the kin of the deceased in the recent bus-dumper collision in Satna, Madhya Pradesh, which killed 26 people?",
+      "options": [
+        "₹1 lakh",
+        "₹2 lakh",
+        "₹3 lakh",
+        "₹5 lakh"
+      ],
+      "answerIndex": 1,
+      "category": "Miscellaneous",
+      "explanation": "Prime Minister Narendra Modi announced an ex gratia of ₹2 lakh each for the kin of the deceased and ₹50,000 each for the injured in the recent bus-dumper collision in Satna, Madhya Pradesh, which resulted in 26 fatalities and 12 injuries.",
+      "background": "The accident occurred when a dumper overturned onto a bus after a collision. Such ex gratia payments are typically provided by the Prime Minister's National Relief Fund (PMNRF) in cases of major accidents and natural calamities.",
+      "examRelevance": "PM Modi announced ₹2 lakh ex gratia for Satna bus crash deceased kin.",
+      "tags": [
+        "Satna",
+        "Madhya Pradesh",
+        "Bus Accident",
+        "Ex Gratia",
+        "PMNRF"
+      ],
+      "source": {
+        "title": "26 killed, 12 injured as dumper overturns onto bus after collision in MP's Satna",
+        "url": "https://www.thehindu.com/news/national/madhya-pradesh/many-killed-several-injured-as-dumper-overturns-onto-bus-after-collision-in-mps-satna/article71760284.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q4",
+      "question": "The 'kumbabhishekam' ceremony was recently held at which famous temple in Tamil Nadu?",
+      "options": [
+        "Kancheepuram Subramaniyaswamy Temple",
+        "Ramanathaswamy Temple, Rameswaram",
+        "Meenakshi Amman Temple, Madurai",
+        "Brihadeeswarar Temple, Thanjavur"
+      ],
+      "answerIndex": 0,
+      "category": "Art & Culture",
+      "explanation": "The 'kumbabhishekam' (consecration ceremony) was recently held at the Kancheepuram Subramaniyaswamy Temple in Tamil Nadu.",
+      "background": "Kumbabhishekam is a Hindu temple ritual that is believed to energize and sanctify the temple. It is usually performed once every 12 years to renew the spiritual power of the temple.",
+      "examRelevance": "Kumbabhishekam held at Kancheepuram Subramaniyaswamy Temple.",
+      "tags": [
+        "Kumbabhishekam",
+        "Kancheepuram",
+        "Subramaniyaswamy Temple",
+        "Tamil Nadu",
+        "Hindu Temples"
+      ],
+      "source": {
+        "title": "Kancheepuram Subramaniyaswamy Temple kumbabhishekam held",
+        "url": "https://www.thehindu.com/news/cities/chennai/kancheepuram-subramaniyaswamy-temple-kumbabhishekam-held/article71758344.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q5",
+      "question": "According to the latest draft electoral roll, what is the total number of voters in Sikkim?",
+      "options": [
+        "4,50,000",
+        "3,85,123",
+        "4,23,481",
+        "5,10,245"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "According to the latest draft electoral roll published by the CEO, Sikkim has a total of 4,23,481 voters. Of these, 2,15,131 (50.80%) are male, 2,08,346 (49.20%) are female, and four belong to the third gender.",
+      "background": "The electoral roll is a crucial document for conducting elections, listing all eligible voters in a constituency. Draft rolls are published for public review and claims/objections before the final roll is released.",
+      "examRelevance": "Sikkim's latest draft electoral roll lists 4,23,481 voters.",
+      "tags": [
+        "Sikkim",
+        "Electoral Roll",
+        "Voters",
+        "Election Commission"
+      ],
+      "source": {
+        "title": "Sikkim has 4.23 lakh voters in latest draft electoral roll",
+        "url": "https://www.thehindu.com/news/national/sikkim/sikkim-has-423-lakh-voters-in-latest-draft-electoral-roll/article71760495.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q6",
+      "question": "Indian Grandmaster D. Gukesh recently suffered his first defeat in which prestigious chess tournament?",
+      "options": [
+        "Grand Chess Tour",
+        "World Cup",
+        "World Championship",
+        "Candidates Tournament"
+      ],
+      "answerIndex": 2,
+      "category": "Sports",
+      "explanation": "Indian Grandmaster D. Gukesh recently suffered his first defeat in the World Championship. He acknowledged that spending considerable time in the opening contributed to his difficulties.",
+      "background": "D. Gukesh is one of India's most promising young chess players, having achieved the Grandmaster title at a young age. His participation in the World Championship marks a significant milestone in his career.",
+      "examRelevance": "D. Gukesh suffered his first defeat in the World Championship.",
+      "tags": [
+        "Chess",
+        "D. Gukesh",
+        "World Championship",
+        "Grandmaster"
+      ],
+      "source": {
+        "title": "Missed the rook endgame: Gukesh after first defeat in World Championship",
+        "url": "https://www.thehindu.com/sport/missed-the-rook-endgame-gukesh-after-first-defeat-in-world-championship/article71760303.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q7",
+      "question": "The Maharashtra government is planning to divert treated wastewater from Mumbai's sewage to power which type of facilities, aiming to treat 350 million litres daily?",
+      "options": [
+        "Chemical plants",
+        "Automobile manufacturing units",
+        "Textile factories",
+        "Data centres"
+      ],
+      "answerIndex": 3,
+      "category": "Science & Tech",
+      "explanation": "The Maharashtra government plans to treat 350 million litres of wastewater every day from Mumbai's sewage and divert it to data centres. This initiative aims to provide power to the growing data centre boom in the state, instead of using drinking water.",
+      "background": "This innovative approach addresses both water management and energy needs. Data centres require significant amounts of water for cooling, and using treated wastewater offers a sustainable alternative to potable water.",
+      "examRelevance": "Maharashtra plans to use Mumbai's treated sewage (350 million litres/day) for data centres.",
+      "tags": [
+        "Maharashtra",
+        "Mumbai",
+        "Wastewater Treatment",
+        "Data Centres",
+        "Sustainable Energy"
+      ],
+      "source": {
+        "title": "Mumbai's sewage could power MH's data centre boom",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/mumbais-sewage-could-power-maharashtras-data-centre-boom-govt-plans-to-treat-350-million-litres-wastewater-every-day-and-divert-it-to-facilities-instead-of-using-drinking-water/articleshow/136288916.cms"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q8",
+      "question": "Union Minister Shobha Karandlaje recently highlighted the population growth in India to justify the need for delimitation. What was the approximate population cited when the Lok Sabha seats were fixed at 543?",
+      "options": [
+        "54 crore",
+        "40 crore",
+        "75 crore",
+        "100 crore"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "Union Minister Shobha Karandlaje stated that the 543 Lok Sabha seats were fixed when India's population was approximately 54 crore. She emphasized the need for delimitation now that the population has grown to 140 crore.",
+      "background": "Delimitation is the act of redrawing boundaries of Lok Sabha and State Assembly constituencies to represent changes in population. The current freeze on delimitation based on the 1971 Census has been a subject of debate, especially with proposals for women's reservation and an increase in Lok Sabha seats.",
+      "examRelevance": "Lok Sabha seats (543) were fixed when India's population was approximately 54 crore.",
+      "tags": [
+        "Delimitation",
+        "Lok Sabha",
+        "Population",
+        "Shobha Karandlaje",
+        "Indian Parliament"
+      ],
+      "source": {
+        "title": "Union Minister on delimitation: ‘543 seats was for 54 crore population; now we are 140 crore’",
+        "url": "https://www.thehindu.com/news/national/karnataka/shobha-karandlaje-seeks-to-allay-fears-on-delimitation-womens-reservation/article71758295.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q9",
+      "question": "Recent military strikes in Myanmar reportedly killed dozens of people in which two states?",
+      "options": [
+        "Shan and Mon States",
+        "Sagaing and Kachin States",
+        "Magway and Bago States",
+        "Rakhine and Kayah States"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "Airstrikes and artillery fire by the Myanmar military reportedly killed 49 people and wounded more than 90 in rebel-held territory in Rakhine and Kayah States.",
+      "background": "The military strikes occurred a week after the International Court of Justice (ICJ) issued a ruling related to alleged genocide. Myanmar has been experiencing ongoing conflict between the military junta and various ethnic armed organizations and pro-democracy forces.",
+      "examRelevance": "Myanmar military strikes killed dozens in Rakhine and Kayah States.",
+      "tags": [
+        "Myanmar",
+        "Military Strikes",
+        "Rakhine State",
+        "Kayah State",
+        "International Conflict"
+      ],
+      "source": {
+        "title": "Myanmar military strikes kill dozens in Rakhine and Kayah States, residents say",
+        "url": "https://www.thehindu.com/news/international/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say/article71759937.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q10",
+      "question": "The Delimitation Bill 2026 and associated Constitution Amendment Bills propose to freeze delimitation figures until which year?",
+      "options": [
+        "2031",
+        "2061",
+        "2051",
+        "2041"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Centre has introduced three Constitution Amendment Bills, including the Delimitation Bill 2026, which propose to expand Lok Sabha seats, reserve 33% for women, and freeze delimitation figures until 2051.",
+      "background": "Delimitation of constituencies in India is currently based on the 2001 Census, with a freeze on the number of Lok Sabha and Assembly seats until the first Census after 2026. The new bill proposes to extend this freeze to 2051, while also making provisions for women's reservation, which would come into effect after the delimitation exercise.",
+      "examRelevance": "Delimitation figures are proposed to be frozen until 2051 by the Delimitation Bill 2026.",
+      "tags": [
+        "Delimitation Bill",
+        "Women's Reservation",
+        "Lok Sabha",
+        "Constitution Amendment",
+        "Indian Parliament"
+      ],
+      "source": {
+        "title": "Delimitation Bill 2026: Who’s backing the Bill and who isn’t?",
+        "url": "https://www.thehindu.com/news/national/delimitation-bill-2026-who-backs-nda-and-who-does-not-lok-sabha-parliament-bill-update/article71759956.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q11",
+      "question": "Two individuals were recently arrested for attempting to sell tiger teeth near which town in Tamil Nadu?",
+      "options": [
+        "Kalakkad",
+        "Mudumalai",
+        "Sathyamangalam",
+        "Anamalai"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "Two individuals were recently arrested for attempting to sell two tiger teeth near Sathyamangalam in Tamil Nadu. The arrests were made based on a tip-off, and officials raided a private bar in the town to seize the items.",
+      "background": "Sathyamangalam is located close to the Sathyamangalam Tiger Reserve, a protected area in the Western Ghats known for its tiger population. Wildlife trafficking, including parts of endangered animals like tigers, is a serious crime under Indian law.",
+      "examRelevance": "Two arrested for attempting to sell tiger teeth near Sathyamangalam.",
+      "tags": [
+        "Tiger Teeth",
+        "Wildlife Crime",
+        "Sathyamangalam",
+        "Tamil Nadu",
+        "Wildlife Trafficking"
+      ],
+      "source": {
+        "title": "Two arrested for attempting to sell tiger teeth near Sathyamangalam",
+        "url": "https://www.thehindu.com/news/cities/Coimbatore/two-arrested-for-attempting-to-sell-tiger-teeth-near-sathyamangalam/article71760417.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q12",
+      "question": "Which Indian state recently announced plans for a 'Nirmalam-Puthuyuga Suchitwa Keralam' campaign to boost waste management over five years?",
+      "options": [
+        "Tamil Nadu",
+        "Karnataka",
+        "Andhra Pradesh",
+        "Kerala"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "Kerala recently announced plans for a 'Nirmalam-Puthuyuga Suchitwa Keralam' campaign. This five-year initiative aims to implement scientific collection and management of biodegradable and non-biodegradable waste, including a unified authority and a plastic recycling policy.",
+      "background": "The campaign was presented by the Minister in the Assembly, addressing waste management challenges. It seeks to ensure efficient and sustainable waste disposal practices across the state, aligning with broader environmental goals.",
+      "examRelevance": "Kerala plans 'Nirmalam-Puthuyuga Suchitwa Keralam' campaign for waste management.",
+      "tags": [
+        "Kerala",
+        "Waste Management",
+        "Nirmalam-Puthuyuga Suchitwa Keralam",
+        "Environmental Policy",
+        "State Schemes"
+      ],
+      "source": {
+        "title": "Keralam plans unified authority, plastic recycling policy to boost waste management",
+        "url": "https://www.thehindu.com/news/national/kerala/keralam-plans-unified-authority-plastic-recycling-policy-to-boost-waste-management/article71760336.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q13",
+      "question": "Northeast India's first astro tourism observatory has been established in which state?",
+      "options": [
+        "Assam",
+        "Meghalaya",
+        "Nagaland",
+        "Arunachal Pradesh"
+      ],
+      "answerIndex": 3,
+      "category": "Science & Tech",
+      "explanation": "Northeast India's first astro tourism observatory has been established in Anini, Arunachal Pradesh, set against the backdrop of the Matu Waterfall. This initiative aims to promote astro-tourism and introduce visitors to the region's dark skies.",
+      "background": "Astro-tourism focuses on observing celestial objects and astronomical phenomena. Regions with minimal light pollution, like parts of Arunachal Pradesh, are ideal for such observatories, offering unique experiences for tourists and astronomy enthusiasts.",
+      "examRelevance": "Northeast India's first astro tourism observatory is in Anini, Arunachal Pradesh.",
+      "tags": [
+        "Astro Tourism",
+        "Observatory",
+        "Arunachal Pradesh",
+        "Anini",
+        "Northeast India",
+        "Science & Technology"
+      ],
+      "source": {
+        "title": "Northeast India gets its first astro tourism observatory in Arunchal Pradesh",
+        "url": "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q14",
+      "question": "Who recently took charge as the Managing Director (MD) of Hyderabad Metro Rail Ltd.?",
+      "options": [
+        "N.V.S. Reddy",
+        "P. Jagadeesh Kumar",
+        "B. Ajith Reddy",
+        "K. Siva Prasad"
+      ],
+      "answerIndex": 2,
+      "category": "Appointments",
+      "explanation": "B. Ajith Reddy recently took charge as the Managing Director (MD) of Hyderabad Metro Rail Ltd. He previously held key positions, including CEO of the Secunderabad Cantonment Board and Special Secretary to the Chief Minister.",
+      "background": "The Hyderabad Metro Rail project is a large-scale urban mass rapid transit system in Hyderabad, Telangana. The MD oversees the operations, maintenance, and future expansion of the metro network, playing a critical role in urban infrastructure.",
+      "examRelevance": "B. Ajith Reddy appointed MD of Hyderabad Metro Rail Ltd.",
+      "tags": [
+        "Appointments",
+        "Hyderabad Metro Rail",
+        "B. Ajith Reddy",
+        "Metro Rail",
+        "Telangana"
+      ],
+      "source": {
+        "title": "B. Ajith Reddy takes charge as MD of Hyderabad Metro Rail Ltd.",
+        "url": "https://www.thehindu.com/news/cities/Hyderabad/b-ajith-reddy-takes-charge-as-md-of-hyderabad-metro-rail-ltd/article71757550.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q15",
+      "question": "In the ongoing Lakhimpur Kheri violence case, which court recently directed the Uttar Pradesh Government to file a fresh status report on the progress of the trial?",
+      "options": [
+        "National Green Tribunal",
+        "Allahabad High Court",
+        "Supreme Court",
+        "District Court, Lakhimpur Kheri"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Supreme Court recently directed the Uttar Pradesh Government to file a fresh status report on the progress of the trial in the Lakhimpur Kheri violence case. The Bench asked the State to detail the status of both pending trials: the main case arising from the October 2021 violence and the counter case filed by the accused.",
+      "background": "The Lakhimpur Kheri violence, which occurred in October 2021, involved a vehicle allegedly mowing down protesting farmers, leading to multiple deaths and subsequent legal proceedings. The Supreme Court has been monitoring the case to ensure timely justice.",
+      "examRelevance": "Supreme Court directed UP Govt to file status report on Lakhimpur Kheri violence trial.",
+      "tags": [
+        "Lakhimpur Kheri",
+        "Supreme Court",
+        "Uttar Pradesh",
+        "Judicial Oversight",
+        "Violence Case"
+      ],
+      "source": {
+        "title": "Lakhimpur Kheri violence: Supreme Court asks U.P. Government to file fresh status report on progress of trial",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/lakhimpur-kheri-violence-supreme-court-asks-up-government-to-file-fresh-status-report-on-progress-of-trial/article71760124.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q16",
+      "question": "India recently relaxed the sugar stocking limit to how many quintals?",
+      "options": [
+        "5000 quintals",
+        "2000 quintals",
+        "3000 quintals",
+        "4000 quintals"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "India recently relaxed the sugar stocking limit to 4000 quintals. This decision was made by the Ministry of Consumer Affairs, extending the time period for the revised limit.",
+      "background": "Stocking limits are often imposed by governments to manage supply and demand, control prices, and prevent hoarding of essential commodities. Relaxing these limits can provide more flexibility to traders and producers.",
+      "examRelevance": "India relaxed sugar stocking limit to 4000 quintals.",
+      "tags": [
+        "Sugar",
+        "Stocking Limit",
+        "Government Policy",
+        "Economy",
+        "Consumer Affairs"
+      ],
+      "source": {
+        "title": "India relaxes sugar stocking limit to 4000 quintals",
+        "url": "https://economictimes.indiatimes.com/industry/services/retail/ministry-of-consumer-affairs-relaxes-sugar-stocking-limit-to-4000-quintals-extends-time-period/articleshow/136287999.cms"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q17",
+      "question": "What global public health threat, described as rising in conflict zones, needs urgent consideration alongside urgent needs when responding to conflict?",
+      "options": [
+        "Antimicrobial Resistance (AMR)",
+        "Malnutrition",
+        "Mental Health Disorders",
+        "Vector-borne Diseases"
+      ],
+      "answerIndex": 0,
+      "category": "Science & Tech",
+      "explanation": "Antimicrobial resistance (AMR) is a global public health threat that is on the rise and spreading in conflict zones across the world. Experts emphasize that AMR should be a consideration alongside urgent needs when responding to conflict.",
+      "background": "Conflict zones often face challenges like damaged healthcare infrastructure, limited access to clean water, and overuse or misuse of antibiotics, all of which contribute to the proliferation of drug-resistant infections. Addressing AMR in these contexts is crucial to prevent further health crises.",
+      "examRelevance": "Antimicrobial Resistance (AMR) is a rising global public health threat in conflict zones.",
+      "tags": [
+        "AMR",
+        "Antimicrobial Resistance",
+        "Conflict Zones",
+        "Public Health",
+        "Global Threat",
+        "Health"
+      ],
+      "source": {
+        "title": "While responding to conflict, AMR should be a consideration alongside urgent needs: Himanshu M.",
+        "url": "https://www.thehindu.com/sci-tech/health/while-responding-to-conflictamr-should-be-a-consideration-alongside-urgent-needs-himanshu-m/article71749999.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q18",
+      "question": "Marco Jansen, a cricketer from South Africa, recently announced his retirement from which popular T20 league?",
+      "options": [
+        "Caribbean Premier League",
+        "Big Bash League",
+        "Indian Premier League",
+        "Pakistan Super League"
+      ],
+      "answerIndex": 2,
+      "category": "Sports",
+      "explanation": "South African cricketer Marco Jansen recently announced his retirement from the Indian Premier League (IPL), citing the need to prioritize his well-being.",
+      "background": "Marco Jansen is a left-arm fast bowler and a lower-order batsman known for his performances in international cricket and various T20 leagues. His retirement from IPL allows him to manage his workload and focus on other cricketing commitments.",
+      "examRelevance": "Marco Jansen (South Africa) retired from IPL.",
+      "tags": [
+        "Marco Jansen",
+        "Cricket",
+        "IPL",
+        "South Africa",
+        "Retirement"
+      ],
+      "source": {
+        "title": "South Africa's Marco Jansen retires from IPL",
+        "url": "https://economictimes.indiatimes.com/news/sports/cricket/south-africas-marco-jansen-retires-from-ipl-cites-need-to-prioritise-well-being/articleshow/136287269.cms"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q19",
+      "question": "Who is the incumbent president of Gambia, seeking a controversial third term in the upcoming presidential election?",
+      "options": [
+        "Talib Ahmed Bensouda",
+        "Yahya Jammeh",
+        "Adama Barrow",
+        "Ousainou Darboe"
+      ],
+      "answerIndex": 2,
+      "category": "International",
+      "explanation": "Adama Barrow is the incumbent president of Gambia, running for a controversial third term in the upcoming presidential election. He faces challenges from longtime opposition leader Ousainou Darboe and former Mayor Talib Ahmed Bensouda.",
+      "background": "Adama Barrow initially came to power in 2017, ending the long rule of Yahya Jammeh. His decision to seek a third term has drawn criticism and sparked debate regarding constitutional limits and democratic norms in the country.",
+      "examRelevance": "Adama Barrow is the incumbent President of Gambia seeking a third term.",
+      "tags": [
+        "Gambia",
+        "Presidential Election",
+        "Adama Barrow",
+        "International Politics"
+      ],
+      "source": {
+        "title": "Incumbent, eternal runner-up, young gun: Gambia's presidential candidates",
+        "url": "https://www.thehindu.com/news/international/incumbent-eternal-runner-up-young-gun-gambias-presidential-candidates/article71760065.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q20",
+      "question": "The Bombay High Court recently deferred its verdict on a $1.4 billion customs duty dispute involving which automobile company to December 14?",
+      "options": [
+        "Maruti Suzuki India",
+        "Skoda Auto Volkswagen India",
+        "Mahindra & Mahindra",
+        "Tata Motors"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "The Bombay High Court recently deferred its verdict on Skoda Auto Volkswagen India’s $1.4 billion customs duty dispute to December 14. A Bench headed by Justice M.S. Karnik postponed the judgment as the order was not ready, on a plea challenging a September 2024 customs notice.",
+      "background": "This case involves a significant customs duty dispute, highlighting the complexities of international trade and taxation for multinational corporations operating in India. The outcome will have substantial financial implications for the automobile company.",
+      "examRelevance": "Bombay HC deferred verdict on Skoda Auto Volkswagen India’s $1.4 billion customs duty dispute.",
+      "tags": [
+        "Bombay High Court",
+        "Skoda Auto Volkswagen",
+        "Customs Duty",
+        "Dispute",
+        "Automobile Industry"
+      ],
+      "source": {
+        "title": "Bombay High Court defers verdict on Skoda Auto Volkswagen India’s $1.4 billion customs duty dispute to December 14",
+        "url": "https://www.thehindu.com/news/national/bombay-high-court-defers-verdict-on-skoda-auto-volkswagen-indias-14-billion-customs-duty-dispute-to-december-14/article71760166.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q21",
+      "question": "The board of which major Indian conglomerate recently held a meeting to deliberate on changing its character to a public limited company and pursuing an Initial Public Offering (IPO)?",
+      "options": [
+        "Adani Group",
+        "Larsen & Toubro",
+        "Tata Sons",
+        "Reliance Industries"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "The board of Tata Sons recently held a keenly-watched meeting to deliberate on the agenda item of holding an extraordinary general meeting to change the character of the company to a public limited company and go for an Initial Public Offering (IPO).",
+      "background": "Tata Sons is the principal investment holding company and promoter of over 100 Tata companies. A potential IPO would be a landmark event for the Indian corporate sector, affecting its numerous listed entities and potentially altering its ownership structure.",
+      "examRelevance": "Tata Sons board met to deliberate changing to public limited company for IPO.",
+      "tags": [
+        "Tata Sons",
+        "IPO",
+        "Public Limited Company",
+        "Conglomerate",
+        "Indian Business"
+      ],
+      "source": {
+        "title": "Tata Sons' keenly-watched board meet begins",
+        "url": "https://www.thehindu.com/business/tata-sons-board-meeting-begins/article71760155.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q22",
+      "question": "Which former minister recently declined the offer of the Congress working president's post, stating it does not match his political stature?",
+      "options": [
+        "H.C. Mahadevappa",
+        "D.K. Shivakumar",
+        "Mallikarjun Kharge",
+        "Siddaramaiah"
+      ],
+      "answerIndex": 0,
+      "category": "Appointments",
+      "explanation": "Former minister H.C. Mahadevappa recently stated that he will not accept the Congress working president’s post, asserting that the position does not match his political stature and he prefers to remain an ordinary Congress worker.",
+      "background": "H.C. Mahadevappa is a prominent figure in Karnataka politics and has held various ministerial portfolios. Such appointments within political parties are crucial for internal leadership and organizational structure.",
+      "examRelevance": "H.C. Mahadevappa refused Congress working president's post.",
+      "tags": [
+        "H.C. Mahadevappa",
+        "Congress",
+        "Political Appointments",
+        "Karnataka Politics"
+      ],
+      "source": {
+        "title": "I will not accept Congress working president’s post, says former minister H.C. Mahadevappa",
+        "url": "https://www.thehindu.com/news/national/karnataka/i-will-not-accept-congress-working-presidents-post-says-former-minister-hc-mahadevappa/article71758022.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q23",
+      "question": "India and which country recently concluded the sixth round of negotiations for a proposed Comprehensive Economic Partnership Agreement (CEPA)?",
+      "options": [
+        "United Kingdom",
+        "Australia",
+        "Canada",
+        "European Union"
+      ],
+      "answerIndex": 2,
+      "category": "International",
+      "explanation": "India and Canada concluded the sixth round of negotiations for the proposed Comprehensive Economic Partnership Agreement (CEPA) on November 20. The Commerce Secretary stated that trade pact talks with Canada are at an advanced stage.",
+      "background": "A Comprehensive Economic Partnership Agreement (CEPA) is a free trade agreement that covers a wide range of areas including goods, services, investment, and economic cooperation. Such agreements aim to boost bilateral trade and investment between countries.",
+      "examRelevance": "India and Canada concluded the sixth round of CEPA negotiations.",
+      "tags": [
+        "India",
+        "Canada",
+        "CEPA",
+        "Trade Pact",
+        "International Relations",
+        "Economy & Business"
+      ],
+      "source": {
+        "title": "Trade pact talks with Canada at advanced stage: Commerce Secretary",
+        "url": "https://www.thehindu.com/business/Economy/trade-pact-talks-with-canada-at-advanced-stage-commerce-secretary/article71760036.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q24",
+      "question": "The Supreme Court recently refused to stay the Centre's notification regarding the singing of all six stanzas of which national song?",
+      "options": [
+        "Aye Mere Watan Ke Logo",
+        "Vande Mataram",
+        "Jana Gana Mana",
+        "Sare Jahan Se Achha"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The Supreme Court recently refused to stay the Centre’s notification on singing all six stanzas of Vande Mataram. The Bench stated that the court would wait for a response from the government on the challenge, followed by a detailed hearing on the issue.",
+      "background": "Vande Mataram, composed by Bankim Chandra Chattopadhyay, is India's national song. The debate over its singing, particularly the number of stanzas, has been a recurring issue, often touching upon cultural and constitutional interpretations.",
+      "examRelevance": "SC refused to stay Centre's notification on singing all six stanzas of Vande Mataram.",
+      "tags": [
+        "Supreme Court",
+        "Vande Mataram",
+        "National Song",
+        "Government Notification",
+        "Polity"
+      ],
+      "source": {
+        "title": "SC refuses to stay Centre’s notification on singing all six stanzas of Vande Mataram",
+        "url": "https://www.thehindu.com/news/national/sc-refuses-to-stay-centres-notification-on-singing-all-six-stanzas-of-vande-mataram/article71759942.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q25",
+      "question": "North Korean leader Kim Jong Un is set to visit which country at the invitation of its President Xi Jinping?",
+      "options": [
+        "Russia",
+        "Mongolia",
+        "China",
+        "Vietnam"
+      ],
+      "answerIndex": 2,
+      "category": "International",
+      "explanation": "North Korean leader Kim Jong Un is set to visit China at the invitation of President Xi Jinping. This visit is seen as a key symbol of strengthening ties between the two nations.",
+      "background": "Such high-level visits between China and North Korea are significant for regional geopolitics and international relations, often indicating deepening economic and strategic cooperation. The opening of the New Yalu River Bridge is also mentioned as reflecting their intent to expand trade.",
+      "examRelevance": "North Korean leader Kim Jong Un to visit China at President Xi Jinping's invitation.",
+      "tags": [
+        "Kim Jong Un",
+        "Xi Jinping",
+        "North Korea",
+        "China",
+        "International Relations",
+        "Diplomacy"
+      ],
+      "source": {
+        "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un on state visit",
+        "url": "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q26",
+      "question": "The Supreme Court recently referred the delimitation case concerning which municipal corporation back to its respective High Court for hearing by a Division Bench?",
+      "options": [
+        "Mumbai Municipal Corporation",
+        "Kolkata Municipal Corporation",
+        "Chennai Municipal Corporation",
+        "Delhi Municipal Corporation"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The Supreme Court recently referred the Kolkata Municipal Corporation (KMC) delimitation case back to the Calcutta High Court for hearing by a Division Bench. The apex court also barred KMC from issuing a fresh poll notification pending the High Court verdict.",
+      "background": "Delimitation in urban local bodies involves redrawing ward boundaries to ensure equitable representation based on population changes. This judicial intervention highlights the complexities and legal challenges often associated with such administrative exercises.",
+      "examRelevance": "SC referred Kolkata Municipal Corporation delimitation case back to Calcutta HC.",
+      "tags": [
+        "Supreme Court",
+        "Kolkata Municipal Corporation",
+        "Delimitation",
+        "Calcutta High Court",
+        "Urban Governance"
+      ],
+      "source": {
+        "title": "Supreme Court refers Kolkata Municipal Corporation delimitation case back to HC for hearing by Division Bench",
+        "url": "https://www.thehindu.com/news/cities/kolkata/supreme-court-refers-kolkata-municipal-corporation-delimitation-case-back-to-hc-for-hearing-by-division-bench/article71760062.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q27",
+      "question": "Which Indian exchange and data platform company recently saw its shares hit a 52-week high and its market capitalization top ₹1 lakh crore?",
+      "options": [
+        "Multi Commodity Exchange of India (MCX)",
+        "Bombay Stock Exchange (BSE)",
+        "Indian Energy Exchange (IEX)",
+        "National Stock Exchange (NSE)"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Shares of Multi Commodity Exchange of India (MCX) recently jumped 3% to hit a 52-week high of ₹4,029, and its market capitalization topped ₹1 lakh crore. This surge was attributed to a recovery in gold and silver prices and strong long-term performance.",
+      "background": "MCX is India's first listed commodity futures exchange. Its performance is often linked to commodity price movements and investor sentiment in the broader market. A market cap of ₹1 lakh crore signifies a major milestone for the company.",
+      "examRelevance": "MCX shares hit 52-week high, market cap topped ₹1 lakh crore.",
+      "tags": [
+        "MCX",
+        "Multi Commodity Exchange",
+        "Stock Market",
+        "Market Capitalization",
+        "Economy & Business"
+      ],
+      "source": {
+        "title": "MCX shares jump 3% to 52-week high, market cap tops Rs 1 lakh crore",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/mcx-shares-jump-3-to-52-week-high-market-cap-tops-rs-1-lakh-crore/articleshow/136285845.cms"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q28",
+      "question": "Which Bengaluru-based space company recently raised ₹700 crore to support the development of one of the world’s most advanced medium-lift reusable rockets?",
+      "options": [
+        "Skyroot Aerospace",
+        "Astrobase",
+        "AgniKul Cosmos",
+        "Dhruva Space"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "Bengaluru-based space company Astrobase recently raised ₹700 crore. This funding will support the development of one of the world’s most advanced medium-lift reusable rockets, while strengthening the company’s full-stack space infrastructure across design, manufacturing, testing, and launch.",
+      "background": "The development of reusable rockets is a key trend in the global space industry, aiming to reduce launch costs significantly. Indian private space companies are playing an increasingly important role in this sector, backed by government reforms and private investment.",
+      "examRelevance": "Bengaluru-based Astrobase raised ₹700 crore for reusable rocket development.",
+      "tags": [
+        "Astrobase",
+        "Space Company",
+        "Reusable Rocket",
+        "Bengaluru",
+        "Funding",
+        "Science & Technology"
+      ],
+      "source": {
+        "title": "Bengaluru-based space company raises ₹700 crore; what will Astrobase do with the money",
+        "url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-based-space-company-astrobase-raises-700-crore-everest-advanced-medium-lift-reusable-rocket/article71759926.ece"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q29",
+      "question": "Which Indian city is considering introducing 22 battery-powered e-trams as part of a ₹920 crore project with 28 stations?",
+      "options": [
+        "Ghaziabad",
+        "Indore",
+        "Lucknow",
+        "Ahmedabad"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "Ghaziabad is considering introducing 22 battery-powered e-trams as part of a ₹920 crore project. The plan includes 28 stations, aiming to provide a new mode of public transport and alleviate traffic congestion in the city.",
+      "background": "Tram services are a sustainable and efficient mode of urban transport. While Kolkata is known for its traditional trams, modern e-trams offer an environmentally friendly alternative for urban mobility, often integrated into smart city plans.",
+      "examRelevance": "Ghaziabad may introduce 22 battery-powered e-trams (₹920 crore project).",
+      "tags": [
+        "Ghaziabad",
+        "E-trams",
+        "Urban Transport",
+        "Infrastructure Project",
+        "Uttar Pradesh"
+      ],
+      "source": {
+        "title": "Ghaziabad may introduce tram service like Kolkata",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/ghaziabad-may-no-longer-depend-on-cabs-and-autos-22-battery-powered-e-trams-will-run-through-the-city-beating-traffic-28-stations-planned-under-rs-920-crore-project/articleshow/136284355.cms"
+      }
+    },
+    {
+      "id": "daily-2026-11-30-q30",
+      "question": "Which former Indian Vice-President is set to move to a Tilak Marg apartment from December 1, having resigned from office on July 21, 2025?",
+      "options": [
+        "Jagdeep Dhankhar",
+        "Bhairon Singh Shekhawat",
+        "Venkaiah Naidu",
+        "M. Hamid Ansari"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "Former Vice-President Jagdeep Dhankhar is set to move to a Tilak Marg apartment from December 1, pending official accommodation. He resigned as Vice President on July 21, 2025, citing health reasons and the need to follow medical advice.",
+      "background": "The Vice-President of India is the second-highest constitutional office. After demitting office, former Vice-Presidents are entitled to various post-retirement benefits, including official accommodation, which sometimes involves a temporary arrangement.",
+      "examRelevance": "Former Vice-President Jagdeep Dhankhar to move to Tilak Marg apartment from Dec 1.",
+      "tags": [
+        "Jagdeep Dhankhar",
+        "Vice President",
+        "Polity",
+        "Appointments",
+        "Delhi"
+      ],
+      "source": {
+        "title": "Former Vice-President Dhankhar to move to Tilak Marg apartment from Dec. 1 pending official accommodation",
+        "url": "https://www.thehindu.com/news/national/former-vice-president-dhankhar-to-move-to-tilak-marg-apartment-from-dec-1-pending-official-accommodation/article71757237.ece"
+      }
+    }
+  ]
+}
