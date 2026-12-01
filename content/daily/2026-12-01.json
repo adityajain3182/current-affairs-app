@@ -1,0 +1,765 @@
+{
+  "id": "daily-2026-12-01",
+  "type": "daily",
+  "date": "2026-12-01",
+  "title": "Current Affairs — 01 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-01-q1",
+      "question": "What is the minimum monthly wage being sought by over one lakh workers who recently marched through Delhi?",
+      "options": [
+        "₹35,000",
+        "₹42,000",
+        "₹50,000",
+        "₹28,000"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Over one lakh workers marched through Delhi, staging a sit-in, and seeking a minimum monthly wage of ₹42,000. They also demanded the repeal of four labour codes, restoration of MGNREGA, and recognition of ASHA, anganwadi, and mid-day meal workers as formal workers.",
+      "background": "The protest was organised by the Centre of Indian Trade Unions (CITU), which also held talks with three Union Ministries regarding these demands. The demands highlight ongoing concerns about labour rights, social security, and fair wages for informal sector workers in India.",
+      "examRelevance": "Workers in Delhi sought a minimum monthly wage of ₹42,000, repeal of labour codes, and formal recognition for ASHA, anganwadi, and mid-day meal workers.",
+      "tags": [
+        "Minimum Wage",
+        "Delhi",
+        "Labour Codes",
+        "CITU"
+      ],
+      "source": {
+        "title": "Over one lakh workers march through Delhi, seek minimum wage of ₹42,000",
+        "url": "https://www.thehindu.com/news/cities/Delhi/over-one-lakh-workers-march-through-delhi-seek-minimum-wage-of-42000/article71765705.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q2",
+      "question": "What was the increase in the price of a 5-kg Free Trade LPG cylinder in Delhi from December 1?",
+      "options": [
+        "₹5",
+        "₹15",
+        "₹10",
+        "₹20"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "From December 1, the price of a 5-kg Free Trade LPG cylinder in Delhi was increased by ₹5, taking its revised price to ₹787 per cylinder. Commercial LPG prices were also hiked by ₹20 per cylinder, while Aviation Turbine Fuel (ATF) rates were slashed by ₹23.58 per litre.",
+      "background": "These price adjustments are part of the regular monthly review of fuel prices in India. The changes reflect fluctuations in international crude oil prices and currency exchange rates, impacting both commercial and domestic consumers.",
+      "examRelevance": "The price of a 5-kg Free Trade LPG cylinder in Delhi increased by ₹5 to ₹787 from December 1.",
+      "tags": [
+        "LPG Price",
+        "Delhi",
+        "Fuel Prices",
+        "Commercial LPG"
+      ],
+      "source": {
+        "title": "Commercial LPG prices hiked ₹20 per cylinder, ATF slashed ₹23.58 per litre",
+        "url": "https://www.thehindu.com/business/Economy/commercial-lpg-prices-hiked-aviation-fuel-rates-cut-from-december-1/article71763743.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q3",
+      "question": "Which High Court recently stayed police verification of voters deleted during the Special Intensive Revision (SIR)?",
+      "options": [
+        "Allahabad High Court",
+        "Bombay High Court",
+        "Calcutta High Court",
+        "Madras High Court"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Calcutta High Court recently stayed police verification of voters who were deleted during the Special Intensive Revision (SIR) process. The Court emphasized distinguishing between electoral roll matters and the police's role in maintaining law and order.",
+      "background": "Electoral roll revisions are routine exercises conducted by election commissions to update voter lists. The court's intervention highlights concerns over potential misuse or overreach of police authority in matters pertaining to electoral processes.",
+      "examRelevance": "Calcutta High Court stayed police verification of voters deleted during the Special Intensive Revision (SIR).",
+      "tags": [
+        "Calcutta High Court",
+        "Voter List",
+        "Police Verification",
+        "Electoral Roll"
+      ],
+      "source": {
+        "title": "Calcutta HC stays police verification of voters deleted during SIR",
+        "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-hc-stays-police-verification-of-voters-deleted-during-sir/article71766274.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q4",
+      "question": "What was the estimated growth percentage in wholesale volumes for the auto industry recently reported?",
+      "options": [
+        "3%",
+        "9%",
+        "7%",
+        "5%"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "The auto industry is estimated to have clocked a modest 5% growth in wholesale volumes recently. This translates to an estimated 4.40-4.45 lakh units during the month, with market leader Maruti Suzuki India Ltd (MSIL) providing the calculations.",
+      "background": "The modest growth comes as the surge previously driven by Goods and Services Tax (GST) implementation appears to be fading. The auto sector is a key indicator of economic health, and its performance is closely watched for broader economic trends.",
+      "examRelevance": "The auto industry reported a modest 5% growth in wholesale volumes, reaching 4.40-4.45 lakh units.",
+      "tags": [
+        "Auto Industry",
+        "Wholesale Volumes",
+        "Economic Growth",
+        "Maruti Suzuki"
+      ],
+      "source": {
+        "title": "Auto industry posts modest 5% growth as GST-led surge fades",
+        "url": "https://www.thehindu.com/business/Industry/auto-industry-posts-modest-5-growth-as-gst-led-surge-fades/article71765947.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q5",
+      "question": "What key support level for gold prices is being watched for December, as per recent economic outlook?",
+      "options": [
+        "$1,800",
+        "$3,000",
+        "$2,500",
+        "$3,500"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "For December, the key question for gold prices is whether the pressures that drove November's decline will ease. If interest-rate expectations moderate and gold holds above the $3,500 support level, prices could find a more stable footing.",
+      "background": "Gold prices are influenced by various global economic factors, including interest rate decisions by central banks like the US Federal Reserve, employment data, and investor sentiment. Support levels are technical indicators in financial markets that suggest where an asset's price might stop falling.",
+      "examRelevance": "The key support level for gold prices being watched for December is $3,500.",
+      "tags": [
+        "Gold Prices",
+        "Economic Outlook",
+        "Interest Rates",
+        "US Jobs Data"
+      ],
+      "source": {
+        "title": "Gold prices outlook for December: Will fed rate hikes, US jobs data and $3,500 support level trigger the next move?",
+        "url": "https://www.livemint.com/economy/gold-prices-outlook-for-december-will-fed-rate-hikes-us-jobs-data-and-3-500-support-level-trigger-the-next-move-11796142131345.html"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q6",
+      "question": "Which Rajya Sabha member recently announced support for the Delimitation Bill, stating it establishes a new precedent for equitable representation beyond population?",
+      "options": [
+        "Jairam Ramesh",
+        "Derek O'Brien",
+        "Kapil Sibal",
+        "Kamal Haasan"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Rajya Sabha member Kamal Haasan announced his support for the Delimitation Bill. He stated that the proposal establishes a new precedent by recognizing that equitable representation cannot be determined by population alone, a departure from the four previous delimitation exercises which were population-based.",
+      "background": "Delimitation is the act of redrawing boundaries of Lok Sabha and state assembly constituencies to represent changes in population. The Delimitation Bill has been a subject of extensive debate, with discussions around its impact on representation, particularly for southern states.",
+      "examRelevance": "Rajya Sabha member Kamal Haasan supports the Delimitation Bill, highlighting its new precedent for equitable representation.",
+      "tags": [
+        "Kamal Haasan",
+        "Delimitation Bill",
+        "Rajya Sabha",
+        "Representation"
+      ],
+      "source": {
+        "title": "Rajya Sabha member Kamal Haasan to support the Delimitation Bill",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/rajya-sabha-member-kamal-haasan-to-support-the-delimitation-bill/article71766513.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q7",
+      "question": "The news mentions Andhra stumper-batter Prasad, aged 23, making a statement with his strokeplay. In which sport does he primarily play?",
+      "options": [
+        "Basketball",
+        "Badminton",
+        "Cricket",
+        "Football"
+      ],
+      "answerIndex": 2,
+      "category": "Sports",
+      "explanation": "Andhra stumper-batter Prasad, a 23-year-old, is making a statement with his audacious strokeplay in cricket. He aims to join an IPL team, perform well, and eventually play for the national team, having pulled his weight ahead of the mini-auction.",
+      "background": "The Indian Premier League (IPL) is a professional Twenty20 cricket league in India, highly competitive and a significant platform for young talent to gain recognition and potentially enter the national team.",
+      "examRelevance": "Andhra stumper-batter Prasad is a 23-year-old cricketer aiming for the IPL and national team.",
+      "tags": [
+        "Prasad",
+        "Cricket",
+        "IPL",
+        "Andhra Cricket"
+      ],
+      "source": {
+        "title": "Prasad makes a statement with his audacious strokeplay",
+        "url": "https://www.thehindu.com/sport/cricket/prasad-makes-a-statement-with-his-audacious-strokeplay/article71766603.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q8",
+      "question": "India's MEA recently responded to remarks from which country's Parliament Speaker regarding India's role in the 1971 Liberation War?",
+      "options": [
+        "Bangladesh",
+        "Nepal",
+        "Sri Lanka",
+        "Pakistan"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "India's Ministry of External Affairs (MEA) responded to recent remarks made by the Bangladesh Parliament Speaker in Karachi. The Speaker had stated that India had served its own interests in the 1971 conflict, which the MEA countered by asserting that India's role in the 1971 Liberation War is 'documented history, not opinion,' and slammed 'whitewashing' attempts.",
+      "background": "The 1971 Liberation War led to the independence of Bangladesh from Pakistan. India played a crucial role in supporting the Bangladeshi freedom fighters, a fact that is widely acknowledged internationally. Any attempt to distort this history often draws strong reactions from India.",
+      "examRelevance": "India's MEA responded to Bangladesh Parliament Speaker's remarks on India's role in the 1971 Liberation War.",
+      "tags": [
+        "MEA",
+        "Bangladesh",
+        "1971 Liberation War",
+        "International Relations"
+      ],
+      "source": {
+        "title": "India’s role in 1971 Liberation War is ‘documented history, not opinion’: MEA",
+        "url": "https://www.thehindu.com/news/national/indias-role-in-1971-liberation-war-is-documented-history-not-opinion-mea/article71766299.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q9",
+      "question": "How many bakery and food units had their FSSAI licences suspended in Hyderabad due to widespread hygiene violations?",
+      "options": [
+        "7",
+        "11",
+        "5",
+        "9"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "The FSSAI licences of nine bakery and food units in Hyderabad were suspended following a joint inspection drive by 24 teams. The inspections uncovered widespread hygiene violations, expired stock, and suspected adulteration, leading to the seizure or discarding of food products worth ₹29.75 lakh across 24 establishments.",
+      "background": "The Food Safety and Standards Authority of India (FSSAI) is responsible for protecting and promoting public health through the regulation and supervision of food safety. Regular inspections are crucial to ensure compliance with food safety standards and prevent health hazards.",
+      "examRelevance": "Nine bakery and food units in Hyderabad had their FSSAI licences suspended due to hygiene violations.",
+      "tags": [
+        "FSSAI",
+        "Hyderabad",
+        "Food Safety",
+        "Hygiene Violations"
+      ],
+      "source": {
+        "title": "FSSAI licences of nine bakery and food units suspended in Hyderabad",
+        "url": "https://www.thehindu.com/news/national/telangana/fssai-licences-of-nine-bakery-and-food-units-suspended-in-hyderabad/article71766415.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q10",
+      "question": "What amount has Singapore Airlines committed to Air India funding?",
+      "options": [
+        "₹8,700 crore",
+        "₹9,200 crore",
+        "₹7,800 crore",
+        "₹6,500 crore"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Singapore Airlines has committed ₹8,700 crore to Air India funding. This commitment follows Tata Sons’ decision on November 30 to allocate ₹23,000 crore to Air India over FY27 and FY28, with ₹11,500 crore earmarked for each financial year.",
+      "background": "Air India is undergoing significant restructuring and investment after its acquisition by Tata Sons. Singapore Airlines is a joint venture partner with Tata Sons in Vistara, and this funding commitment is part of the broader strategy to revitalize Air India and integrate its operations.",
+      "examRelevance": "Singapore Airlines committed ₹8,700 crore to Air India funding.",
+      "tags": [
+        "Singapore Airlines",
+        "Air India",
+        "Tata Sons",
+        "Airline Funding"
+      ],
+      "source": {
+        "title": "Singapore Airlines commits ₹8,700 crore to Air India funding",
+        "url": "https://www.thehindu.com/business/Industry/singapore-airlines-commits-8700-crore-to-air-india-funding/article71766366.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q11",
+      "question": "For how many years has the Karnataka government offered a lease to the Bangalore Turf Club (BTC) for four-acre premises?",
+      "options": [
+        "33 years",
+        "25 years",
+        "29 years",
+        "19 years"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Karnataka government has offered the Bangalore Turf Club (BTC) a 29-year lease for four-acre premises. This offer comes with the condition that the BTC withdraw all pending court cases and hand over vacant possession of the remaining racecourse land by November 30, 2027.",
+      "background": "The Bangalore Turf Club has been involved in long-standing disputes with the state government over land use and lease agreements. This new offer aims to resolve these issues and facilitate the government's plans for the remaining land.",
+      "examRelevance": "Karnataka government offered a 29-year lease to Bangalore Turf Club for four-acre premises.",
+      "tags": [
+        "Karnataka Government",
+        "Bangalore Turf Club",
+        "Lease Agreement",
+        "Land Use"
+      ],
+      "source": {
+        "title": "Karnataka offers BTC 29-year lease for four-acre premises, seeks withdrawal of court cases",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-offers-btc-29-year-lease-for-four-acre-premises-seeks-withdrawal-of-court-cases/article71766202.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q12",
+      "question": "The testing of the ChAdOx1 BDBV Ebola vaccine candidate, developed by the University of Oxford and Serum Institute of India, recently began in which country?",
+      "options": [
+        "Liberia",
+        "Uganda",
+        "Nigeria",
+        "Congo"
+      ],
+      "answerIndex": 3,
+      "category": "Science & Tech",
+      "explanation": "Testing of the ChAdOx1 BDBV Ebola vaccine candidate, jointly developed by the University of Oxford and the Serum Institute of India, recently began in Congo. This is one of several experimental efforts by health authorities to combat the virus, which currently has no approved vaccine or treatment and has claimed over 6,000 lives in the country.",
+      "background": "Ebola virus disease is a severe, often fatal illness in humans. The Democratic Republic of Congo has experienced multiple Ebola outbreaks, making it a critical location for vaccine development and testing. The Serum Institute of India is one of the world's largest vaccine manufacturers.",
+      "examRelevance": "Testing of the ChAdOx1 BDBV Ebola vaccine, developed by Oxford and Serum Institute of India, began in Congo.",
+      "tags": [
+        "Ebola Vaccine",
+        "Congo",
+        "University of Oxford",
+        "Serum Institute of India"
+      ],
+      "source": {
+        "title": "Testing of Ebola vaccine begins in Congo, where more than 6,000 people have died",
+        "url": "https://www.thehindu.com/news/international/testing-of-ebola-vaccine-begins-in-congo-where-more-than-6000-people-have-died/article71766613.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q13",
+      "question": "Aspirants for which state's Public Service Commission (PSC) recently held protests over alleged 'goof-up' in recruitment examinations?",
+      "options": [
+        "Madhya Pradesh",
+        "Bihar",
+        "Uttar Pradesh",
+        "Rajasthan"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "Aspirants for the Uttar Pradesh Public Service Commission (UPPSC) recently held protests over an alleged 'goof-up' in recruitment examinations. The opposition has also demanded an audit and a High Court-monitored probe into the commission's functioning.",
+      "background": "Public Service Commissions conduct competitive examinations for recruitment to various civil services posts in states. Allegations of irregularities in these exams often lead to widespread protests and demands for greater transparency and accountability.",
+      "examRelevance": "UPPSC aspirants in Uttar Pradesh protested over alleged 'goof-up' in recruitment examinations.",
+      "tags": [
+        "UPPSC",
+        "Uttar Pradesh",
+        "Recruitment Exams",
+        "Protest"
+      ],
+      "source": {
+        "title": "UPPSC aspirants hold protest over ‘goof-up’ in recruitment examinations",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/uppsc-aspirants-hold-protest-over-goof-up-in-recruitment-examinations/article71765941.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q14",
+      "question": "What is the cumulative grant amount offered to shortlisted start-ups under the Karnataka government's recently unveiled Urban Solutions Challenge?",
+      "options": [
+        "₹3.0 crore",
+        "₹5.0 crore",
+        "₹4.5 crore",
+        "₹2.5 crore"
+      ],
+      "answerIndex": 2,
+      "category": "Schemes & Projects",
+      "explanation": "The Karnataka government recently unveiled the Urban Solutions Challenge, a state-wide initiative in partnership with Brigade Group. It invites start-ups to propose sustainability solutions in six core areas by December 24, with 18 shortlisted start-ups cumulatively receiving a grant of ₹4.5 crore.",
+      "background": "Government-backed challenges and grants are common strategies to foster innovation and entrepreneurship, particularly in areas of public interest like urban sustainability. Such initiatives aim to leverage private sector ingenuity to address complex societal problems.",
+      "examRelevance": "Karnataka's Urban Solutions Challenge offers a cumulative grant of ₹4.5 crore to 18 shortlisted start-ups.",
+      "tags": [
+        "Karnataka",
+        "Urban Solutions Challenge",
+        "Start-ups",
+        "Sustainability",
+        "Grants"
+      ],
+      "source": {
+        "title": "Karnataka govt. unveils Urban Solutions Challenge; asks start-ups to come up with sustainability solutions in 6 core areas by December 24",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-govt-unveils-urban-solutions-challenge-asks-start-ups-to-come-up-with-sustainability-solutions-in-6-core-areas-by-december-24/article71766242.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q15",
+      "question": "According to new norms firmed up by the Supreme Court, what is the minimum years of service required for eligible police officers to be considered for DGP appointments?",
+      "options": [
+        "35 years",
+        "32 years",
+        "30 years",
+        "28 years"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The Supreme Court recently firmed up appointment norms for Director Generals of Police (DGPs), stating that eligible police officers who have completed 32 years of service (Level-16 pay matrix) will be considered by the Empanelment Committee of UPSC in the first instance.",
+      "background": "The Supreme Court has historically intervened to streamline the appointment process for top police positions to ensure meritocracy and prevent political interference. These norms aim to standardize the selection criteria for DGPs across states.",
+      "examRelevance": "Supreme Court firmed up DGP appointment norms, requiring 32 years of service for consideration.",
+      "tags": [
+        "Supreme Court",
+        "DGP Appointments",
+        "UPSC",
+        "Police Reforms"
+      ],
+      "source": {
+        "title": "Supreme Court firms up appointment norms for DGPs",
+        "url": "https://www.thehindu.com/news/national/supreme-court-firms-up-appointment-norms-for-dgps/article71765867.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q16",
+      "question": "What was the percentage increase in petrol demand in India during November, as recently reported?",
+      "options": [
+        "6.5%",
+        "8.9%",
+        "9.7%",
+        "7.8%"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "In November, petrol demand in India rose by 9.7%. Conversely, diesel consumption fell by 3.2%, Aviation Turbine Fuel (ATF) declined by 2.2%, and LPG consumption decreased by 13.2%.",
+      "background": "Fuel consumption figures are key economic indicators, reflecting industrial activity, personal mobility, and overall economic health. Seasonal variations, festivals, and economic policies can influence these trends.",
+      "examRelevance": "Petrol demand in India increased by 9.7% in November.",
+      "tags": [
+        "Petrol Demand",
+        "Fuel Consumption",
+        "Economic Data",
+        "November"
+      ],
+      "source": {
+        "title": "Diesel consumption falls 3.2% in November; petrol demand rises 9.7%",
+        "url": "https://www.thehindu.com/business/Economy/diesel-consumption-falls-32-in-november-petrol-demand-rises-97/article71766348.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q17",
+      "question": "Which city recently experienced Russian day-time missile strikes that killed at least five people?",
+      "options": [
+        "Odesa",
+        "Kyiv",
+        "Kharkiv",
+        "Lviv"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Kyiv, the capital of Ukraine, recently suffered Russian day-time missile strikes that resulted in the deaths of at least five people. Concurrently, Russia's nuclear energy provider Rosatom confirmed seeking a local truce with Ukraine to repair the sole external power line supplying the Zaporizhzhia nuclear plant, which Moscow has held since 2022.",
+      "background": "The conflict between Russia and Ukraine has continued since February 2022, with missile strikes and attacks on infrastructure being a recurring feature. Kyiv has been a frequent target of such attacks, leading to civilian casualties and damage.",
+      "examRelevance": "Russian day-time missile strikes in Kyiv killed at least five people.",
+      "tags": [
+        "Kyiv",
+        "Russia-Ukraine War",
+        "Missile Strikes",
+        "International Conflict"
+      ],
+      "source": {
+        "title": "Russian day-time missile strikes on Kyiv kill at least five",
+        "url": "https://www.thehindu.com/news/international/russian-day-time-missile-strikes-on-kyiv-kill-at-least-five/article71766601.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q18",
+      "question": "Cochin International Airport Ltd (CIAL) plans to develop an IT Park and Global Connectivity Centre (GCC) that is estimated to generate how many direct jobs?",
+      "options": [
+        "45,000 to 55,000",
+        "55,000 to 75,000",
+        "25,000 to 35,000",
+        "35,000 to 45,000"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Cochin International Airport Ltd (CIAL) plans to develop an IT Park and Global Connectivity Centre (GCC). This development is estimated to generate around 55,000 to 75,000 direct jobs and an additional 1.5–2 lakh indirect jobs.",
+      "background": "Airport-led economic development, often involving IT parks and commercial zones, is a strategy employed by major airports globally to diversify revenue streams and create employment opportunities. CIAL is known for being India's first fully solar-powered airport.",
+      "examRelevance": "CIAL's IT Park and GCC project is estimated to generate 55,000 to 75,000 direct jobs.",
+      "tags": [
+        "CIAL",
+        "IT Park",
+        "Global Connectivity Centre",
+        "Job Creation",
+        "Kerala"
+      ],
+      "source": {
+        "title": "CIAL plans to develop IT Park, GCC",
+        "url": "https://www.thehindu.com/news/national/kerala/cial-plans-to-develop-it-park-gcc/article71766023.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q19",
+      "question": "Which airport recently saw hundreds of passengers stranded and flights diverted/delayed due to its closure, with political allegations surrounding the event?",
+      "options": [
+        "Hyderabad Airport",
+        "Nagpur Airport",
+        "Bengaluru Airport",
+        "Lucknow Airport"
+      ],
+      "answerIndex": 1,
+      "category": "Miscellaneous",
+      "explanation": "Hundreds of passengers were stranded at Nagpur airport, with flights diverted and delayed, due to its closure. The Congress party alleged that the closure had been orchestrated to prevent its MP, Prashant Padole, from voting on the Delimitation Bill in Lok Sabha.",
+      "background": "Airport closures and flight disruptions can occur due to various reasons, including weather, technical issues, or security concerns. However, political allegations regarding such incidents often highlight tensions during important parliamentary sessions or political events.",
+      "examRelevance": "Nagpur airport closure led to stranded passengers and flight diversions, with political allegations.",
+      "tags": [
+        "Nagpur Airport",
+        "Flight Delays",
+        "Political Allegations",
+        "Delimitation Bill"
+      ],
+      "source": {
+        "title": "Flights diverted and delayed, hundreds of passengers stranded at Nagpur airport",
+        "url": "https://www.thehindu.com/news/national/flights-diverted-and-delayed-hundreds-of-passengers-stranded-at-nagpur-airport/article71765971.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q20",
+      "question": "What was the percentage increase in NMDC's iron ore output in November?",
+      "options": [
+        "18%",
+        "20%",
+        "22%",
+        "15%"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "NMDC's iron ore output increased by 20% in November. During the same month, its sales also saw an 8% rise.",
+      "background": "NMDC Limited is a central public sector undertaking under the Ministry of Steel, Government of India. It is India's largest iron ore producer. Its performance is a key indicator for the steel and mining sectors.",
+      "examRelevance": "NMDC's iron ore output rose 20% in November, with sales up 8%.",
+      "tags": [
+        "NMDC",
+        "Iron Ore",
+        "Mining",
+        "Production",
+        "Economy"
+      ],
+      "source": {
+        "title": "NMDC’s iron ore output rose 20% in Nov., sales 8%",
+        "url": "https://www.thehindu.com/business/Industry/nmdcs-iron-ore-output-rose-20-in-oct-sales-8/article71766146.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q21",
+      "question": "The Muslim Youth League recently suspended its district secretary from which district following an internal inquiry?",
+      "options": [
+        "Malappuram",
+        "Thrissur",
+        "Kozhikode",
+        "Kannur"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The Muslim Youth League suspended its Malappuram district secretary. This action was taken following an internal inquiry initiated after confidential discussions among district committee members appeared in the media.",
+      "background": "Political parties often take disciplinary action against members for various reasons, including breach of confidentiality or misconduct. Such suspensions are usually an internal matter aimed at maintaining party discipline and image.",
+      "examRelevance": "Muslim Youth League suspended its Malappuram district secretary after an internal inquiry.",
+      "tags": [
+        "Muslim Youth League",
+        "Malappuram",
+        "Suspension",
+        "Political Party"
+      ],
+      "source": {
+        "title": "Muslim Youth League suspends Malappuram district secretary",
+        "url": "https://www.thehindu.com/news/national/kerala/muslim-youth-league-suspends-malappuram-district-secretary/article71764185.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q22",
+      "question": "What was the percentage increase in Coal India's power-sector supplies in November?",
+      "options": [
+        "15%",
+        "10%",
+        "12%",
+        "8%"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "Coal India's power-sector supplies surged by 12% in November, driven by elevated festive demand. Concurrently, India’s overall power consumption increased by 11% in November, reaching 136.54 billion units.",
+      "background": "Coal India Limited (CIL) is a major state-owned coal mining corporate. Its supplies are critical for India's power generation, and an increase indicates higher electricity demand, often linked to economic activity and seasonal factors like festivals.",
+      "examRelevance": "Coal India's power-sector supplies surged 12% in November amid elevated festive demand.",
+      "tags": [
+        "Coal India",
+        "Power Sector",
+        "Coal Supplies",
+        "Economic Data"
+      ],
+      "source": {
+        "title": "Coal India’s power-sector supplies surge 12% in November amid elevated festive demand",
+        "url": "https://www.thehindu.com/business/Economy/coal-indias-power-sector-supplies-surge-12-in-november-amid-elevated-festive-demand/article71766008.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q23",
+      "question": "Doctors at AINU (Asian Institute of Nephrology and Urology) in Hyderabad recently removed a record number of kidney stones from a 32-year-old man. How many stones were removed?",
+      "options": [
+        "215",
+        "305",
+        "187",
+        "272"
+      ],
+      "answerIndex": 3,
+      "category": "Science & Tech",
+      "explanation": "Doctors at the Asian Institute of Nephrology and Urology (AINU) in Hyderabad successfully removed a remarkable 272 kidney stones from a 32-year-old man. This highlights an unusual medical case and a successful surgical intervention.",
+      "background": "Kidney stones are hard deposits made of minerals and salt that form inside the kidneys. While common, such a large number of stones is rare and requires specialized medical expertise for removal, often through minimally invasive procedures.",
+      "examRelevance": "AINU doctors in Hyderabad removed 272 kidney stones from a 32-year-old man.",
+      "tags": [
+        "AINU",
+        "Hyderabad",
+        "Kidney Stones",
+        "Medical Achievement",
+        "Surgery"
+      ],
+      "source": {
+        "title": "AINU doctors remove 272 kidney stones from 32-year-old man",
+        "url": "https://www.thehindu.com/news/cities/Hyderabad/ainu-doctors-remove-272-kidney-stones-from-32-year-old-man/article71766269.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q24",
+      "question": "The BJP recently hailed the passage of a Constitution Amendment Bill in Lok Sabha, stating it was a step toward the effective implementation of which act?",
+      "options": [
+        "Aadhaar Act",
+        "Nari Shakti Vandan Adhiniyam",
+        "Right to Education Act",
+        "Consumer Protection Act"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The BJP national media convenor, Ashish Usha Agarwal, hailed the passage of the delimitation-linked Constitution Amendment Bill in the Lok Sabha, describing it as a step toward the effective implementation of the 'Nari Shakti Vandan Adhiniyam'.",
+      "background": "The Nari Shakti Vandan Adhiniyam (Women's Reservation Bill) aims to reserve one-third of seats for women in the Lok Sabha and State Legislative Assemblies. Its implementation is contingent on the completion of the delimitation exercise and census.",
+      "examRelevance": "BJP hailed the Constitution Amendment Bill's passage as a step towards implementing the 'Nari Shakti Vandan Adhiniyam'.",
+      "tags": [
+        "BJP",
+        "Constitution Amendment Bill",
+        "Nari Shakti Vandan Adhiniyam",
+        "Women's Reservation Bill"
+      ],
+      "source": {
+        "title": "‘Bharat wins against anarchist INDI Alliance’: BJP hails passage of Constitution Amendment Bill in Lok Sabha",
+        "url": "https://www.thehindu.com/news/national/bharat-wins-against-anarchist-indi-alliance-bjp-hails-passage-of-constitution-amendment-bill-in-lok-sabha/article71766481.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q25",
+      "question": "O.P. Sharma, who was recently remembered, was renowned for his contributions to which field?",
+      "options": [
+        "Pictorial Photography",
+        "Literature",
+        "Classical Dance",
+        "Architecture"
+      ],
+      "answerIndex": 0,
+      "category": "Art & Culture",
+      "explanation": "Renowned pictorialist O.P. Sharma was recently remembered for his significant contributions to pictorial photography. Pictorialism is an aesthetic movement that dominated photography during the late 19th and early 20th centuries, where photographers aimed to create images with an artistic, painterly quality.",
+      "background": "Obituaries and remembrances serve to honor individuals who have made significant contributions in their respective fields. O.P. Sharma's legacy in pictorial photography would include his artistic vision and technical mastery in creating evocative photographic works.",
+      "examRelevance": "O.P. Sharma, a renowned pictorialist, was remembered for his contributions to pictorial photography.",
+      "tags": [
+        "O.P. Sharma",
+        "Pictorialist",
+        "Photography",
+        "Art & Culture"
+      ],
+      "source": {
+        "title": "Renowned pictorialist O.P. Sharma remembered",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/renowned-pictorialist-op-sharma-remembered/article71765919.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q26",
+      "question": "The Enforcement Directorate (ED) recently informed the Kerala High Court about summoning witnesses in the CMRL-Exalogic pay-off case. Which former minister's friends were summoned?",
+      "options": [
+        "Former Health Minister",
+        "Former PWD Minister",
+        "Former Finance Minister",
+        "Former Home Minister"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The Enforcement Directorate (ED) informed the Kerala High Court that friends of a former Public Works Department (PWD) Minister were summoned as witnesses in the CMRL-Exalogic pay-off case. The case involves alleged financial irregularities.",
+      "background": "The Enforcement Directorate (ED) is a law enforcement agency and economic intelligence agency responsible for enforcing economic laws and fighting economic crime in India. High-profile cases often involve investigations into alleged corruption or money laundering, with individuals associated with political figures coming under scrutiny.",
+      "examRelevance": "ED summoned friends of a former PWD Minister as witnesses in the CMRL-Exalogic pay-off case.",
+      "tags": [
+        "Enforcement Directorate",
+        "CMRL-Exalogic Case",
+        "Kerala High Court",
+        "PWD Minister"
+      ],
+      "source": {
+        "title": "CMRL-Exalogic pay-off case: friends of former PWD Minister summoned as witnesses for now, ED informs Kerala HC",
+        "url": "https://www.thehindu.com/news/national/kerala/cmrl-exalogic-pay-off-case-friends-of-former-pwd-minister-summoned-as-witnesses-for-now-ed-informs-kerala-hc/article71765862.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q27",
+      "question": "Sheikh Hasina, the Prime Minister of which country, recently warned of a 'sinister force' as she vowed to return to power?",
+      "options": [
+        "Myanmar",
+        "Sri Lanka",
+        "Pakistan",
+        "Bangladesh"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "Sheikh Hasina, the Prime Minister of Bangladesh, recently warned of a 'sinister force' as she vowed to return to power. Authorities have reported over 100 petrol bomb attacks and scores of flash protests by supporters of her Awami League party, whose activities are currently banned.",
+      "background": "Bangladesh is gearing up for general elections, and political tensions are high. Sheikh Hasina has been a dominant figure in Bangladeshi politics for decades, and her Awami League party has been in power for an extended period, facing opposition challenges and allegations of authoritarianism.",
+      "examRelevance": "Bangladesh PM Sheikh Hasina warned of a 'sinister force' as she vowed to return to power.",
+      "tags": [
+        "Sheikh Hasina",
+        "Bangladesh",
+        "Awami League",
+        "Political Situation"
+      ],
+      "source": {
+        "title": "Bangladesh PM warns of 'sinister force' as Hasina vows return",
+        "url": "https://www.thehindu.com/news/international/bangladesh-pm-warns-of-sinister-force-as-hasina-vows-return/article71766574.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q28",
+      "question": "Who is currently reported as the frontrunner for the post of Hockey India president?",
+      "options": [
+        "Dilip Tirkey",
+        "Ashish Kumar",
+        "Narinder Batra",
+        "RP Singh"
+      ],
+      "answerIndex": 3,
+      "category": "Sports",
+      "explanation": "RP Singh is currently reported as the frontrunner for the post of Hockey India president. This development comes as 11 posts within the organization are set to be filled unopposed.",
+      "background": "Hockey India is the apex body of hockey in India. The election of its president is a significant event, determining the leadership and direction for the sport in the country. Dilip Tirkey, the previous president, recently stepped down.",
+      "examRelevance": "RP Singh is the frontrunner for the Hockey India president's post.",
+      "tags": [
+        "RP Singh",
+        "Hockey India",
+        "President",
+        "Sports Appointment"
+      ],
+      "source": {
+        "title": "RP Singh frontrunner for Hockey India president’s post",
+        "url": "https://www.thehindu.com/sport/hockey/rp-singh-frontrunner-for-hockey-india-presidents-post/article71765646.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q29",
+      "question": "The Revenue District School Kalolsavam, a cultural spectacle, recently opened in which city of Kerala?",
+      "options": [
+        "Kochi",
+        "Thiruvananthapuram",
+        "Kozhikode",
+        "Thrissur"
+      ],
+      "answerIndex": 3,
+      "category": "Art & Culture",
+      "explanation": "The Revenue District School Kalolsavam, a vibrant cultural spectacle featuring a kaleidoscope of colours, rhythms, and performances, recently opened in Thrissur, Kerala. This event marks the opening day of the school arts festival.",
+      "background": "Kalolsavam, or school youth festival, is a major annual cultural event in Kerala, showcasing the artistic talents of school students across various disciplines. It is organized at different levels, from revenue district to state, promoting traditional and contemporary art forms.",
+      "examRelevance": "The Revenue District School Kalolsavam, a cultural festival, opened in Thrissur, Kerala.",
+      "tags": [
+        "Kalolsavam",
+        "Thrissur",
+        "Kerala",
+        "Art & Culture",
+        "School Festival"
+      ],
+      "source": {
+        "title": "Curtains rise on a vibrant cultural spectacle in Thrissur",
+        "url": "https://www.thehindu.com/news/national/kerala/curtains-rise-on-a-vibrant-cultural-spectacle-in-thrissur/article71765864.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-01-q30",
+      "question": "According to the recently released Critical Tech Atlas 2026, in how many of the 31 critical technologies does India rank among the top 10 countries?",
+      "options": [
+        "25",
+        "30",
+        "20",
+        "31"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "The Critical Tech Atlas 2026 report indicates that India ranks among the top 10 countries in 30 out of 31 critical technologies. However, the report also highlights that India's highly cited research and patent ownership remain limited despite this surge in research output.",
+      "background": "Reports like the Critical Tech Atlas assess a nation's capabilities and standing in key technological areas, which are crucial for economic growth, national security, and global competitiveness. While India shows strong research output, the challenge lies in translating this into high-impact innovation and intellectual property.",
+      "examRelevance": "India ranks among the top 10 countries in 30 of 31 critical technologies as per Critical Tech Atlas 2026.",
+      "tags": [
+        "Critical Tech Atlas 2026",
+        "India",
+        "Science & Technology",
+        "Research Output",
+        "Global Ranking"
+      ],
+      "source": {
+        "title": "Critical Tech Atlas 2026: India’s research output surges, but citation impact lags",
+        "url": "https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/critical-tech-atlas-2026-indias-research-output-surges-but-citation-impact-lags/article71765154.ece"
+      }
+    }
+  ]
+}
