@@ -1,0 +1,759 @@
+{
+  "id": "daily-2026-12-03",
+  "type": "daily",
+  "date": "2026-12-03",
+  "title": "Current Affairs — 03 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-03-q1",
+      "question": "In the World Chess Championship match, which player did India's defending champion Gukesh face in Game 7, which ended in a draw to arrest his slide?",
+      "options": [
+        "Javokhir Sindarov",
+        "Praggnanandhaa R",
+        "Arjun Erigaisi",
+        "Magnus Carlsen"
+      ],
+      "answerIndex": 0,
+      "category": "Sports",
+      "explanation": "Defending world champion Gukesh played against 20-year-old Javokhir Sindarov in Game 7 of the World Chess Championship in Geneva. Gukesh secured a draw to arrest his slide after suffering back-to-back losses, keeping the title race alive.",
+      "background": "The World Chess Championship features top international grandmasters competing for the prestigious title. Sindarov held a commanding lead following earlier wins in the match.",
+      "examRelevance": "World Chess Championship 2026 Game 7 = Gukesh drew against Javokhir Sindarov in Geneva",
+      "tags": [
+        "Gukesh",
+        "Javokhir Sindarov",
+        "World Chess Championship",
+        "Geneva"
+      ],
+      "source": {
+        "title": "World chess championship: Gukesh arrests slide with a draw against Sindarov in Game 7",
+        "url": "https://www.thehindu.com/sport/gukesh-arrests-slide-with-a-draw-against-sindarov-in-game-7/article71770788.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q2",
+      "question": "President Droupadi Murmu relieved which Union Minister of his Minister of State (MoS) duties following his resignation to return to Tamil Nadu?",
+      "options": [
+        "S. Jaishankar",
+        "Rajeev Chandrasekhar",
+        "Nirmala Sitharaman",
+        "L. Murugan"
+      ],
+      "answerIndex": 3,
+      "category": "Appointments",
+      "explanation": "President Droupadi Murmu officially relieved L. Murugan of his duties as Minister of State after he submitted his resignation. He stated his intention to return to Tamil Nadu to strengthen the BJP party apparatus in the State.",
+      "background": "Union Ministers holding MoS portfolios are appointed by the President on the advice of the Prime Minister under Article 75 of the Constitution.",
+      "examRelevance": "L. Murugan = Relieved of MoS duties by President Murmu after resignation to work in Tamil Nadu",
+      "tags": [
+        "L. Murugan",
+        "President Murmu",
+        "Resignation",
+        "Tamil Nadu"
+      ],
+      "source": {
+        "title": "President Murmu relieves L. Murugan of MoS duties after resignation",
+        "url": "https://www.thehindu.com/news/national/president-murmu-relieves-l-murugan-of-mos-duties-after-resignation/article71770777.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q3",
+      "question": "Which institution's newsletter from Andhra Pradesh recently won a Public Relations Society of India (PRSI) national award?",
+      "options": [
+        "Sankar Foundation",
+        "Simhachalam Devasthanam",
+        "CMR Textiles",
+        "KL University"
+      ],
+      "answerIndex": 0,
+      "category": "Awards & Honours",
+      "explanation": "The monthly newsletter published by the Sankar Foundation has bagged a prestigious PRSI national award. The recognition highlights excellence in public relations, institutional communication, and outreach publications.",
+      "background": "The Public Relations Society of India recognizes organizations and bodies that excel in public communication and publication standards annually.",
+      "examRelevance": "Sankar Foundation's monthly newsletter = Winner of PRSI national award",
+      "tags": [
+        "Sankar Foundation",
+        "PRSI national award",
+        "Newsletter",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "Sankar Foundation’s monthly newsletter wins PRSI national award",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/sankar-foundations-monthly-newsletter-wins-prsi-national-award/article71770565.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q4",
+      "question": "The Karnataka Cabinet recently approved the creation of a specialized AI university under which specific Act and title?",
+      "options": [
+        "Karnataka AI University Act, BRAINZ",
+        "Bengaluru Tech Varsity Act, AI-CORE",
+        "Mysuru Intelligence Act, SYNAPSE",
+        "Karnataka Digital University Act, CYBER"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "The Karnataka Cabinet approved the Karnataka AI University Act, establishing an institution under the name BRAINZ. This legislative move aims to boost artificial intelligence education and research infrastructure in the State.",
+      "background": "State governments frequently introduce specialized university legislation to cater to emerging sectors such as artificial intelligence, technology, and advanced sciences.",
+      "examRelevance": "Karnataka AI University Act = Approved by Cabinet under the name BRAINZ",
+      "tags": [
+        "Karnataka Cabinet",
+        "AI University",
+        "BRAINZ",
+        "Legislation"
+      ],
+      "source": {
+        "title": "Cabinet approves Karnataka AI University Act, BRAINZ",
+        "url": "https://www.thehindu.com/news/national/karnataka/cabinet-approves-karnataka-ai-university-act-brainz/article71770513.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q5",
+      "question": "According to reports in December 2026, Bengaluru has how many unsold luxury residential 'ghost homes' priced at 1 crore and above?",
+      "options": [
+        "35,400",
+        "50,500",
+        "80,200",
+        "1,20,000"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "A real estate analysis revealed that Bengaluru has 80,200 luxury residential 'ghost homes' priced at ₹1 crore and above. This surplus stems from a surge in luxury launches coupled with declining affordability and sluggish market demand.",
+      "background": "Urban housing inventories and unsold luxury properties serve as key indicators of urban real estate health and consumer purchasing power trends.",
+      "examRelevance": "Bengaluru luxury ghost homes (₹1 crore and above) = 80,200 units",
+      "tags": [
+        "Bengaluru",
+        "Real Estate",
+        "Ghost Homes",
+        "Economy"
+      ],
+      "source": {
+        "title": "Bengaluru has 80,200 swanky ‘ghost homes’ priced at ₹1 crore and above",
+        "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-has-80200-swanky-ghost-homes-priced-at-1-crore-and-above/article71770505.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q6",
+      "question": "Which high court recently held that prior approval under the Prevention of Corruption Act is not necessary to investigate accused officials involved in the Sabarimala gold theft case?",
+      "options": [
+        "Madras High Court",
+        "Kerala High Court",
+        "Delhi High Court",
+        "Karnataka High Court"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The Kerala High Court ruled that prior approval is not required to investigate officials accused in the Sabarimala gold theft case. The court noted that the pilferage of gold constitutes criminal conduct rather than an act committed in the discharge of official duties.",
+      "background": "Section 17A of the Prevention of Corruption Act deals with prior approval requirements for inquiring into decisions taken by public servants in official discharge.",
+      "examRelevance": "Sabarimala gold theft case = Kerala HC ruled prior approval under PC Act is unnecessary for investigation",
+      "tags": [
+        "Kerala High Court",
+        "Sabarimala",
+        "Gold Theft",
+        "Prevention of Corruption Act"
+      ],
+      "source": {
+        "title": "Prior approval not necessary to investigate accused officials in Sabarimala gold theft case, says Kerala HC",
+        "url": "https://www.thehindu.com/news/national/kerala/prior-approval-not-necessary-to-investigate-accused-officials-in-sabarimala-gold-theft-case-says-kerala-hc/article71769824.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q7",
+      "question": "India's women's cricket team is set to begin its inaugural campaign in which major tournament against England?",
+      "options": [
+        "World Test Championship",
+        "Commonwealth Cup",
+        "Asia Cup T20",
+        "Champions Trophy"
+      ],
+      "answerIndex": 3,
+      "category": "Sports",
+      "explanation": "The Indian women's cricket team will begin its inaugural Champions Trophy campaign by playing against England. Captain Smriti Mandhana and teammates expressed enthusiasm for the tournament as part of a packed international calendar.",
+      "background": "The introduction of marquee multi-nation women's tournaments expands the global footprint and competitive calendar of women's cricket.",
+      "examRelevance": "India women's cricket team inaugural Champions Trophy campaign = Opening match against England",
+      "tags": [
+        "Smriti Mandhana",
+        "Champions Trophy",
+        "Cricket",
+        "England"
+      ],
+      "source": {
+        "title": "India to begin inaugural Champions Trophy campaign against England",
+        "url": "https://www.thehindu.com/sport/india-women-to-begin-inaugral-champions-trophy-campaign-against-england/article71770205.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q8",
+      "question": "The Karnataka Cabinet cleared the repeal of which controversial legislation during its cabinet meeting in December 2026?",
+      "options": [
+        "Land Reforms Act",
+        "APMC Amendment Act",
+        "Anti-conversion Act",
+        "Cow Slaughter Prohibition Act"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The Karnataka Cabinet cleared the repeal of the controversial anti-conversion Act. The decision follows continuous public demands and representations from minority communities like Christians and Muslims for a rollback.",
+      "background": "State-level religious freedom or anti-conversion laws have been subjects of intense legal, political, and social debate across India.",
+      "examRelevance": "Karnataka Cabinet = Cleared the repeal of the anti-conversion Act",
+      "tags": [
+        "Karnataka Cabinet",
+        "Anti-conversion Act",
+        "Repeal",
+        "Polity"
+      ],
+      "source": {
+        "title": "Karnataka Cabinet clears repeal of anti-conversion Act",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cabinet-clears-repeal-of-anti-conversion-act/article71770625.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q9",
+      "question": "Chief Justice of India Surya Kant recently remarked that friction between institutions is not a crisis, but rather demonstrates what in action?",
+      "options": [
+        "Executive dominance",
+        "Judicial overreach",
+        "Democratic failure",
+        "The Constitution at work"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Addressing institutional dynamics, Chief Justice of India Surya Kant stated that friction between institutions should not be viewed as a crisis, but rather as evidence of 'the Constitution at work'. He emphasized that upholding the Constitution is a shared responsibility.",
+      "background": "Checks and balances among the legislature, executive, and judiciary are foundational principles of India's constitutional democracy.",
+      "examRelevance": "CJI Surya Kant = Stated that institutional friction shows the Constitution at work",
+      "tags": [
+        "CJI Surya Kant",
+        "Supreme Court",
+        "Constitution",
+        "Governance"
+      ],
+      "source": {
+        "title": "Friction between institutions not a crisis, it shows the Constitution at work: CJI Surya Kant",
+        "url": "https://www.thehindu.com/news/national/friction-between-institutions-not-a-crisis-it-shows-the-constitution-at-work-cji-surya-kant/article71770383.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q10",
+      "question": "Which organization recently launched a Center of Excellence (CoE) focused on EV and battery logistics?",
+      "options": [
+        "Blue Dart Aviation",
+        "DHL Supply Chain",
+        "FedEx Express",
+        "Delhivery Logistics"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "DHL Supply Chain announced the launch of a specialized Center of Excellence (CoE) dedicated to electric vehicle (EV) and battery logistics to cater to the growing green mobility supply chain ecosystem.",
+      "background": "Centers of Excellence in logistics support specialized handling, safety protocols, and supply chain efficiencies for electric vehicle components and lithium-ion batteries.",
+      "examRelevance": "DHL Supply Chain = Launched EV and battery logistics Center of Excellence",
+      "tags": [
+        "DHL Supply Chain",
+        "EV logistics",
+        "Center of Excellence",
+        "Business"
+      ],
+      "source": {
+        "title": "DHL Supply Chain launches EV, battery logistics CoE",
+        "url": "https://www.thehindu.com/business/dhl-supply-chain-launches-ev-battery-logistics-coe/article71770547.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q11",
+      "question": "India and the United States recently wrapped up a three-day round of talks concerning which phase of their bilateral trade discussions?",
+      "options": [
+        "Critical Minerals Partnership",
+        "First phase of trade pact",
+        "Defense Procurement Accord",
+        "Comprehensive Free Trade Agreement"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "India and the U.S. wrapped up three days of intensive talks focusing on the first phase of their bilateral trade agreement. The discussions follow earlier contours finalized for the BTA amid evolving tariff landscapes.",
+      "background": "Bilateral trade agreements between India and the United States seek to expand market access, address tariff concerns, and strengthen economic partnerships.",
+      "examRelevance": "India-US talks = Concluded three-day negotiations on the first phase of trade pact",
+      "tags": [
+        "India-US relations",
+        "Trade pact",
+        "Bilateral talks",
+        "Economy"
+      ],
+      "source": {
+        "title": "India, U.S. wrap up three-day talks on first phase of trade pact",
+        "url": "https://www.thehindu.com/news/national/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact/article71770603.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q12",
+      "question": "India and Bangladesh recently held discussions regarding border demarcation in which specific geographical sectors?",
+      "options": [
+        "Coastal marshlands",
+        "Riverine sectors",
+        "Desert border posts",
+        "Mountainous passes"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Delegates from India and Bangladesh held high-level talks concerning border demarcation in riverine sectors, which included plans for constructing 'special pole type pillars' in rivers and stream areas.",
+      "background": "Border management between India and neighboring countries involves complex riverine boundaries requiring specialized demarcation techniques due to shifting river courses.",
+      "examRelevance": "India-Bangladesh talks = Focused on riverine sector border demarcation using special pole type pillars",
+      "tags": [
+        "India-Bangladesh",
+        "Border demarcation",
+        "Riverine sectors",
+        "International relations"
+      ],
+      "source": {
+        "title": "India, Bangladesh discuss border demarcation in riverine sectors",
+        "url": "https://www.thehindu.com/news/national/india-bangladesh-discuss-border-demarcation-in-riverine-sectors/article71770366.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q13",
+      "question": "Which city's corporation recently demolished encroachments near the Christian Medical College (CMC) to improve pedestrian safety?",
+      "options": [
+        "Coimbatore Corporation",
+        "Chennai Corporation",
+        "Vellore Corporation",
+        "Madurai Corporation"
+      ],
+      "answerIndex": 2,
+      "category": "Miscellaneous",
+      "explanation": "The Vellore Corporation carried out a demolition drive against commercial and unauthorized encroachments near the Christian Medical College (CMC) to clear walkways and enhance pedestrian safety.",
+      "background": "Urban civic bodies frequently undertake anti-encroachment drives around major medical and educational institutions to ease heavy traffic congestion and protect pedestrian zones.",
+      "examRelevance": "Vellore Corporation = Demolished encroachments near CMC for pedestrian safety",
+      "tags": [
+        "Vellore Corporation",
+        "CMC",
+        "Encroachments",
+        "Urban safety"
+      ],
+      "source": {
+        "title": "Vellore Corpn. demolishes encroachments near CMCto improve pedestrian safety",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/vellore-corpn-demolishes-encroachments-near-cmcto-improve-pedestrian-safety/article71769398.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q14",
+      "question": "The Bharatiya Vidya Bhavan recently inaugurated its 17th All-India Principals' Conference in which State?",
+      "options": [
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka"
+      ],
+      "answerIndex": 1,
+      "category": "Art & Culture",
+      "explanation": "The 17th All-India Principals' Conference organized by Bharatiya Vidya Bhavan commenced with educational leaders gathering to discuss academic excellence, values, and pedagogical innovations.",
+      "background": "Bharatiya Vidya Bhavan is an educational trust promoting Indian art, culture, and value-based education through numerous schools and institutions across India.",
+      "examRelevance": "Bharatiya Vidya Bhavan 17th All-India Principals' Conference = Held in Tamil Nadu",
+      "tags": [
+        "Bharatiya Vidya Bhavan",
+        "Principals' Conference",
+        "Education",
+        "Tamil Nadu"
+      ],
+      "source": {
+        "title": "Bharatiya Vidya Bhavan’s 17th All-India principals’ conference begins in city",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/bharatiya-vidya-bhavans-17th-all-india-principals-conference-begins-in-city/article71770679.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q15",
+      "question": "The Karnataka Cabinet approved 'Cauvery VI Stage' project proposals under which administrative department or sector?",
+      "options": [
+        "Rural Employment",
+        "Power Generation",
+        "Highway Expansion",
+        "Water Supply and Infrastructure"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "The Karnataka Cabinet officially approved the Cauvery Water Supply Scheme Stage VI, aimed at augmenting drinking water infrastructure and distribution networks for urban agglomerations.",
+      "background": "Multi-stage Cauvery water supply projects are critical infrastructure undertakings designed to meet Bengaluru's escalating domestic water demands.",
+      "examRelevance": "Cauvery VI Stage project = Approved by the Karnataka Cabinet",
+      "tags": [
+        "Karnataka Cabinet",
+        "Cauvery VI Stage",
+        "Water supply",
+        "Infrastructure"
+      ],
+      "source": {
+        "title": "Karnataka Cabinet: Cauvery VI Stage approved",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cabinet-cauvery-vi-stage-approved/article71770518.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q16",
+      "question": "Which organization in Hyderabad and Warangal conducted searches on NGO premises over alleged Maoist funding links involving Gade Innaiah?",
+      "options": [
+        "Central Bureau of Investigation (CBI)",
+        "National Investigation Agency (NIA)",
+        "Serious Fraud Investigation Office (SFIO)",
+        "Enforcement Directorate (ED)"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The Enforcement Directorate (ED) carried out raids and searches at various NGO premises located in Hyderabad and Warangal as part of an investigation into alleged Maoist funding links connected to Gade Innaiah.",
+      "background": "The ED investigates economic offenses, money laundering, and financial channels associated with banned extremist organizations under the Prevention of Money Laundering Act (PMLA).",
+      "examRelevance": "ED searches in Hyderabad and Warangal = Targeting NGO premises over alleged Maoist funding links of Gade Innaiah",
+      "tags": [
+        "Enforcement Directorate",
+        "Hyderabad",
+        "Maoist funding",
+        "Gade Innaiah"
+      ],
+      "source": {
+        "title": "ED searches NGO premises in Hyderabad, Warangal over alleged Maoist funding links of Gade Innaiah",
+        "url": "https://www.thehindu.com/news/national/telangana/ed-searches-ngo-premises-in-hyderabad-warangal-over-alleged-maoist-funding-links-of-gade-innaiah/article71769720.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q17",
+      "question": "In which district did the third phase of gram panchayat polls conclude peacefully with a voter turnout of 82.88%?",
+      "options": [
+        "Anantapur district",
+        "NTR district",
+        "Tirupati district",
+        "Visakhapatnam district"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The third phase of gram panchayat elections concluded successfully in Andhra Pradesh's NTR district, covering 72 gram panchayats across mandals like A. Konduru and Tiruvuru with an overall voter turnout of 82.88%.",
+      "background": "Grassroots local body elections in rural India are managed by State Election Commissions to strengthen decentralized democratic governance.",
+      "examRelevance": "NTR district gram panchayat polls (Phase 3) = Recorded 82.88% voter turnout across 72 gram panchayats",
+      "tags": [
+        "NTR district",
+        "Gram Panchayat polls",
+        "Andhra Pradesh",
+        "Voter turnout"
+      ],
+      "source": {
+        "title": "Third phase of gram panchayat polls concludes peacefully in NTR district",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/third-phase-of-gram-panchayat-polls-concludes-peacefully-in-ntr-district/article71770341.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q18",
+      "question": "Which organization in Telangana conducted operations that busted a call centre racket targeting US loan applicants and arrested 29 individuals?",
+      "options": [
+        "Central Bureau of Investigation (CBI) Cyber Cell",
+        "State Intelligence Bureau (SIB)",
+        "National Crime Records Bureau (NCRB)",
+        "Special Operations Team (SOT) and Cyber Crime Police"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "The Special Operations Teams (SOT) of Narsingi along with Cyber Crime police successfully busted a fraudulent call centre operating in Telangana that targeted US loan applicants, resulting in 29 arrests and the seizure of electronic equipment.",
+      "background": "Cybercrime units frequently crack down on illegal international call centres engaging in financial fraud, identity theft, and predatory online loan scams.",
+      "examRelevance": "Telangana SOT and Cyber Crime police = Busted call centre scam targeting US loan applicants with 29 arrests",
+      "tags": [
+        "Call centre racket",
+        "Telangana Police",
+        "Cyber crime",
+        "US loan scam"
+      ],
+      "source": {
+        "title": "Police bust call centre racket targeting US loan applicants, 29 held",
+        "url": "https://www.thehindu.com/news/national/telangana/police-bust-call-centre-racket-targeting-us-loan-applicants-29-held/article71769857.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q19",
+      "question": "The chairman of CMR Textiles recently donated a 16 kg silver Nandi idol adorned with gold horns to which prominent temple in Andhra Pradesh?",
+      "options": [
+        "Tirumala Venkateswara temple",
+        "Kanaka Durga temple",
+        "Srisailam temple",
+        "Simhachalam temple"
+      ],
+      "answerIndex": 2,
+      "category": "Art & Culture",
+      "explanation": "The chairman of CMR Textiles made a religious offering by donating a 16 kg silver Nandi idol featuring gold horns to the renowned Srisailam temple in Andhra Pradesh.",
+      "background": "Prominent business leaders frequently donate precious metal artifacts and ornaments to historical and revered religious shrines across India.",
+      "examRelevance": "CMR Textiles chairman donation = 16kg silver Nandi with gold horns given to Srisailam temple",
+      "tags": [
+        "CMR Textiles",
+        "Srisailam temple",
+        "Silver Nandi",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "CMR Textile’s chairman donates 16kg silver Nandi with gold horns to Srisailam temple",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/cmr-textiles-chairman-donates-16kg-silver-nandi-with-gold-horns-to-srisailam-temple/article71770542.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q20",
+      "question": "HYDRAA recently secured lakes from further encroachments and disconnected illegal borewells in which regions of Telangana?",
+      "options": [
+        "Hafeezpet and Jinnaram",
+        "Gachibowli and Madhapur",
+        "Banjara Hills and Jubilee Hills",
+        "Kukatpally and Secunderabad"
+      ],
+      "answerIndex": 0,
+      "category": "Environment",
+      "explanation": "The Disaster Response and Asset Protection Agency (HYDRAA) carried out anti-encroachment operations in Hafeezpet and Jinnaram, successfully securing local lakes and disconnecting three illegal borewells.",
+      "background": "Urban water body protection agencies are tasked with safeguarding natural lakes and water tanks from illegal land grabbing and commercial encroachment.",
+      "examRelevance": "HYDRAA = Secured lakes in Hafeezpet and Jinnaram and disconnected illegal borewells",
+      "tags": [
+        "HYDRAA",
+        "Lake protection",
+        "Hafeezpet",
+        "Jinnaram"
+      ],
+      "source": {
+        "title": "HYDRAA secures lakes in Hafeezpet, Jinnaram from further encroachments; disconnects three illegal borewells",
+        "url": "https://www.thehindu.com/news/cities/Hyderabad/hydraa-secures-lakes-in-hafeezpet-jinnaram-from-further-encroachments-disconnects-three-illegal-borewells/article71770303.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q21",
+      "question": "A recent comprehensive study on Muthalappozhi fishing harbour accidents revealed how many deaths and missing cases reported between 2011 and 2026?",
+      "options": [
+        "72 deaths and missing cases",
+        "28 deaths and missing cases",
+        "105 deaths and missing cases",
+        "45 deaths and missing cases"
+      ],
+      "answerIndex": 0,
+      "category": "Miscellaneous",
+      "explanation": "A new study highlighting safety hazards at the Muthalappozhi harbour recorded a total of 72 deaths and missing cases involving fishermen and travelers between the years 2011 and 2026, prompting calls for a comprehensive rehabilitation program.",
+      "background": "Harbour mouth safety issues, turbulent waters, and navigational hazards have made Muthalappozhi a frequent site of maritime accidents for coastal fishing communities.",
+      "examRelevance": "Muthalappozhi study (2011-2026) = Reported 72 deaths and missing cases among survivors and fishermen",
+      "tags": [
+        "Muthalappozhi",
+        "Fishermen safety",
+        "Kerala",
+        "Maritime study"
+      ],
+      "source": {
+        "title": "Muthalappozhi deaths: New study calls for comprehensive rehabilitation programme for survivors",
+        "url": "https://www.thehindu.com/news/cities/Thiruvananthapuram/muthalappozhi-deaths-new-study-calls-for-comprehensive-rehabilitation-programme-for-survivors/article71770222.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q22",
+      "question": "The Netherlands Ambassador recently walked through cotton fields interacting with tribal women farmers in which district of Andhra Pradesh?",
+      "options": [
+        "Alluri Sitharama Raju district",
+        "Vizianagaram district",
+        "Visakhapatnam district",
+        "Parvathipuram Manyam"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "The Ambassador of the Netherlands undertook a field visit to walk through cotton cultivation fields and interact directly with tribal women farmers in the Parvathipuram Manyam district.",
+      "background": "International diplomatic visits to rural agricultural districts often focus on sustainable farming practices, women's empowerment, and bilateral agrarian cooperation.",
+      "examRelevance": "Dutch Ambassador field visit = Walked cotton fields with tribal women farmers in Parvathipuram Manyam",
+      "tags": [
+        "Dutch Ambassador",
+        "Tribal farmers",
+        "Parvathipuram Manyam",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "Dutch Ambassador walks cotton fields with tribal women farmers in Parvathipuram Manyam",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/dutch-ambassador-walks-cotton-fields-with-tribal-women-farmers-in-parvathipuram-manyam/article71770171.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q23",
+      "question": "The Delhi High Court appointed an arbitrator to resolve dues amounting to approximately ₹1,300 crore between GAIL and which company?",
+      "options": [
+        "Deepak Fertilisers",
+        "Rashtriya Chemicals and Fertilizers (RCF)",
+        "Nagarjuna Fertilizers and Chemicals Limited (NFCL)",
+        "Coromandel International"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "The Delhi High Court intervened to appoint an arbitrator to resolve a high-value commercial dispute involving around ₹1,300 crore in dues between GAIL (India) Limited and Nagarjuna Fertilizers and Chemicals Limited (NFCL).",
+      "background": "Arbitration appointments by high courts facilitate swift, out-of-court commercial dispute resolutions for major public sector undertakings and corporate entities.",
+      "examRelevance": "Delhi HC = Appointed arbitrator in GAIL and NFCL ₹1,300 crore dues dispute",
+      "tags": [
+        "Delhi High Court",
+        "GAIL",
+        "NFCL",
+        "Arbitration"
+      ],
+      "source": {
+        "title": "Delhi HC appoints arbitrator in GAIL NFCL dues row",
+        "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/delhi-hc-appoints-arbitrator-in-gails-rs-1300-cr-nfcl-dues-row/articleshow/136389796.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q24",
+      "question": "The Kerala High Court directed the Travancore Devaswom Board (TDB) to allot space for enhancing cardiac care facilities at which prominent pilgrim center?",
+      "options": [
+        "Sabarimala Sannidhanam",
+        "Padmanabhaswamy Temple",
+        "Attukal Bhagavathy Temple",
+        "Guruvayur Temple"
+      ],
+      "answerIndex": 0,
+      "category": "Miscellaneous",
+      "explanation": "The Kerala High Court issued directives to the Travancore Devaswom Board (TDB) to allocate adequate space for strengthening cardiac care infrastructure and emergency medical response arrangements at Sabarimala Sannidhanam.",
+      "background": "Providing robust emergency healthcare and cardiac units for pilgrims during peak pilgrimage seasons is a priority for managing mass gatherings in high-altitude temple terrain.",
+      "examRelevance": "Kerala HC directive = TDB to allot space for enhanced cardiac care at Sabarimala Sannidhanam",
+      "tags": [
+        "Kerala High Court",
+        "Sabarimala Sannidhanam",
+        "TDB",
+        "Cardiac care"
+      ],
+      "source": {
+        "title": "Kerala HC directs TDB to allot space to enhance cardiac care facilities at Sabarimala Sannidhanam",
+        "url": "https://www.thehindu.com/news/national/kerala/kerala-hc-directs-tdb-to-allot-space-to-enhance-cardiac-care-facilities-at-sabarimala-sannidhanam/article71770086.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q25",
+      "question": "The Karnataka government announced it will frame a special law to protect Kannada identity and send a fresh proposal on what to the Centre?",
+      "options": [
+        "Classical language funding",
+        "Legislative Council expansion",
+        "State flag",
+        "State anthem recognition"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Karnataka government announced legislative steps to frame a new law aimed at protecting Kannada identity and cultural heritage, alongside submitting a fresh formal proposal regarding a State flag to the Union Government.",
+      "background": "Proposals concerning distinct state flags involve delicate constitutional and federal considerations under the Union of India framework.",
+      "examRelevance": "Karnataka government = To frame law protecting Kannada identity and send fresh State flag proposal to Centre",
+      "tags": [
+        "Karnataka",
+        "Kannada identity",
+        "State flag",
+        "Polity"
+      ],
+      "source": {
+        "title": "Karnataka to frame law to protect Kannada identity; fresh proposal on state flag to be sent to Centre",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-to-frame-law-to-protect-kannada-identity-fresh-proposal-on-state-flag-to-be-sent-to-centre/article71770653.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q26",
+      "question": "KL University announced the holding of its 16th convocation where how many research scholars were awarded PhD degrees?",
+      "options": [
+        "95",
+        "157",
+        "210",
+        "120"
+      ],
+      "answerIndex": 1,
+      "category": "Miscellaneous",
+      "explanation": "KL University scheduled its 16th convocation ceremony, during which a total of 157 research scholars were slated to receive their PhD degrees, along with numerous gold and silver medals awarded for academic excellence.",
+      "background": "University convocations mark the formal graduation of undergraduate, postgraduate, and doctoral students, highlighting institutional research output.",
+      "examRelevance": "KL University 16th Convocation = 157 research scholars awarded PhD degrees",
+      "tags": [
+        "KL University",
+        "Convocation",
+        "PhD degrees",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "KL University to hold 16th convocation on December 5",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/kl-university-to-hold-16th-convocation-on-december-5/article71769795.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q27",
+      "question": "The Odisha Police arrested a resident from which State over alleged links with the terror group Al-Qaeda?",
+      "options": [
+        "West Bengal",
+        "Jharkhand",
+        "Bihar",
+        "Uttar Pradesh"
+      ],
+      "answerIndex": 2,
+      "category": "Defence",
+      "explanation": "Odisha Police arrested a Bihar man over suspected links with Al-Qaeda, prompting the National Investigation Agency (NIA) to join the probe to investigate potential involvement of other conspirators.",
+      "background": "Counter-terrorism operations across state borders involve coordination between local state police forces and central agencies like the NIA.",
+      "examRelevance": "Odisha Police arrest = Bihar man arrested over alleged Al-Qaeda links, with NIA joining probe",
+      "tags": [
+        "Odisha Police",
+        "Bihar",
+        "Al-Qaeda",
+        "NIA"
+      ],
+      "source": {
+        "title": "Odisha Police arrest Bihar man over alleged Al-Qaeda links",
+        "url": "https://www.thehindu.com/news/national/odisha/odisha-police-arrest-bihar-man-over-alleged-al-qaeda-links/article71770975.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q28",
+      "question": "The CBI registered a case against an individual who was allegedly posing as a functionary of which high-level office to cheat people regarding government jobs?",
+      "options": [
+        "Cabinet Secretariat",
+        "Prime Minister's Office (PMO)",
+        "NITI Aayog",
+        "Union Public Service Commission (UPSC)"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The Central Bureau of Investigation (CBI) registered a criminal case against a man who posed as a Prime Minister's Office (PMO) functionary with connections in the Railways Ministry to cheat aspirants on the pretext of securing government jobs.",
+      "background": "Impersonation of high-ranking government officials to commit job racketing and fraud is investigated by federal agencies like the CBI.",
+      "examRelevance": "CBI case = Registered against man posing as PMO functionary to cheat job seekers",
+      "tags": [
+        "CBI",
+        "PMO",
+        "Impersonation",
+        "Fraud"
+      ],
+      "source": {
+        "title": "CBI registers case against man allegedly posing as PMO functionary",
+        "url": "https://www.thehindu.com/news/national/cbi-registers-case-against-man-allegedly-posing-as-pmo-functionary/article71770335.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q29",
+      "question": "Farmers protesting outside the Haryana Chief Minister's office sought higher prices for which specific crop?",
+      "options": [
+        "Paddy",
+        "Sugarcane",
+        "Cotton",
+        "Wheat"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Farmers organized a protest camp outside the Haryana Chief Minister's office demanding higher state-advised prices for sugarcane, leading to discussions facilitated by the district administration for a meeting with Chief Minister Nayab Saini.",
+      "background": "Sugarcane pricing involves State Agreed Prices (SAP) announced by state governments over and above the Fair and Remunerative Price (FRP) fixed by the Centre.",
+      "examRelevance": "Haryana farmer protest = Demanding higher sugarcane prices",
+      "tags": [
+        "Haryana",
+        "Farmers protest",
+        "Sugarcane price",
+        "Nayab Saini"
+      ],
+      "source": {
+        "title": "Farmers set up protest camp outside Haryana CM’s office, seek higher sugarcane price",
+        "url": "https://www.thehindu.com/news/national/haryana//article71770181.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-03-q30",
+      "question": "The Uttar Pradesh Public Service Commission (UPPSC) ruled out the postponement of which examination scheduled for December 6 despite aspirants staging sit-in protests?",
+      "options": [
+        "Main exam",
+        "Screening test",
+        "Interview round",
+        "Preliminary exam"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "The Uttar Pradesh Public Service Commission (UPPSC) firmly ruled out any postponement of its upcoming December 6 preliminary examination, stating that no competent court had issued a stay order despite ongoing student protests outside its office.",
+      "background": "Civil services and public commission examination schedules often witness intense aspirant mobilization and administrative defense of exam calendars.",
+      "examRelevance": "UPPSC preliminary exam (Dec 6) = Commission ruled out postponement amidst protests",
+      "tags": [
+        "UPPSC",
+        "Preliminary exam",
+        "Protests",
+        "Uttar Pradesh"
+      ],
+      "source": {
+        "title": "Aspirants continue sit-in protest outside UPPSC office over their demands",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/aspirants-continue-sit-in-protest-outside-uppsc-office-over-their-demands/article71770066.ece"
+      }
+    }
+  ]
+}
