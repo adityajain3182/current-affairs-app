@@ -1,0 +1,759 @@
+{
+  "id": "daily-2026-12-04",
+  "type": "daily",
+  "date": "2026-12-04",
+  "title": "Current Affairs — 04 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-04-q1",
+      "question": "Which naval ship's captain and crew were conferred a Letter of Commendation for 'exceptional bravery' during a Red Sea rescue operation supporting a distressed oil tanker?",
+      "options": [
+        "INS Kochi",
+        "INS Kolkata",
+        "INS Vikrant",
+        "INS Visakhapatnam"
+      ],
+      "answerIndex": 3,
+      "category": "Defence",
+      "explanation": "Captain Brijesh Nambiar and the crew of the Indian Navy ship INS Visakhapatnam have been conferred a Letter of Commendation for their exceptional bravery and support to an oil tanker when it was in distress in the Red Sea.",
+      "background": "The Indian Navy has increasingly deployed frontline warships like INS Visakhapatnam to secure critical international shipping lanes, particularly amidst rising maritime security threats near the Red Sea and Gulf of Aden.",
+      "examRelevance": "Captain Brijesh Nambiar & INS Visakhapatnam = Awarded Letter of Commendation for Red Sea rescue",
+      "tags": [
+        "INS Visakhapatnam",
+        "Indian Navy",
+        "Red Sea",
+        "Defence"
+      ],
+      "source": {
+        "title": "Indian ship captain, crew win ‘exceptional bravery’ awards for Red Sea rescue",
+        "url": "https://www.thehindu.com/news/national/indian-ship-captain-crew-win-exceptional-bravery-awards-for-red-sea-rescue/article68392826.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q2",
+      "question": "Who has been appointed as the new Chief Executive Officer (CEO) of Twitch, succeeding Dan Clancy?",
+      "options": [
+        "Stephen Gillett",
+        "John Murphy",
+        "Dilhan Pillay Sandrasegara",
+        "Jensen Huang"
+      ],
+      "answerIndex": 0,
+      "category": "Appointments",
+      "explanation": "Discord chairman Stephen Gillett has been appointed as the new CEO of Twitch, succeeding Dan Clancy.",
+      "background": "Twitch is a leading live streaming platform primarily focused on video game live streaming. Leadership transitions in major tech and social media companies frequently figure in competitive exams under corporate appointments.",
+      "examRelevance": "Stephen Gillett = New CEO of Twitch (succeeding Dan Clancy)",
+      "tags": [
+        "Stephen Gillett",
+        "Twitch",
+        "Appointments",
+        "Discord"
+      ],
+      "source": {
+        "title": "Discord chair Stephen Gillett is Twitch's new CEO",
+        "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/twitch-names-discord-chairman-stephen-gillett-as-ceo-succeeds-dan-clancy/articleshow/136437171.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q3",
+      "question": "What was the total number of companies that launched Initial Public Offerings (IPOs) in India in 2026, marking the highest count since 1996?",
+      "options": [
+        "111",
+        "1067",
+        "123",
+        "103"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "Corporate India raised a record-breaking ₹1.77 lakh crore through IPOs in 2026, with a record 123 companies launching Initial Public Offerings, eclipsing the previous year's 103 companies.",
+      "background": "The primary market boomed in 2026, matching figures not seen since 1996 when 1,067 companies tapped the primary market. This reflects strong retail and institutional participation in India's capital markets.",
+      "examRelevance": "2026 IPO milestone = 123 companies raised ₹1.77 lakh crore",
+      "tags": [
+        "IPO",
+        "Economy",
+        "India Inc",
+        "Stock Market"
+      ],
+      "source": {
+        "title": "Record 123 companies launch IPOs in 2026 as India Inc raises Rs 1.77 lakh crore",
+        "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/india-inc-raises-record-rs-1-77-lakh-crore-through-ipos-in-2026/articleshow/136436999.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q4",
+      "question": "Which State government hiked sugarcane prices, setting the rate for the early variety at ₹450 per quintal?",
+      "options": [
+        "Punjab",
+        "Maharashtra",
+        "Haryana",
+        "Uttar Pradesh"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "The Uttar Pradesh government hiked sugarcane prices, announcing that the early variety would fetch ₹450 per quintal, while noting that farmers have received payments worth ₹3,000 crore in the current crushing season.",
+      "background": "Sugarcane pricing (State Advised Prices vs. Fair and Remunerative Prices) is a major political and economic issue in agrarian States like Uttar Pradesh, directly impacting millions of cane growers.",
+      "examRelevance": "Uttar Pradesh sugarcane price = ₹450 per quintal for early variety",
+      "tags": [
+        "Sugarcane",
+        "Uttar Pradesh",
+        "Agriculture",
+        "Economy"
+      ],
+      "source": {
+        "title": "Uttar Pradesh hikes sugarcane prices; early variety to fetch ₹450 per quintal",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-hikes-sugarcane-prices-early-variety-to-fetch-450-per-quintal/article71773736.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q5",
+      "question": "Which institution's panel in Assam recently recommended 'shoot-at-sight' orders along the Bangladesh border to check infiltration?",
+      "options": [
+        "Assam Accord Implementation Committee",
+        "North-Eastern Council",
+        "Brahmaputra Board",
+        "Guwahati High Commission"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "An Assam panel headed by Assam Accord Implementation Minister Atul Bora recommended shoot-at-sight orders along the international border with Bangladesh to check illegal infiltration, alongside physical and technological barriers.",
+      "background": "Border security and illegal immigration have been central to Assam's political landscape since the signing of the historic 1985 Assam Accord between the Government of India and leaders of the Assam Movement.",
+      "examRelevance": "Assam panel headed by Atul Bora recommended shoot-at-sight orders along Bangladesh border",
+      "tags": [
+        "Assam",
+        "Bangladesh Border",
+        "Infiltration",
+        "Atul Bora"
+      ],
+      "source": {
+        "title": "Assam panel recommends shoot-at-sight orders along Bangladesh border to check infiltration",
+        "url": "https://www.thehindu.com/news/national/assam/assam-panel-recommends-shoot-at-sight-orders-along-bangladesh-border-to-check-infiltration/article71773536.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q6",
+      "question": "Who became the first Indian seafarer to address the United Nations Security Council (UNSC), flagging security threats to commercial shipping?",
+      "options": [
+        "Captain Avhilash Rawat",
+        "Captain Brijesh Nambiar",
+        "Captain Rahul Gandhi",
+        "Captain Satyanarayana"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "In a historic first, Indian Ship Master Captain Avhilash Rawat addressed the United Nations Security Council (UNSC), declaring that no commercial vessel should be a battlefield and urging stakeholders to review maritime security protocols.",
+      "background": "The address highlights the growing vulnerability of merchant mariners and commercial vessels amidst geopolitical conflicts and attacks near crucial choke points like the Red Sea and Hormuz Strait.",
+      "examRelevance": "Captain Avhilash Rawat = First Indian seafarer to address UNSC on maritime security",
+      "tags": [
+        "UNSC",
+        "Captain Avhilash Rawat",
+        "Maritime Security",
+        "International"
+      ],
+      "source": {
+        "title": "No commercial vessels should be a battlefield: In a first, Indian seafarer addresses UNSC, flags security threats",
+        "url": "https://www.thehindu.com/news/national/no-commercial-vessels-should-be-a-battlefield-in-a-first-indian-seafarer-addresses-unsc-flags-security-threats/article71774649.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q7",
+      "question": "Which global organization warned that a supersized El Niño will persist into 2027, potentially pushing millions more into acute food insecurity?",
+      "options": [
+        "Food and Agriculture Organization (FAO)",
+        "United Nations Environment Programme (UNEP)",
+        "World Meteorological Organization (WMO)",
+        "Intergovernmental Panel on Climate Change (IPCC)"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "The World Meteorological Organization (WMO) warned that a supersized El Niño is set to persist into 2027, prolonging extreme weather risks and potentially pushing an additional 49 million people into acute food insecurity.",
+      "background": "El Niño is a climate pattern characterized by the warming of surface waters in the eastern tropical Pacific Ocean, severely disrupting global weather systems, monsoons, and agricultural yields.",
+      "examRelevance": "WMO warning = Supersized El Niño to persist into 2027",
+      "tags": [
+        "WMO",
+        "El Nino",
+        "Climate Change",
+        "Environment"
+      ],
+      "source": {
+        "title": "Supersized El Niño to persist into 2027, prolonging extreme weather risk: WMO",
+        "url": "https://www.thehindu.com/sci-tech/energy-and-environment/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/article71774650.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q8",
+      "question": "On which route will Air India deploy its newly retrofitted Boeing 787-8 starting January 1, featuring Business Class suites and Premium Economy seats?",
+      "options": [
+        "Bengaluru-London",
+        "Chennai-Frankfurt",
+        "Delhi-Paris",
+        "Mumbai-New York"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Air India announced it will deploy its retrofitted Boeing 787-8 aircraft on the Bengaluru-London route starting January 1, featuring 20 Business Class suites, 25 Premium Economy seats, and 205 Economy Class seats.",
+      "background": "Airlines are extensively upgrading their long-haul fleet cabins to enhance passenger experience and compete effectively with global carriers on key international business corridors.",
+      "examRelevance": "Air India retrofitted Boeing 787-8 route = Bengaluru-London from Jan 1",
+      "tags": [
+        "Air India",
+        "Boeing 787-8",
+        "Aviation",
+        "Bengaluru"
+      ],
+      "source": {
+        "title": "Air India to deploy retrofitted Boeing 787-8 on Bengaluru-London route from Jan. 1",
+        "url": "https://www.thehindu.com/news/national/karnataka/air-india-to-deploy-retrofitted-boeing-787-8-on-bengaluru-london-route-from-jan-1/article71773362.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q9",
+      "question": "Where is the All India Conference of Directors-General of Police and Inspectors-General of Police scheduled to be held, attended by Prime Minister Narendra Modi?",
+      "options": [
+        "New Delhi",
+        "Tirupati",
+        "Hyderabad",
+        "Varanasi"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "Prime Minister Narendra Modi is scheduled to attend the All India Conference of Directors-General of Police and Inspectors-General of Police in Tirupati on December 5 and 6, marking part of his historic three-day visit to the city.",
+      "background": "This high-level annual conference brings together top police leadership from across the country to discuss internal security challenges, policing reforms, and strategic intelligence coordination.",
+      "examRelevance": "DGP-IGP National Conference = Held in Tirupati",
+      "tags": [
+        "Tirupati",
+        "PM Modi",
+        "Police Conference",
+        "Internal Security"
+      ],
+      "source": {
+        "title": "Modi to begin three-day Tirupati visit on Dec. 4, longest for a PM",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/modi-to-stay-for-three-days-in-tirupati-from-dec-4-first-by-a-pm/article71773605.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q10",
+      "question": "Which State's Food Safety and Drug Administration (FDA) cracked down on fake refilling and misleading claims on packaged drinking water, setting penalties up to life imprisonment for fatal violations?",
+      "options": [
+        "Maharashtra",
+        "Karnataka",
+        "Tamil Nadu",
+        "Telangana"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The Maharashtra FDA tightened rules on packaged drinking water, prohibiting fake refilling and misleading claims, with violations involving unsafe water attracting fines up to ₹10 lakh and cases resulting in death leading to life imprisonment.",
+      "background": "State Food Safety and Drug Administrations regulate food safety standards under the Food Safety and Standards Authority of India (FSSAI) framework to protect consumers from adulteration and spurious products.",
+      "examRelevance": "Maharashtra FDA packaged water rules = Life imprisonment for fatal adulteration cases",
+      "tags": [
+        "Maharashtra FDA",
+        "Packaged Water",
+        "Consumer Safety",
+        "Food Safety"
+      ],
+      "source": {
+        "title": "Maharashtra FDA tightens rules on packaged drinking water; fake refilling, misleading claims prohibited",
+        "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-fda-tightens-rules-on-packaged-drinking-water-fake-refilling-misleading-claims-prohibited/article71773600.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q11",
+      "question": "Which prominent company was urged by U.S. President Donald Trump to face a 'tough but brief' antitrust probe while asserting that its chief must be free to build advanced chips?",
+      "options": [
+        "Qualcomm",
+        "Nvidia",
+        "Intel",
+        "AMD"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "U.S. President Donald Trump urged a tough but brief probe into Nvidia, stating that CEO Jensen Huang must remain free to build advanced chips.",
+      "background": "Nvidia has become one of the world's most valuable companies driven by soaring demand for artificial intelligence hardware, leading to heightened regulatory scrutiny over market dominance in semiconductors.",
+      "examRelevance": "Nvidia probe = Urged by Donald Trump, noting CEO Jensen Huang must build advanced chips",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Technology",
+        "Economy"
+      ],
+      "source": {
+        "title": "Trump urges tough but brief Nvidia probe",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-urges-tough-but-brief-nvidia-probe-says-huang-must-be-free-to-build-advanced-chips/articleshow/136437421.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q12",
+      "question": "Sara Duterte, whose case is set for a Senate trial over unexplained wealth charges, serves as the Vice President of which country?",
+      "options": [
+        "Thailand",
+        "Philippines",
+        "Malaysia",
+        "Indonesia"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Philippines Vice President Sara Duterte is set to face a Senate trial aimed at countering unexplained wealth charges against her.",
+      "background": "Political tensions and accountability trials involving high-ranking constitutional office holders are closely monitored developments in Southeast Asian democratic governance.",
+      "examRelevance": "Sara Duterte = Vice President of the Philippines facing Senate trial",
+      "tags": [
+        "Sara Duterte",
+        "Philippines",
+        "Senate Trial",
+        "International"
+      ],
+      "source": {
+        "title": "Philippines VP Sara Duterte to face Senate trial",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/philippines-vp-sara-duterte-to-face-senate-trial-seeks-to-counter-unexplained-wealth-charges/articleshow/136437363.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q13",
+      "question": "Which platform secured the rights to stream the Oscars in a five-year deal worth $415 million?",
+      "options": [
+        "Netflix",
+        "Disney+",
+        "YouTube",
+        "Amazon Prime Video"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "The Academy Awards (Oscars) are moving to YouTube under a five-year agreement worth $415 million, reflecting a shift in major cultural events toward digital video platforms.",
+      "background": "Traditional broadcast networks have faced changing viewership dynamics, prompting iconic ceremonies like the Oscars to partner with digital-first tech giants for wider global reach.",
+      "examRelevance": "Oscars streaming deal = YouTube to pay $415 million over five years",
+      "tags": [
+        "Oscars",
+        "YouTube",
+        "Media",
+        "Entertainment"
+      ],
+      "source": {
+        "title": "Oscars move to YouTube, but for less money",
+        "url": "https://economictimes.indiatimes.com/industry/media/entertainment/oscars-move-to-youtube-comes-at-a-lower-price-platform-to-pay-415-million-over-five-years/articleshow/136437260.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q14",
+      "question": "What is the name of the legislative measure that recently cleared the Rajya Sabha with 177 votes in favour, paving the way for 33% women's reservation in Parliament?",
+      "options": [
+        "Parliamentary Reforms Bill",
+        "Womens Empowerment Act",
+        "Representation of the People Amendment Bill",
+        "Delimitation Bill"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The Delimitation Bill cleared the Rajya Sabha with 177 votes in favour and 65 against, establishing legislative backing tied to women's reservation in Parliament.",
+      "background": "The landmark legislation forms a critical component of institutional restructuring and political representation reforms in contemporary Indian governance.",
+      "examRelevance": "Delimitation Bill = Cleared Rajya Sabha with 177 votes, enabling 33% women's reservation",
+      "tags": [
+        "Delimitation Bill",
+        "Rajya Sabha",
+        "Womens Reservation",
+        "Polity"
+      ],
+      "source": {
+        "title": "Delimitation Bill Parliament session: Key developments on Day 4",
+        "url": "https://www.thehindu.com/news/national/delimitation-bill-parliament-session-day-4-key-developments-congress-bjp-ncp-dmk-sp-ysrcp-tdp-aiadmk-brs/article71773448.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q15",
+      "question": "Which State's Food and Drug Administration (FDA) uncovered hundreds of medicines and medical devices being sold at up to 72 times their landing cost and approached the NPPA?",
+      "options": [
+        "Maharashtra",
+        "Gujarat",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "The Karnataka FDA conducted a price verification exercise and found that hundreds of medicines and medical devices were sold at up to 72 times their landing cost, prompting a letter to the National Pharmaceutical Pricing Authority (NPPA).",
+      "background": "The NPPA is the Indian government regulatory agency that controls and fixes prices of pharmaceutical drugs and medical devices to ensure affordability under the Drug (Prices Control) Order.",
+      "examRelevance": "Karnataka FDA finding = Medicines/devices marked up to 72 times landing cost",
+      "tags": [
+        "Karnataka FDA",
+        "NPPA",
+        "Medicine Prices",
+        "Healthcare"
+      ],
+      "source": {
+        "title": "Hundreds of medicines, medical devices sold at up to 72 times their landing cost, finds Karnataka FDA",
+        "url": "https://www.thehindu.com/news/cities/bangalore/hundreds-of-medicines-medical-devices-sold-at-up-to-72-times-their-landing-cost-karnataka-fda-finds/article71774383.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q16",
+      "question": "U.S. President Donald Trump signed an energy and infrastructure permitting bill into law that sets what target duration for major environmental reviews?",
+      "options": [
+        "Five-year target",
+        "One-year target",
+        "Six-month target",
+        "Two-year target"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "U.S. President Donald Trump signed an energy and infrastructure permitting bill into law that overhauls federal permitting by establishing a two-year target for major environmental reviews.",
+      "background": "Streamlining infrastructure project approvals through strict statutory deadlines is aimed at accelerating energy development and cutting bureaucratic delays in the United States.",
+      "examRelevance": "U.S. Permitting Law = Sets two-year target for major environmental reviews",
+      "tags": [
+        "Donald Trump",
+        "Infrastructure Bill",
+        "Environmental Review",
+        "United States"
+      ],
+      "source": {
+        "title": "Trump signs energy and infrastructure permitting Bill into law",
+        "url": "https://www.thehindu.com/news/international/trump-signs-energy-and-infrastructure-permitting-bill-into-law/article71774640.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q17",
+      "question": "Who is currently leading against reigning champion D. Gukesh in the World Chess Championship match where multiple consecutive draws have occurred?",
+      "options": [
+        "Ding Liren",
+        "Magnus Carlsen",
+        "Javokhir Sindarov",
+        "Praggnanandhaa R"
+      ],
+      "answerIndex": 2,
+      "category": "Sports",
+      "explanation": "Uzbek chess player Javokhir Sindarov maintained his lead over reigning champion D. Gukesh, holding a 5-3 lead as time runs out in the World Chess Championship after another draw.",
+      "background": "The World Chess Championship features elite global grandmasters competing in classical and tie-break formats to determine the undisputed world chess champion.",
+      "examRelevance": "World Chess Championship = Javokhir Sindarov leads D. Gukesh 5-3",
+      "tags": [
+        "D. Gukesh",
+        "Javokhir Sindarov",
+        "World Chess Championship",
+        "Sports"
+      ],
+      "source": {
+        "title": "Another day, another draw in World chess championship",
+        "url": "https://www.thehindu.com/sport/another-day-another-draw-in-world-chess-championship/article71774496.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q18",
+      "question": "Which country's sovereign wealth fund CEO recently stated that India is its best market in a decade?",
+      "options": [
+        "Temasek (Singapore)",
+        "GIC (Singapore)",
+        "ADIA (Abu Dhabi)",
+        "PIF (Saudi Arabia)"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Temasek CEO Dilhan Pillay Sandrasegara stated that India is the best market for Temasek in a decade, highlighting the economic potential and robust investment environment in the country.",
+      "background": "Temasek is a major global investment company owned by the Government of Singapore, with a substantial and growing portfolio in Indian startups, financial services, and green infrastructure.",
+      "examRelevance": "Temasek CEO Dilhan Pillay Sandrasegara = Declared India best market for Temasek in a decade",
+      "tags": [
+        "Temasek",
+        "Dilhan Pillay",
+        "Investment",
+        "Economy"
+      ],
+      "source": {
+        "title": "India best market for Temasek: CEO",
+        "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/india-best-market-for-temasek-in-a-decade-thats-its-power-dilhan-pillay-sandrasegara-ceo/articleshow/136433305.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q19",
+      "question": "Which automotive company has entered the passenger vehicle (PV) market with a investment commitment exceeding ₹27,000 crore?",
+      "options": [
+        "Mahindra & Mahindra",
+        "Reliance Mobility",
+        "JSW Motors",
+        "Tata Motors"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "JSW Motors has entered the passenger vehicle market with a major investment commitment exceeding ₹27,000 crore.",
+      "background": "The entry of JSW into passenger vehicles underscores the intense industrial competition and expansion into electric and traditional passenger mobility within the Indian automotive sector.",
+      "examRelevance": "JSW Motors = Entered PV market with over ₹27,000 crore investment commitment",
+      "tags": [
+        "JSW Motors",
+        "Passenger Vehicles",
+        "Automotive",
+        "Economy"
+      ],
+      "source": {
+        "title": "JSW Motors enters PV market with ₹27,000 cr bet",
+        "url": "https://economictimes.indiatimes.com/industry/auto/auto-news/jsw-motors-combat-enters-passenger-vehicle-market-with-over-rs-27000-crore-investment-commitment/articleshow/136431350.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q20",
+      "question": "Which Indian State's High Court was approached by the State Public Service Commission (UPPSC) against judgements quashing its APO and PCS prelims results?",
+      "options": [
+        "Uttarakhand High Court",
+        "Madhya Pradesh High Court",
+        "Allahabad High Court (Uttar Pradesh)",
+        "Patna High Court (Bihar)"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Uttar Pradesh Public Service Commission (UPPSC) moved the Allahabad High Court against orders quashing the preliminary examination results of the Provincial Civil Services (PCS)-2025 and APO examinations.",
+      "background": "Judicial reviews and challenges involving public service commission examination results are frequent subjects of legal litigation and governance discourse in Uttar Pradesh.",
+      "examRelevance": "UPPSC PCS-2025 prelims = Appealed in Allahabad High Court against cancellation orders",
+      "tags": [
+        "UPPSC",
+        "Allahabad High Court",
+        "Uttar Pradesh",
+        "Governance"
+      ],
+      "source": {
+        "title": "UPPSC moves Allahabad High Court against orders quashing APO, PCS prelims results",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/uppsc-moves-allahabad-high-court-against-orders-quashing-apo-pcs-prelims-results/article71774806.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q21",
+      "question": "Which country recently urged India to begin bilateral talks on the Ganga Water Treaty?",
+      "options": [
+        "Pakistan",
+        "Bangladesh",
+        "Bhutan",
+        "Nepal"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Bangladesh urged India to begin bilateral talks on the Ganga Water Treaty, noting that Dhaka had previously sent multiple letters seeking discussions.",
+      "background": "The Ganga Water Treaty is a landmark 30-year water-sharing agreement signed between India and Bangladesh in December 1996 regarding the sharing of Ganga/Ganges waters at Farakka.",
+      "examRelevance": "Bangladesh = Urged India to begin talks on renewing/implementing the Ganga Water Treaty",
+      "tags": [
+        "Ganga Water Treaty",
+        "Bangladesh",
+        "India",
+        "International Relations"
+      ],
+      "source": {
+        "title": "Bangladesh urges India to begin talks on Ganga Water Treaty",
+        "url": "https://www.thehindu.com/news/international/bangladesh-urges-india-to-begin-talks-on-ganga-water-treaty/article71774783.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q22",
+      "question": "Which tournament did the Indian team participate in, recording matches against Great Britain and Croatia in the ITTF Mixed Team World Cup?",
+      "options": [
+        "ITTF Mixed Team World Cup",
+        "Asian Table Tennis Cup",
+        "Commonwealth Table Tennis Series",
+        "World Table Tennis Championships"
+      ],
+      "answerIndex": 0,
+      "category": "Sports",
+      "explanation": "India competed against Great Britain and Croatia in the ITTF Mixed Team World Cup, looking to secure vital wins to strengthen qualification chances for Stage II.",
+      "background": "The ITTF Mixed Team World Cup is a premier international table tennis event that showcases team dynamics across male and female singles and doubles pairings.",
+      "examRelevance": "ITTF Mixed Team World Cup = India played Great Britain and Croatia",
+      "tags": [
+        "Table Tennis",
+        "ITTF Mixed Team World Cup",
+        "Sports",
+        "India"
+      ],
+      "source": {
+        "title": "India goes down to Great Britain and Croatia in ITTF Mixed Team World Cup",
+        "url": "https://www.thehindu.com/sport/india-goes-down-to-great-britain-and-croatia-in-ittf-mixed-team-world-cup/article71773833.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q23",
+      "question": "Which university in Tamil Nadu recently established a new 'Centre for Cybersecurity' to bolster technical research and education?",
+      "options": [
+        "SRM Institute of Science and Technology",
+        "Shiv Nadar University",
+        "Anna University",
+        "Vellore Institute of Technology"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "Shiv Nadar University has set up a specialized Centre for Cybersecurity to advance research, training, and academic programs addressing contemporary digital security threats.",
+      "background": "With the exponential growth of cyber threats, establishing dedicated institutional research centers is a key priority for higher education institutions in India.",
+      "examRelevance": "Shiv Nadar University = Established new Centre for Cybersecurity",
+      "tags": [
+        "Shiv Nadar University",
+        "Cybersecurity",
+        "Education",
+        "Technology"
+      ],
+      "source": {
+        "title": "Shiv Nadar University sets up Centre for Cybersecurity",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/shiv-nadar-university-sets-up-centre-for-cybersecurity/article71774126.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q24",
+      "question": "What is the name of the central government flagship borderland scheme launched three years ago in Arunachal Pradesh to build prosperous border communities, which villagers note is still awaiting promised tourism jobs?",
+      "options": [
+        "Pradhan Mantri Gram Sadak Yojana",
+        "Amrit Sarovar Mission",
+        "Border Area Development Programme",
+        "Vibrant Villages Programme"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "The Vibrant Villages Programme is a flagship central scheme launched three years ago to secure India's borders and develop prosperous communities in remote border villages, particularly in Arunachal Pradesh.",
+      "background": "The scheme focuses on comprehensive development of select villages in northern border areas to stem outmigration, boost tourism, and improve livelihood opportunities.",
+      "examRelevance": "Vibrant Villages Programme = Flagship borderland development scheme launched 3 years ago",
+      "tags": [
+        "Vibrant Villages Programme",
+        "Arunachal Pradesh",
+        "Schemes",
+        "Border Development"
+      ],
+      "source": {
+        "title": "Living on the borderline of development in Arunachal",
+        "url": "https://www.thehindu.com/news/national/arunachal-pradesh/living-on-the-borderline-of-development/article71770823.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q25",
+      "question": "In which State or Union Territory is the Kasaragod Government Medical College Hospital located, which has recently faced severe construction delays and contractual hurdles?",
+      "options": [
+        "Tamil Nadu",
+        "Karnataka",
+        "Andhra Pradesh",
+        "Kerala"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Kasaragod Government Medical College Hospital, located in Kerala, has faced prolonged construction delays, with civil works incomplete and contractors seeking to withdraw from electrical works.",
+      "background": "Delays in public healthcare infrastructure projects often lead to public agitations and administrative reviews by state governments regarding execution efficiency.",
+      "examRelevance": "Kasaragod Government Medical College Hospital = Located in Kerala, plagued by construction delays",
+      "tags": [
+        "Kasaragod",
+        "Kerala",
+        "Medical College",
+        "Infrastructure"
+      ],
+      "source": {
+        "title": "Construction delays, contractual hurdles continue to plague Kasaragod Government Medical College Hospital",
+        "url": "https://www.thehindu.com/news/national/kerala/construction-delays-contractual-hurdles-continue-to-plague-kasaragod-government-medical-college-hospital/article71773981.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q26",
+      "question": "Which airline cancelled all scheduled flights on a Thursday after the Directorate General of Civil Aviation (DGCA) cut its daily operational cap by 70%?",
+      "options": [
+        "Go First",
+        "SpiceJet",
+        "Air India Express",
+        "Akasa Air"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "SpiceJet operated no scheduled flights after the DGCA slashed its daily flight capacity cap by 70%, severely disrupting its operations.",
+      "background": "Regulatory interventions by the DGCA regarding safety audits, financial health, or fleet serviceability frequently impact scheduled airline operations in India's aviation sector.",
+      "examRelevance": "SpiceJet = Operated no scheduled flights following a 70% daily cap cut by DGCA",
+      "tags": [
+        "SpiceJet",
+        "DGCA",
+        "Aviation",
+        "Economy"
+      ],
+      "source": {
+        "title": "SpiceJet operates no scheduled flights on Thursday",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-operates-no-scheduled-flights-on-thursday-after-dgca-cuts-daily-cap-by-70/articleshow/136437299.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q27",
+      "question": "Which entity's 21st Main Branch Canal recently breached near Tekulapally in Khammam district?",
+      "options": [
+        "Kaleshwaram Irrigation Project",
+        "Sriramsagar Project Canal",
+        "Telugu Ganga Canal",
+        "Nagarjuna Sagar Left Bank Canal (NSLBC)"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "The Nagarjuna Sagar Left Bank Canal's (NSLBC) 21st Main Branch Canal suffered a breach near Tekulapally in Khammam district.",
+      "background": "Canal breaches in major irrigation systems require immediate emergency response and engineering repairs to prevent localized flooding and safeguard agricultural water supplies.",
+      "examRelevance": "NSLBC 21st Main Branch Canal = Breached near Tekulapally in Khammam",
+      "tags": [
+        "NSLBC",
+        "Khammam",
+        "Canal Breach",
+        "Telangana"
+      ],
+      "source": {
+        "title": "NSLBC’s 21st Main Branch Canal breaches near Tekulapally in Khammam",
+        "url": "https://www.thehindu.com/news/national/telangana/nslbcs-21st-main-branch-canal-breaches-near-tekulapally-in-khammam/article71774087.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q28",
+      "question": "In which State did Chief Minister Stalin distribute welfare assistance to persons with disabilities at an event titled 'Thiran Thiruvizha'?",
+      "options": [
+        "Kerala",
+        "Tamil Nadu",
+        "Odisha",
+        "Andhra Pradesh"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "Tamil Nadu Chief Minister M.K. Stalin distributed welfare assistance to persons with disabilities at the 'Thiran Thiruvizha' event, while also presenting awards for outstanding service in disability welfare.",
+      "background": "State government welfare programs aimed at empowering persons with disabilities through financial aid, skill training, and assistive devices form a crucial pillar of inclusive social policy.",
+      "examRelevance": "Thiran Thiruvizha = Disability welfare assistance event in Tamil Nadu",
+      "tags": [
+        "Tamil Nadu",
+        "Thiran Thiruvizha",
+        "Disability Welfare",
+        "Schemes"
+      ],
+      "source": {
+        "title": "T.N. Chief Minister distributes welfare assistance to persons with disabilities at ‘Thiran Thiruvizha’",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-chief-minister-distributes-welfare-assistance-to-persons-with-disabilities-at-thiran-thiruvizha/article71772817.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q29",
+      "question": "Which wildlife species was released into the sea after nine months of rehabilitation in Chennai?",
+      "options": [
+        "Juvenile Olive Ridley turtle",
+        "Humpback whale",
+        "Saltwater crocodile",
+        "Dugong"
+      ],
+      "answerIndex": 0,
+      "category": "Environment",
+      "explanation": "A juvenile Olive Ridley turtle was released back into the sea after undergoing nine months of dedicated rehabilitation.",
+      "background": "Olive Ridley turtles are renowned for their synchronized nesting mass arrivals (arribada) along the eastern coast of India, particularly in Odisha and Tamil Nadu, and are protected under wildlife conservation laws.",
+      "examRelevance": "Juvenile Olive Ridley turtle = Released into sea after 9 months of rehabilitation",
+      "tags": [
+        "Olive Ridley Turtle",
+        "Wildlife",
+        "Chennai",
+        "Environment"
+      ],
+      "source": {
+        "title": "Juvenile Olive Ridley turtle released into sea after nine months of rehabilitation",
+        "url": "https://www.thehindu.com/news/cities/chennai/juvenile-olive-ridley-turtle-released-into-sea-after-eight-months-of-rehabilitation/article71773204.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-04-q30",
+      "question": "What is the name of the company planning to raise ₹550 crore through a fresh issue in its IPO to expand capacity for power, distribution, and specialised transformers?",
+      "options": [
+        "Transformers and Rectifiers India",
+        "Bharat Heavy Electricals",
+        "ABB India",
+        "TMC Transformers"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "TMC Transformers, a manufacturer of customized power, distribution, and specialised transformers, plans to raise ₹550 crore through an IPO fresh issue to expand capacity for higher-capacity and higher-voltage transformers.",
+      "background": "The push for modernizing India's transmission network to meet rising power demand has spurred capital expenditure and public market listings among electrical equipment manufacturers.",
+      "examRelevance": "TMC Transformers IPO = Raising ₹550 crore to expand transformer manufacturing capacity",
+      "tags": [
+        "TMC Transformers",
+        "IPO",
+        "Power Sector",
+        "Economy"
+      ],
+      "source": {
+        "title": "Can TMC Transformers IPO deliver long-term growth for high-risk investors?",
+        "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-tmc-transformers-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136436734.cms"
+      }
+    }
+  ]
+}
