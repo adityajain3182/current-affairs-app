@@ -1,0 +1,729 @@
+{
+  "id": "daily-2026-12-05",
+  "type": "daily",
+  "date": "2026-12-05",
+  "title": "Current Affairs — 05 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-05-q1",
+      "question": "What is the proposed maximum strength to which the Lok Sabha is set to increase following the proposed expansion, prompting the government to identify a land parcel for additional MPs' accommodation?",
+      "options": [
+        "900 seats",
+        "750 seats",
+        "850 seats",
+        "800 seats"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The government has identified a land parcel for additional MPs' accommodation as part of a plan to construct multi-storey flats, with the Lok Sabha's strength set to increase from the current 543 seats to a maximum of 850 seats.",
+      "background": "Delimitation and parliamentary seat expansion plans have been a major focus of legislative preparation, triggering discussions across political parties regarding representation and constituency boundaries.",
+      "examRelevance": "Proposed maximum Lok Sabha strength = 850 seats",
+      "tags": [
+        "Lok Sabha",
+        "Delimitation",
+        "Parliament"
+      ],
+      "source": {
+        "title": "Government identifies land parcel for additional MPs' accommodation amid proposed Lok Sabha expansion",
+        "url": "https://www.thehindu.com/news/national/government-identifies-land-parcel-for-additional-mps-accommodation-amid-proposed-lok-sabhe-expansion/article71780327.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q2",
+      "question": "By how much has the Reserve Bank of India (RBI) hiked the repo rate during its December rate call, bringing it to 6%?",
+      "options": [
+        "75 bps",
+        "25 bps",
+        "100 bps",
+        "50 bps"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "The Reserve Bank of India hiked the repo rate by 50 basis points to 6% during its December 4 rate call, taking cumulative rate increases to 75 bps in two months amidst rising inflation risks despite a strong 7.5% projected GDP growth.",
+      "background": "The Monetary Policy Committee (MPC) decisions directly impact borrowing costs, loan EMIs, and savings rates across India's financial system.",
+      "examRelevance": "RBI repo rate hiked by 50 bps to 6% in Dec 2026",
+      "tags": [
+        "RBI",
+        "Repo Rate",
+        "Economy"
+      ],
+      "source": {
+        "title": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
+        "url": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q3",
+      "question": "Who has been named by U.S. President Donald Trump as the new White House press secretary, starting January 1?",
+      "options": [
+        "Karoline Leavitt",
+        "John Bolton",
+        "Sameer Samat",
+        "Mike Waltz"
+      ],
+      "answerIndex": 3,
+      "category": "Appointments",
+      "explanation": "Donald Trump named UN Ambassador Mike Waltz, who previously added a journalist to a Signal chat, as the new White House press secretary, succeeding the period since Karoline Leavitt left the post in late August.",
+      "background": "The White House press secretary manages communication between the administration and the media corps, operating directly under the presidential executive office.",
+      "examRelevance": "Mike Waltz = White House Press Secretary (from Jan 1)",
+      "tags": [
+        "White House",
+        "Mike Waltz",
+        "Appointments"
+      ],
+      "source": {
+        "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+        "url": "https://www.thehindu.com/news/international/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/article71780032.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q4",
+      "question": "What is the enhanced monthly financial assistance rate sanctioned by the Keralam government for cancer patients for the period from August 2026 to March 2027?",
+      "options": [
+        "₹1,500 per month",
+        "₹2,500 per month",
+        "₹2,000 per month",
+        "₹1,000 per month"
+      ],
+      "answerIndex": 2,
+      "category": "Schemes & Projects",
+      "explanation": "The Keralam government sanctioned an additional ₹44.16 crore to facilitate financial assistance at an enhanced rate of ₹2,000 per month for cancer patients for the period from August 2026 to March 2027.",
+      "background": "State-backed welfare measures in healthcare aim to improve financial support and palliative care access for chronic disease patients.",
+      "examRelevance": "Keralam cancer patient monthly aid enhanced to ₹2,000",
+      "tags": [
+        "Kerala",
+        "Welfare",
+        "Health"
+      ],
+      "source": {
+        "title": "Keralam govt sanctions additional ₹44.16 crore for cancer patients’ enhanced monthly aid",
+        "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-sanctions-additional-4416-crore-for-cancer-patients-enhanced-monthly-aid/article71780356.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q5",
+      "question": "What is the theme of the 61st All India Conference of the Directors General of Police (DGPs) and Inspectors General of Police (IGPs) held in Tirupati?",
+      "options": [
+        "Smart Policing for a Digital India",
+        "Internal Security and Cyber Defence",
+        "Atmanirbhar Bharat: Strength, Security and Justice",
+        "National Integrity and Border Vigilance"
+      ],
+      "answerIndex": 2,
+      "category": "Defence",
+      "explanation": "Union Home Minister Amit Shah inaugurated the three-day 61st All India Conference of DGPs and IGPs in Tirupati, which was attended by Prime Minister Narendra Modi under the theme 'Atmanirbhar Bharat: Strength, Security and Justice'.",
+      "background": "The annual conference brings together top police leadership of the country to deliberate on internal security challenges, policing reforms, and technological advancements.",
+      "examRelevance": "61st DGP/IGP Conference theme = 'Atmanirbhar Bharat: Strength, Security and Justice'",
+      "tags": [
+        "DGP Conference",
+        "Tirupati",
+        "Internal Security"
+      ],
+      "source": {
+        "title": "PM Modi attends DGPs conference in Tirupati",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/prime-minister-narendra-modi-in-tirupati-on-december-5-2026/article71780035.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q6",
+      "question": "Which state's High Court upheld a daughter's inheritance rights over ancestral land, dismissing the defendants' argument citing the 'gharjamai' custom?",
+      "options": [
+        "Jharkhand High Court",
+        "Kerala High Court",
+        "Bihar High Court",
+        "Telangana High Court"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The Jharkhand High Court upheld a daughter's inheritance rights to ancestral land after villagers and family members denied her a share by citing the local 'gharjamai' custom.",
+      "background": "Judicial pronouncements on land inheritance reaffirm gender equality and legal rights under statutory succession laws overriding restrictive traditional customs.",
+      "examRelevance": "Jharkhand HC upheld daughter's land inheritance rights against 'gharjamai' custom",
+      "tags": [
+        "Jharkhand HC",
+        "Legal Rights",
+        "Inheritance"
+      ],
+      "source": {
+        "title": "Villagers deny daughter share in land: She wins in HC",
+        "url": "https://economictimes.indiatimes.com/wealth/legal/will/villagers-deny-daughter-share-in-ancestral-land-citing-gharjamai-custom-jharkhand-hc-upholds-her-inheritance-rights/articleshow/136474308.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q7",
+      "question": "What is the scheduled duration for the upcoming Parliament Winter Session, taking the Christmas holiday into consideration according to Parliamentary Affairs Minister Kiren Rijiju?",
+      "options": [
+        "December 18 to December 28",
+        "December 20 to January 5",
+        "December 21 to December 30",
+        "December 15 to December 24"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "Parliamentary Affairs Minister Kiren Rijiju announced that the Parliament Winter Session will be held from December 21 to December 30, with the schedule taking the Christmas holiday into consideration.",
+      "background": "The short duration of parliamentary sessions frequently draws criticism from opposition parties regarding accountability and time allocation for legislative debate.",
+      "examRelevance": "Parliament Winter Session dates = December 21 to 30",
+      "tags": [
+        "Parliament",
+        "Winter Session",
+        "Kiren Rijiju"
+      ],
+      "source": {
+        "title": "Opposition slams short Winter Session, says Parliament being made increasingly ‘irrelevant’",
+        "url": "https://www.thehindu.com/news/national/opposition-slams-short-winter-session-says-parliament-being-made-increasingly-irrelevant/article71780301.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q8",
+      "question": "Which tech giant announced the release of Android 18 Beta 1 featuring faster responsiveness and easier photo sharing?",
+      "options": [
+        "Google",
+        "Meta",
+        "Microsoft",
+        "Apple"
+      ],
+      "answerIndex": 0,
+      "category": "Science & Tech",
+      "explanation": "Google announced Android 18 Beta 1, with Sameer Samat (President of Android Ecosystem) noting the shift toward continuous improvements across quarterly updates rather than a single annual major drop.",
+      "background": "Major mobile operating system developers release developer betas and public previews to test performance enhancements and new privacy and UI features before stable rollouts.",
+      "examRelevance": "Google announced Android 18 Beta 1",
+      "tags": [
+        "Google",
+        "Android 18",
+        "Technology"
+      ],
+      "source": {
+        "title": "Google announces Android 18 Beta 1 with faster responsiveness, easier photo sharing",
+        "url": "https://www.thehindu.com/sci-tech/technology/google-announces-android-18-beta-1-with-faster-responsiveness-easier-photo-sharing/article71780257.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q9",
+      "question": "With which chess player did Javokhir Sindarov draw a 41-move game during the World Chess Championship?",
+      "options": [
+        "Ding Liren",
+        "Magnus Carlsen",
+        "Praggnanandhaa",
+        "D. Gukesh"
+      ],
+      "answerIndex": 3,
+      "category": "Sports",
+      "explanation": "Javokhir Sindarov played a 41-move draw against D. Gukesh at the World Chess Championship, describing the encounter as a crazy game with numerous mistakes from both sides.",
+      "background": "The World Chess Championship features top international grandmasters competing for the supreme title under classical time controls.",
+      "examRelevance": "World Chess Championship: Javokhir Sindarov drew with D. Gukesh in 41 moves",
+      "tags": [
+        "Chess",
+        "Gukesh",
+        "Javokhir Sindarov"
+      ],
+      "source": {
+        "title": "World chess championship: ‘It was a crazy game,’ says Sindarov after 41-move draw with Gukesh",
+        "url": "https://www.thehindu.com/sport/world-chess_championship-it-swas-a-crazy-game-says-sindarov-after-41-move-draw-with-gukesh/article71780315.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q10",
+      "question": "Which wildlife rescue centre in Chennai did a 12-year-old male man-eating tiger escape from, after being captured from Gudalur in September?",
+      "options": [
+        "Guindy National Park",
+        "Vandalur zoo",
+        "Mudumalai Tiger Sanctuary",
+        "Arignar Anna Zoological Park rescue wing"
+      ],
+      "answerIndex": 1,
+      "category": "Environment",
+      "explanation": "A 12-year-old male tiger escaped from the rescue centre at Vandalur zoo. It had been captured by the Forest Department in September following an operation in Gudalur in the Nilgiris.",
+      "background": "Wild animal rescues and subsequent captive management involve stringent security protocols to prevent escapes and ensure public safety.",
+      "examRelevance": "Tiger escaped from rescue centre at Vandalur zoo",
+      "tags": [
+        "Tiger",
+        "Vandalur Zoo",
+        "Wildlife"
+      ],
+      "source": {
+        "title": "Man-eating tiger escapes from rescue centre at Vandalur zoo",
+        "url": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q11",
+      "question": "Which former U.S. adviser was sentenced to six months in prison in a classified documents case?",
+      "options": [
+        "John Bolton",
+        "Donald Trump",
+        "Karoline Leavitt",
+        "Mike Waltz"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "Former Trump adviser John Bolton was sentenced to six months in prison in a classified documents case, expressing deep remorse for his actions during his court appearance.",
+      "background": "Handling and retention of classified government documents by former senior officials have been subjects of high-profile legal scrutiny and federal prosecutions in the United States.",
+      "examRelevance": "John Bolton sentenced to six months in prison in classified documents case",
+      "tags": [
+        "John Bolton",
+        "United States",
+        "Legal"
+      ],
+      "source": {
+        "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case",
+        "url": "https://www.thehindu.com/news/international/former-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-in-classified-documents-case/article71779882.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q12",
+      "question": "What is the name of the contemporary art biennial that is bringing new attention to Shantiniketan's art scene and Visva Bharati University's Sculpture Park?",
+      "options": [
+        "Kolkata Contemporary Art Fair",
+        "Kala Bhavana Fest",
+        "Tagore Heritage Exhibition",
+        "Bengal Biennale 2026 (Banalata)"
+      ],
+      "answerIndex": 3,
+      "category": "Art & Culture",
+      "explanation": "Bengal Biennale 2026, titled Banalata, brings contemporary artists and audiences to Shantiniketan and Kolkata, featuring exhibitions at Kala Bhavana and the revived Sculpture Park at Visva Bharati University.",
+      "background": "Shantiniketan holds profound historical significance in Indian art, shaped by Rabindranath Tagore's educational and cultural legacy.",
+      "examRelevance": "Bengal Biennale 2026 (Banalata) held in Shantiniketan and Kolkata",
+      "tags": [
+        "Bengal Biennale",
+        "Shantiniketan",
+        "Art & Culture"
+      ],
+      "source": {
+        "title": "Bengal Biennale 2026 brings new attention to Shantiniketan’s art scene",
+        "url": "https://www.thehindu.com/life-and-style/bengal-biennale-2026-bringing-new-attention-to-shantiniketans-art-scene/article71772520.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q13",
+      "question": "Which Indian legendary cricketer publicly expressed pain and criticized Gambhir's comments regarding Sunil Gavaskar and Ravi Shastri as 'below the belt'?",
+      "options": [
+        "Sunil Gavaskar",
+        "Sachin Tendulkar",
+        "Ravi Shastri",
+        "Kapil Dev"
+      ],
+      "answerIndex": 3,
+      "category": "Sports",
+      "explanation": "Kapil Dev expressed deep pain over Gautam Gambhir's comments, stating that subjecting Sunil Gavaskar to public humiliation with an NRI jibe and attacking Ravi Shastri and Harsha Bhogle was 'below the belt'.",
+      "background": "Public exchanges among former cricket captains and players often stir intense debate within Indian sports media regarding decorum and respect for veterans.",
+      "examRelevance": "Kapil Dev criticized Gambhir's remarks against former players",
+      "tags": [
+        "Cricket",
+        "Kapil Dev",
+        "Gautam Gambhir"
+      ],
+      "source": {
+        "title": "Gambhir’s ill-advised comments on former players are below the belt, I am pained: Kapil Dev",
+        "url": "https://www.thehindu.com/sport/cricket/gambhirs-ill-advised-comments-on-former-players-are-below-the-belt-i-am-pained-kapil-dev/article71780071.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q14",
+      "question": "Which state's Food Safety and Drug Administration (FDA) suspended the licenses of five eateries, including restaurants linked to Malaika Arora and Karan Johar, over hygiene violations?",
+      "options": [
+        "Karnataka",
+        "Maharashtra",
+        "Telangana",
+        "Kerala"
+      ],
+      "answerIndex": 1,
+      "category": "Miscellaneous",
+      "explanation": "The FDA in Maharashtra (Mumbai) suspended the licenses of five eateries, including Karan Johar's Neuma and Malaika Arora's Scarlett House, after inspectors found issues such as rats, cockroaches, and reused frying oil.",
+      "background": "Food safety inspections target commercial establishments flouting regulatory hygiene standards under food safety and standards acts.",
+      "examRelevance": "Maharashtra FDA suspended licenses of Mumbai eateries linked to Karan Johar and Malaika Arora",
+      "tags": [
+        "FDA",
+        "Mumbai",
+        "Food Safety"
+      ],
+      "source": {
+        "title": "FDA suspends licences of five eateries, including two Mumbai restaurants linked to Malaika Arora, Karan Johar",
+        "url": "https://www.thehindu.com/news/cities/mumbai/fda-suspends-licences-of-five-eateries-including-two-mumbai-restaurants-linked-to-malaika-arora-karan-johar/article71780108.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q15",
+      "question": "Under which constitutional article was the constitutional amendment for the Delimitation Bill passed with the requisite two-thirds majority in the House?",
+      "options": [
+        "Article 370",
+        "Article 368(2)",
+        "Article 356",
+        "Article 243"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The constitutional amendment for the Delimitation Bill achieved the requisite two-thirds majority of members present and voting under Article 368(2) of the Constitution by 363 votes in favour to 166 against.",
+      "background": "Article 368 outlines the power of Parliament to amend the Constitution and the specific majority procedures required for constitutional amendments.",
+      "examRelevance": "Constitutional amendment for Delimitation Bill passed under Article 368(2)",
+      "tags": [
+        "Constitution",
+        "Delimitation Bill",
+        "Parliament"
+      ],
+      "source": {
+        "title": "Will future disqualification nullify the Delimitation Bill? | Explained",
+        "url": "https://www.thehindu.com/news/national/will-future-disqualification-nullify-the-delimitationbill-explained/article71780160.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q16",
+      "question": "Which state government is set to ratify the delimitation and women's quota bills at a special session on December 7 according to its Chief Minister?",
+      "options": [
+        "Telangana",
+        "Bihar",
+        "Andhra Pradesh",
+        "Jharkhand"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "Bihar Chief Minister announced that his government will ratify the delimitation and women's quota bills at a special session on December 7 to ensure greater opportunities for women's leadership and participation in democracy.",
+      "background": "State ratifications of key national legislative milestones underline regional political commitments to gender representation and electoral reforms.",
+      "examRelevance": "Bihar to ratify delimitation and women's quota bills on Dec 7",
+      "tags": [
+        "Bihar",
+        "Delimitation",
+        "Women's Quota"
+      ],
+      "source": {
+        "title": "Bihar to ratify delimitation, women's quota bills at special session on December 7: CM",
+        "url": "https://www.thehindu.com/news/national/bihar/bihar-to-ratify-delimitation-womens-quota-bills-at-special-session-on-december-7-cm/article71780154.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q17",
+      "question": "Which German-Swiss chemist received a patent on December 5, 1846, titled 'Improvement in preparation of cotton-wool and other substances as substitutes for gunpowder' for discovering guncotton?",
+      "options": [
+        "Friedrich Woehler",
+        "Dmitri Mendeleev",
+        "Christian Friedrich Schonbein",
+        "Justus von Liebig"
+      ],
+      "answerIndex": 2,
+      "category": "Science & Tech",
+      "explanation": "On December 5, 1846, German-Swiss chemist Christian Friedrich Schonbein received a patent for guncotton, which served as a substitute for gunpowder, alongside his other numerous findings including ozone.",
+      "background": "Historical milestones in chemical science highlight industrial and military advancements made during the 19th century through systematic experimentation.",
+      "examRelevance": "Christian Friedrich Schonbein patented guncotton on Dec 5, 1846",
+      "tags": [
+        "Christian Friedrich Schonbein",
+        "Chemistry",
+        "Guncotton"
+      ],
+      "source": {
+        "title": "Sniffing ozone, sensing guncotton, the Schonbein way",
+        "url": "https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q18",
+      "question": "Which military aircraft went down over the Strait of Hormuz while the Iran war stretched past nine months?",
+      "options": [
+        "Rafale",
+        "Su-30MKI",
+        "F-16",
+        "Mig-29"
+      ],
+      "answerIndex": 2,
+      "category": "Defence",
+      "explanation": "An F-16 fighter aircraft went down over the Strait of Hormuz while the conflict involving Iran stretched past nine months, with the U.S. President noting that the pilot was in great shape though the exact cause remained unclear.",
+      "background": "Military operations and maritime security patrols in strategic choke points like the Strait of Hormuz face heightened risks during active regional conflicts.",
+      "examRelevance": "U.S. F-16 went down over the Strait of Hormuz",
+      "tags": [
+        "F-16",
+        "Strait of Hormuz",
+        "Defence"
+      ],
+      "source": {
+        "title": "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump",
+        "url": "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q19",
+      "question": "Which high court directed the Hyderabad Police Commissioner to examine OU PS CCTV footage to ascertain allegations of custodial torture?",
+      "options": [
+        "Madras High Court",
+        "Telangana High Court",
+        "Bombay High Court",
+        "Andhra Pradesh High Court"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "Justice T. Madhavi Devi of the Telangana High Court directed the Hyderabad Police Commissioner to examine police station CCTV footage and initiate action against personnel if custodial torture allegations were proven true.",
+      "background": "Judicial directives regarding custodial safety and mandatory CCTV surveillance in police stations uphold human rights and institutional accountability.",
+      "examRelevance": "Telangana HC ordered probe into custodial torture allegations using police station CCTV footage",
+      "tags": [
+        "Telangana HC",
+        "Custodial Torture",
+        "Hyderabad Police"
+      ],
+      "source": {
+        "title": "Examine OU PS CCTV footage to ascertain custodial torture allegations: Telangana HC to Hyderabad Police",
+        "url": "https://www.thehindu.com/news/national/telangana/examine-ou-ps-cctv-footage-to-ascertain-custodial-torture-allegations-telangana-hc-to-hyderabad-police/article71777952.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q20",
+      "question": "What is the name of the chemical agent/protein discovered in an early study showing proof of concept for rendering older eggs viable for pregnancy?",
+      "options": [
+        "Genovive",
+        "CRISPR-ovum",
+        "BioCell-X",
+        "TALhesin"
+      ],
+      "answerIndex": 3,
+      "category": "Science & Tech",
+      "explanation": "An early study on mice eggs, human cells, and donated egg cells showed proof of concept that older eggs can be rendered viable for pregnancy using TALhesin.",
+      "background": "Advances in reproductive biotechnology and assisted reproduction aim to address age-related fertility declines through targeted cellular interventions.",
+      "examRelevance": "TALhesin shown in studies to render older eggs viable for pregnancy",
+      "tags": [
+        "TALhesin",
+        "Health",
+        "Biotechnology"
+      ],
+      "source": {
+        "title": "Early study shows proof of concept for rendering older eggs viable for pregnancy",
+        "url": "https://www.thehindu.com/sci-tech/health/early-study-shows-proof-of-concept-for-rendering-older-eggs-viable-for-pregnancy/article71780174.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q21",
+      "question": "U.S. President Donald Trump signed orders renaming the San Bernardino National Forest and directing the Interior Department to rename Santiago Peak after a dispute involving which airport?",
+      "options": [
+        "John Wayne Airport",
+        "San Diego International Airport",
+        "San Francisco International Airport",
+        "Los Angeles International Airport"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "Donald Trump signed orders renaming the San Bernardino National Forest to the John Wayne National Forest and directing the Interior Department to rename Santiago Peak following an airport dispute involving John Wayne.",
+      "background": "Executive actions involving geographical and federal landmark renaming reflect political controversies and local naming disputes in the United States.",
+      "examRelevance": "San Bernardino National Forest renamed John Wayne National Forest",
+      "tags": [
+        "Donald Trump",
+        "John Wayne",
+        "United States"
+      ],
+      "source": {
+        "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute",
+        "url": "https://www.thehindu.com/news/international/trump-signs-orders-renaming-california-forest-peak-after-john-wayne-airport-dispute/article71780073.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q22",
+      "question": "Which state's transport association submitted a representation to the State Transport Commissioner to resolve portal glitches related to HSRP number plate bookings supplied by Rosmerta and SIAM?",
+      "options": [
+        "Telangana",
+        "Kerala",
+        "Andhra Pradesh",
+        "Tamil Nadu"
+      ],
+      "answerIndex": 2,
+      "category": "Schemes & Projects",
+      "explanation": "In Andhra Pradesh, office-bearers submitted a representation to State Transport Commissioner Manish Kumar Sinha to resolve glitches in the HSRP booking portal by coordinating with SIAM and Rosmerta.",
+      "background": "High Security Registration Plates (HSRP) are mandatory vehicle identification fittings governed by central motor vehicle rules and state transport department portals.",
+      "examRelevance": "Andhra Pradesh transport authorities urged to resolve HSRP booking portal glitches",
+      "tags": [
+        "Andhra Pradesh",
+        "HSRP",
+        "Transport"
+      ],
+      "source": {
+        "title": "Transport authorities urged to resolve glitches in HSRP booking portal",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/transport-authorities-urged-to-resolve-glitches-in-hsrp-booking-portal/article71780151.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q23",
+      "question": "Which state High Court granted interim bail to a Minister accused in a sexual assault case involving a POCSO clause?",
+      "options": [
+        "Sikkim High Court",
+        "Meghalaya High Court",
+        "Manipur High Court",
+        "Tripura High Court"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The Meghalaya High Court granted interim bail to a Minister after police added a POCSO clause to a complaint filed by a 30-year-old woman regarding an alleged ordeal dating back to April 2013.",
+      "background": "Protection of Children from Sexual Offences (POCSO) Act cases involve stringent legal procedures and judicial oversight during bail hearings.",
+      "examRelevance": "Meghalaya High Court granted interim bail to Minister in POCSO case",
+      "tags": [
+        "Meghalaya HC",
+        "POCSO",
+        "Legal"
+      ],
+      "source": {
+        "title": "Meghalaya High Court grants interim bail to Minister accused in sexual assault case",
+        "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-high-court-grants-interim-bail-to-minister-accused-in-sexual-assault-case/article71779952.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q24",
+      "question": "What is the primary infection route for amoebic meningoencephalitis, which caused a high alert and the death of an 11-year-old boy in Alappuzha?",
+      "options": [
+        "Ingestion of contaminated municipal tap water",
+        "Mosquito-borne transmission in tropical wetlands",
+        "Amoeba entering the brain through the nose after taking a dip in a public water body",
+        "Inhalation of airborne droplets near stagnant water"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "Amoebic meningoencephalitis infects a person when the amoeba enters the brain through the nose after they take a dip in a public water body, as reported during the high alert in Alappuzha, Kerala.",
+      "background": "Primary amoebic meningoencephalitis is a rare and often fatal central nervous system infection caused by free-living aquatic amoebae found in warm freshwater bodies.",
+      "examRelevance": "Amoebic meningoencephalitis infection occurs when amoeba enters through the nose in water bodies",
+      "tags": [
+        "Kerala",
+        "Amoebic Meningoencephalitis",
+        "Health"
+      ],
+      "source": {
+        "title": "High alert in Keralam’s Alappuzha as 11-year-old dies of suspected amoebic meningoencephalitis",
+        "url": "https://www.thehindu.com/news/national/kerala/high-alert-in-keralams-alappuzha-as-11-year-old-dies-of-suspected-amoebic-meningoencephalitis/article71780004.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q25",
+      "question": "Which country's court issued a 'groundbreaking' ruling recognising an overseas same-sex marriage that met legal requirements under French law?",
+      "options": [
+        "Singapore",
+        "Thailand",
+        "Japan",
+        "South Korea"
+      ],
+      "answerIndex": 2,
+      "category": "International",
+      "explanation": "A Japanese court delivered a groundbreaking ruling recognizing an overseas same-sex marriage, finding that the couple's marriage met French legal requirements and did not violate Japan's civil code marriage rules.",
+      "background": "Judicial challenges regarding marriage equality in East Asia continue to test constitutional and civil code provisions governing matrimonial rights.",
+      "examRelevance": "Japan court ruling recognizes overseas same-sex marriage",
+      "tags": [
+        "Japan",
+        "Same-sex marriage",
+        "International"
+      ],
+      "source": {
+        "title": "'Groundbreaking' Japan court ruling recognises overseas same-sex marriage",
+        "url": "https://www.thehindu.com/news/international/groundbreaking-japan-court-ruling-recognises-overseas-same-sex-marriage/article71780053.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q26",
+      "question": "Which region was the site of a mine camp attack where five people were reported killed and about two dozen individuals were held hostage?",
+      "options": [
+        "Khyber Pakhtunkhwa",
+        "Balochistan",
+        "Sindh",
+        "Punjab"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Five people were killed in a mine camp attack in Balochistan, with about two dozen individuals still held hostage as security forces' operations remained under way.",
+      "background": "Resource-rich provinces in Pakistan frequently experience militant attacks targeting infrastructure projects and mining camps operated by domestic and foreign firms.",
+      "examRelevance": "Five killed in Balochistan mine camp attack, hostages held",
+      "tags": [
+        "Balochistan",
+        "Pakistan",
+        "Security"
+      ],
+      "source": {
+        "title": "Pakistan official says 5 killed in Balochistan mine camp attack; about two dozen still hostage",
+        "url": "https://www.thehindu.com/news/international/barrick-barrick-mining-project-mining-project-militants-pakistan-hostages-updates/article71778955.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q27",
+      "question": "What is the name of the vintage car rally being held in Hyderabad ahead of the Invest Telangana Global Summit?",
+      "options": [
+        "Deccan Classic Motor Tour",
+        "Telangana Heritage Drive",
+        "Hyderabad Grand Prix Rally",
+        "Vintage car rally at HMDA Grounds"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "A vintage car and motorcycle rally was held in Hyderabad at the HMDA Grounds ahead of the Invest Telangana Global Summit, displaying classic vehicles until evening.",
+      "background": "Pre-summit promotional events in major Indian cities showcase cultural heritage and tourism attractions alongside investment drives.",
+      "examRelevance": "Vintage car rally held in Hyderabad ahead of Invest Telangana Global Summit",
+      "tags": [
+        "Hyderabad",
+        "Vintage Cars",
+        "Telangana Global Summit"
+      ],
+      "source": {
+        "title": "Vintage car rally in Hyderabad on December 5, vehicles display at HMDA Grounds until 9 p.m.",
+        "url": "https://www.thehindu.com/news/cities/Hyderabad/vintage-car-rally-in-hyderabad-on-december-5-ahead-of-telangana-global-summit/article71780198.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q28",
+      "question": "Which state agency in Telangana raided a Suryapet distributor over the illegal sale of Tramadol injections and abortion kits?",
+      "options": [
+        "Hyderabad Narcotics Control Bureau",
+        "TS-CIB",
+        "Telangana Drug Task Force",
+        "Telangana SAFE"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "Telangana SAFE conducted raids on a Suryapet distributor over the unauthorized and illegal sale of Tramadol injections and abortion kits.",
+      "background": "Enforcement agencies target illegal pharmaceutical distribution networks to prevent the abuse of prescription painkillers and regulate restricted medical termination kits.",
+      "examRelevance": "Telangana SAFE raided Suryapet distributor for illegal Tramadol and abortion kits",
+      "tags": [
+        "Telangana SAFE",
+        "Suryapet",
+        "Pharmaceuticals"
+      ],
+      "source": {
+        "title": "Telangana SAFE raids Suryapet distributor over sale of Tramadol injections, abortion kits",
+        "url": "https://www.thehindu.com/news/national/telangana/telangana-safe-raids-suryapet-distributor-over-sale-of-tramadol-injections-abortion-kits/article71777903.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q29",
+      "question": "What is the total death toll reported from the Odisha liquor tragedy as toll figures mounted across hospitals?",
+      "options": [
+        "25",
+        "31",
+        "45",
+        "37"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "The Odisha liquor tragedy death toll mounted to 37 after five more people died across two hospitals, with 95 others undergoing treatment.",
+      "background": "Spurious liquor consumption tragedies prompt administrative crackdowns on illicit brewing operations and hospital emergency mobilizations.",
+      "examRelevance": "Odisha liquor tragedy death toll reached 37",
+      "tags": [
+        "Odisha",
+        "Liquor Tragedy",
+        "Public Health"
+      ],
+      "source": {
+        "title": "Odisha liquor tragedy toll mounts to 37 as five more die in two hospitals",
+        "url": "https://www.thehindu.com/news/national/odisha/odisha-liquor-tragedy-death-toll-mounts-december-5-2026/article71780189.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-05-q30",
+      "question": "What is the peak solar power capacity that Indonesia's state-owned electricity company PLN is seeking to raise investments for developing?",
+      "options": [
+        "75 gigawatts",
+        "50 gigawatts",
+        "150 gigawatts",
+        "100 gigawatts"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "As part of a $194-billion investment pipeline presented to international investors, Indonesia's state-owned electricity company PLN is seeking to raise investments for developing 100 gigawatts of peak solar power capacity.",
+      "background": "Emerging economies are rolling out massive green energy and infrastructure investment pipelines to accelerate renewable transition and attract foreign capital.",
+      "examRelevance": "Indonesia's PLN seeks investment for 100 GW peak solar power capacity",
+      "tags": [
+        "Indonesia",
+        "Solar Energy",
+        "Investments"
+      ],
+      "source": {
+        "title": "From energy to smart cities, Indonesia courts investors with $194-billion pipeline",
+        "url": "https://www.thehindu.com/news/international/from-energy-to-smart-cities-indonesia-courts-investors-with-194-billion-pipeline/article71780186.ece"
+      }
+    }
+  ]
+}
