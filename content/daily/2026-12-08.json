@@ -1,0 +1,759 @@
+{
+  "id": "daily-2026-12-08",
+  "type": "daily",
+  "date": "2026-12-08",
+  "title": "Current Affairs — 08 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-08-q1",
+      "question": "Which clandestine laboratory was recently busted by the Delhi Police Crime Branch in what has been called India's biggest-ever MDMA haul?",
+      "options": [
+        "Chander Vihar",
+        "Mayur Vihar",
+        "Rohini",
+        "Dwarka"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The Delhi Police Crime Branch busted a clandestine synthetic drug laboratory in Chander Vihar, seizing nearly 500 kg of semi-processed drugs and arresting four individuals, including three foreign nationals, in a ₹1,500-crore operation.",
+      "background": "The operation targeted international drug cartels that concealed synthetic drugs like MDMA inside metal pistons to smuggle them abroad, notably to countries like New Zealand.",
+      "examRelevance": "Delhi Police Crime Branch seized 500 kg of MDMA worth ₹1,500 crore from a clandestine laboratory in Chander Vihar.",
+      "tags": [
+        "Delhi Police",
+        "MDMA",
+        "Chander Vihar",
+        "Drug Bust"
+      ],
+      "source": {
+        "title": "Inside Delhi’s ₹1,500-crore secret drug factory: how cartel hid MDMA inside metal pistons to smuggle it to New Zealand",
+        "url": "https://www.thehindu.com/news/national/inside-delhis-1500-crore-secret-drug-factory-how-cartel-hid-mdma-inside-metal-pistons-to-smuggle-it-to-nz/article71790926.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q2",
+      "question": "Which temple in Visakhapatnam recently earned the FSSAI 'Eat Right' certification for its prasadam?",
+      "options": [
+        "Kanaka Mahalakshmi Temple",
+        "Simhachalam Temple",
+        "Sri Varaha Lakshmi Narasimha Temple",
+        "Appikonda Temple"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "The Kanaka Mahalakshmi temple in Visakhapatnam has been awarded the FSSAI 'Eat Right' certification for the quality and hygiene standards maintained in preparing its prasadam.",
+      "background": "The certification process involves an FSSAI-recognised agency thoroughly inspecting the temple’s raw materials, kitchens, drinking water sources, and staff hygiene before granting approval.",
+      "examRelevance": "Kanaka Mahalakshmi temple (Visakhapatnam) received FSSAI Eat Right certification for prasadam.",
+      "tags": [
+        "FSSAI",
+        "Kanaka Mahalakshmi Temple",
+        "Visakhapatnam",
+        "Eat Right Certification"
+      ],
+      "source": {
+        "title": "Kanaka Mahalakshmi temple in Visakhapatnam earns FSSAI Eat Right certification for prasadam",
+        "url": "https://www.thehindu.com/news/cities/Visakhapatnam/kanaka-mahalakshmi-temple-in-visakhapatnam-earns-fssai-eat-right-certification-for-prasadam/article71790995.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q3",
+      "question": "Which state's health department initiated isolation beds and a dedicated helpline following Nipah virus-related deaths reported in neighbouring Telangana?",
+      "options": [
+        "Tamil Nadu",
+        "Karnataka",
+        "Andhra Pradesh",
+        "Kerala"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "Following Nipah virus deaths in neighbouring Telangana, the Andhra Pradesh government went on high alert, setting up 56 isolation beds across six government hospitals, launching a helpline (9032384168), and planning screenings at airports and seaports.",
+      "background": "Nipah virus is a zoonotic pathogen that causes severe disease characterized by symptoms like encephalitis and respiratory illness, with high case fatality rates.",
+      "examRelevance": "Andhra Pradesh set up 56 isolation beds and a helpline following Nipah virus deaths in Telangana.",
+      "tags": [
+        "Nipah Virus",
+        "Andhra Pradesh",
+        "Telangana",
+        "Health Alert"
+      ],
+      "source": {
+        "title": "Nipah deaths in Telangana put Andhra Pradesh on alert; isolation beds, helpline set up",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/nipah-deaths-in-telangana-put-andhra-pradesh-on-alert-isolation-beds-helpline-set-up/article71790552.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q4",
+      "question": "Which country recently announced a sweeping social media ban for children under 16 set to begin in May 2027?",
+      "options": [
+        "Australia",
+        "United Kingdom",
+        "France",
+        "Canada"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Britain announced a sweeping social media ban targeting children under 16, slated to begin in May 2027, making it one of the most comprehensive bans globally against platforms featuring infinite feeds or addictive engagement algorithms.",
+      "background": "Governments worldwide are increasingly scrutinizing social media companies regarding mental health impacts and data privacy for minors.",
+      "examRelevance": "Britain's social media ban for under-16s is scheduled to begin in May 2027.",
+      "tags": [
+        "United Kingdom",
+        "Social Media Ban",
+        "Technology",
+        "Under-16s"
+      ],
+      "source": {
+        "title": "Britain’s sweeping social media ban for under-16s to begin in May 2027",
+        "url": "https://www.thehindu.com/sci-tech/health/britains-sweeping-social-media-ban-for-under-16s-to-begin-in-may-2027/article71790370.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q5",
+      "question": "Who was named in Delhi's squad for the Vijay Hazare Trophy, continuing a family cricketing legacy?",
+      "options": [
+        "Aaryavir Sehwag",
+        "Samarth Dravid",
+        "Arjun Tendulkar",
+        "Angkrish Raghuvanshi"
+      ],
+      "answerIndex": 0,
+      "category": "Sports",
+      "explanation": "Aaryavir Sehwag, son of former Indian opener Virender Sehwag, was named in Delhi's Vijay Hazare Trophy squad, with Rishabh Pant named captain.",
+      "background": "The Vijay Hazare Trophy is India's premier domestic 50-over cricket tournament, managed by the Board of Control for Cricket in India (BCCI).",
+      "examRelevance": "Aaryavir Sehwag named in Delhi's Vijay Hazare Trophy squad.",
+      "tags": [
+        "Aaryavir Sehwag",
+        "Vijay Hazare Trophy",
+        "Delhi Cricket",
+        "BCCI"
+      ],
+      "source": {
+        "title": "Sehwag's son Aaryavir to play Vijay Hazare Trophy",
+        "url": "https://economictimes.indiatimes.com/news/sports/cricket/virender-sehwags-son-aaryavir-sehwag-named-in-delhis-vijay-hazare-squad-pant-named-captain/articleshow/136556404.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q6",
+      "question": "Which company's Chief Financial Officer Suman Hegde is reportedly being tapped by Godrej Consumer Products as its new CFO?",
+      "options": [
+        "Nestle India",
+        "Hindustan Unilever",
+        "ITC Limited",
+        "Jubilant FoodWorks"
+      ],
+      "answerIndex": 3,
+      "category": "Appointments",
+      "explanation": "Godrej Consumer Products is reportedly roping in Suman Hegde, the CFO of Jubilant FoodWorks, as its new Chief Financial Officer.",
+      "background": "Godrej Consumer Products manufactures popular consumer goods such as Cinthol soap and Good Knight insecticides.",
+      "examRelevance": "Suman Hegde (CFO of Jubilant FoodWorks) to join Godrej Consumer Products as CFO.",
+      "tags": [
+        "Suman Hegde",
+        "Godrej Consumer Products",
+        "Jubilant FoodWorks",
+        "Appointments"
+      ],
+      "source": {
+        "title": "Godrej may tap Jubilant FoodWorks CFO",
+        "url": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/godrej-consumer-may-rope-in-jubilant-foodworks-cfo-suman-hegde-as-its-new-finance-chief/articleshow/136558262.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q7",
+      "question": "Which state government announced toll refunds for electric vehicle (EV) owners travelling across specific highways?",
+      "options": [
+        "Maharashtra",
+        "Tamil Nadu",
+        "Gujarat",
+        "Karnataka"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "The Maharashtra government announced a policy enabling electric vehicle owners to claim toll tax refunds if they travel on designated major highways.",
+      "background": "This initiative aims to incentivize the adoption of sustainable electric mobility and reduce vehicular emissions across state infrastructure.",
+      "examRelevance": "Maharashtra government announced toll refunds for EV owners on select highways.",
+      "tags": [
+        "Maharashtra",
+        "Electric Vehicles",
+        "Toll Refund",
+        "EV Policy"
+      ],
+      "source": {
+        "title": "Maharashtra announces toll refunds for EV owners",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/ev-owners-can-get-their-toll-tax-back-maharashtra-govt-says-if-you-have-travelled-on-these-3-highways-then-you-are-eligible-for-a-refund-check-the-process-to-apply-and-deadline/articleshow/136553432.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q8",
+      "question": "Which district in Telangana reported Nipah virus-related deaths and implemented a week-long ban on toddy collection and consumption?",
+      "options": [
+        "Karimnagar",
+        "Warangal",
+        "Jagtial",
+        "Khammam"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "Following Nipah-related deaths and suspected cases in Telangana's Jagtial district, authorities ordered a week-long ban on toddy collection, sale, and consumption, shutting down all local vending centres.",
+      "background": "Nipah virus outbreaks are frequently linked to the consumption of raw palm sap (toddy) contaminated by fruit bats, which are natural reservoirs of the virus.",
+      "examRelevance": "Jagtial district (Telangana) enforced a week-long ban on toddy trade amid Nipah virus cases.",
+      "tags": [
+        "Nipah Virus",
+        "Jagtial",
+        "Telangana",
+        "Toddy Ban"
+      ],
+      "source": {
+        "title": "Week-long ban on toddy collection, sale and consumption in Telangana’s Jagtial district amid Nipah cases",
+        "url": "https://www.thehindu.com/news/national/telangana/week-long-ban-on-toddy-collection-sale-and-consumption-in-telanganas-jagtial-district-amid-nipah-cases/article71790587.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q9",
+      "question": "Which central trade agreement recently involved Indian Customs easing the process to release seized U.K. scotch shipments?",
+      "options": [
+        "India-U.K. Free Trade Accord",
+        "India-U.K. Bilateral Trade Agreement",
+        "India-U.K. Enhanced Trade Partnership",
+        "India-U.K. Comprehensive Economic Partnership Agreement"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Indian Customs made a major breakthrough by easing processes to release seized U.K. scotch shipments following tariff disputes concerning concentrated and bulk scotch whisky under the bilateral trade pact.",
+      "background": "The tariff treatment of scotch whisky became a major bone of contention between India and the U.K. after their bilateral trade deal came into effect on July 15.",
+      "examRelevance": "Indian Customs eased procedures to release seized U.K. scotch whisky shipments following trade agreement implementation.",
+      "tags": [
+        "Indian Customs",
+        "UK Scotch",
+        "Trade Deal",
+        "Economy"
+      ],
+      "source": {
+        "title": "In major breakthrough, Indian Customs eases process to release seized U.K. scotch shipments",
+        "url": "https://www.thehindu.com/business/Economy/in-major-breakthrough-indian-customs-eases-process-to-release-seized-uk-scotch-shipments/article71790204.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q10",
+      "question": "Which international technology giants were recently ordered by the European Union to comply with its strict Big Tech 'gatekeeper' rules for cloud and digital services?",
+      "options": [
+        "Meta and Netflix",
+        "Amazon and Microsoft",
+        "Oracle and IBM",
+        "Apple and Google"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "The European Union's antitrust authorities ordered Amazon and Microsoft to comply with stringent Big Tech gatekeeper rules, highlighting the critical role of cloud services in public and commercial infrastructure.",
+      "background": "The EU's Digital Markets Act (DMA) targets major gatekeeper platforms to ensure fair digital competition and prevent monopolistic practices.",
+      "examRelevance": "Amazon and Microsoft ordered by EU to comply with Big Tech gatekeeper rules.",
+      "tags": [
+        "European Union",
+        "Amazon",
+        "Microsoft",
+        "Big Tech"
+      ],
+      "source": {
+        "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
+        "url": "https://www.thehindu.com/sci-tech/technology/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules/article71790597.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q11",
+      "question": "Which state's forest department was directed by the Madras High Court not to hunt down an elusive tiger in Vandalur but to capture it alive?",
+      "options": [
+        "Kerala",
+        "Karnataka",
+        "Andhra Pradesh",
+        "Tamil Nadu"
+      ],
+      "answerIndex": 3,
+      "category": "Environment",
+      "explanation": "The Madras High Court directed the Tamil Nadu forest department not to shoot or hunt down an elusive tiger near Vandalur, instructing that rescue teams must focus solely on capturing the animal alive.",
+      "background": "Wildlife management protocols in India emphasize tranquilization and live capture over elimination unless human lives are in immediate, unavoidable peril.",
+      "examRelevance": "Madras High Court ordered Tamil Nadu forest department to capture the Vandalur tiger alive.",
+      "tags": [
+        "Madras High Court",
+        "Tiger",
+        "Vandalur",
+        "Tamil Nadu"
+      ],
+      "source": {
+        "title": "Do not hunt down elusive tiger in Vandalur: Madras High Court orders Tamil Nadu forest department",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/do-not-hunt-down-elusive-tiger-in-vandalur-madras-high-court-directs-tamil-nadu-forest-department/article71790834.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q12",
+      "question": "Which state recently announced plans to establish 'She Marts' integrated with 'Akka Cafes' to economically empower rural women through Self-Help Groups?",
+      "options": [
+        "Karnataka",
+        "Kerala",
+        "Telangana",
+        "Andhra Pradesh"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "The Karnataka government announced plans to set up 'She Marts' featuring 'Akka Cafes' inside to provide dedicated marketing and commercial spaces for products made by women's Self-Help Groups (SHGs) from rural areas.",
+      "background": "This initiative is designed to strengthen women-led micro-enterprises and improve financial independence in rural communities.",
+      "examRelevance": "Karnataka government plans She Marts with Akka Cafe to empower rural women SHGs.",
+      "tags": [
+        "Karnataka",
+        "She Marts",
+        "Akka Cafe",
+        "Women Empowerment"
+      ],
+      "source": {
+        "title": "Karnataka plans She Marts with Akka Cafe inside to empower rural women",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-plans-she-marts-with-akka-cafe-inside-to-empower-rural-women/article71790447.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q13",
+      "question": "Which visual artist collaborated with the Brave Souls Foundation for a photo series reframing conversations around acid attack survivors, showcased at Bikaner House?",
+      "options": [
+        "Raghubir Singh",
+        "Monica Dhaka",
+        "Dayanita Singh",
+        "Vivan Sundaram"
+      ],
+      "answerIndex": 1,
+      "category": "Art & Culture",
+      "explanation": "Visual artist Monica Dhaka created a powerful photo series in collaboration with the Delhi-based NGO Brave Souls Foundation, aimed at challenging social stigma and highlighting the lives of acid attack survivors.",
+      "background": "The exhibition was hosted at Bikaner House in New Delhi to broaden public awareness and empathy regarding gender-based violence and survival.",
+      "examRelevance": "Monica Dhaka's photo series on acid attack survivors was exhibited at Bikaner House, New Delhi.",
+      "tags": [
+        "Monica Dhaka",
+        "Bikaner House",
+        "Art & Culture",
+        "Brave Souls Foundation"
+      ],
+      "source": {
+        "title": "Visual artist Monica Dhaka’s photo series reframes the conversation around acid attacks",
+        "url": "https://www.thehindu.com/society/visual-artist-monica-dhakas-photo-series-reframes-the-conversation-around-acid-attacks/article71710945.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q14",
+      "question": "What was the provisional closing rate of the Indian Rupee against the U.S. Dollar after gaining 18 paise in a recent currency session?",
+      "options": [
+        "90.12",
+        "92.54",
+        "93.20",
+        "91.85"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "The Indian Rupee rose by 18 paise to settle provisionally at 92.54 against the U.S. Dollar, after moving between an intra-day range of 92.68 and 92.46.",
+      "background": "Foreign exchange markets closely monitor currency fluctuations influenced by domestic capital flows, global crude oil prices, and Federal Reserve policy decisions.",
+      "examRelevance": "Indian Rupee settled provisionally at 92.54 against the U.S. Dollar.",
+      "tags": [
+        "Indian Rupee",
+        "US Dollar",
+        "Foreign Exchange",
+        "Economy"
+      ],
+      "source": {
+        "title": "Rupee rises 18 paise to 92.54 against U.S. dollar",
+        "url": "https://www.thehindu.com/business/markets/rupee-rises-18-paise-to-9254-against-us-dollar/article71791103.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q15",
+      "question": "Which international pact did the Ministry of External Affairs inform a Parliamentary panel was signed in Doha on October 21 for defence-industrial cooperation?",
+      "options": [
+        "Persian Gulf Framework",
+        "Gulf Defense Pact",
+        "Doha Security Agreement",
+        "Badr Memorandum of Understanding"
+      ],
+      "answerIndex": 3,
+      "category": "Defence",
+      "explanation": "The Ministry of External Affairs informed a parliamentary panel that Qatar, Pakistan, Türkiye, and Indonesia signed the Badr Memorandum of Understanding in Doha on October 21 as a framework for defence-industrial cooperation.",
+      "background": "Bilateral and multilateral defense-industrial pacts establish protocols for joint production, military hardware maintenance, and strategic technology sharing.",
+      "examRelevance": "Qatar, Pakistan, Türkiye, and Indonesia signed the Badr Memorandum of Understanding in Doha.",
+      "tags": [
+        "Badr MoU",
+        "MEA",
+        "Defence Cooperation",
+        "Doha"
+      ],
+      "source": {
+        "title": "Pakistani troops said to have been deployed in Yemen: MEA to Parliamentary panel",
+        "url": "https://www.thehindu.com/news/national/pakistani-troops-said-to-have-been-deployed-in-yemen-mea-to-parliamentary-panel/article71790888.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q16",
+      "question": "Which state's Chief Minister announced that investment proposals worth ₹2.87 lakh crore were secured from 53 companies, led significantly by data centre infrastructure?",
+      "options": [
+        "Telangana",
+        "Tamil Nadu",
+        "Maharashtra",
+        "Gujarat"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Telangana Chief Minister A. Revanth Reddy announced that the state attracted ₹2.87 lakh crore in investment proposals from 53 companies, with data centres capturing the largest share.",
+      "background": "State governments actively pitch competitive tech and industrial policies to draw hyperscale data centers and global manufacturing investments.",
+      "examRelevance": "Telangana attracted ₹2.87 lakh crore in investment proposals, primarily in data centre infrastructure.",
+      "tags": [
+        "Telangana",
+        "Investments",
+        "Data Centres",
+        "A. Revanth Reddy"
+      ],
+      "source": {
+        "title": "Telangana attracts ₹2.87 lakh crore investment proposals from 53 companies; largest share from data centres",
+        "url": "https://www.thehindu.com/news/national/telangana/telangana-attracts-287-lakh-crore-investment-proposals-from-53-companies-largest-share-from-data-centre-infra/article71790518.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q17",
+      "question": "Prime Minister Narendra Modi attended a 'Sadbhavna rally' in Moga to mark the 99th birth anniversary of which prominent political figure?",
+      "options": [
+        "Charanjit Singh Channi",
+        "Parkash Singh Badal",
+        "Captain Amarinder Singh",
+        "Surjit Singh Barnala"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "Prime Minister Narendra Modi addressed a 'Sadbhavna rally' in Moga, Punjab, organized jointly by the BJP and SAD to mark the 99th birth anniversary of SAD patriarch and former Punjab Chief Minister Parkash Singh Badal.",
+      "background": "Parkash Singh Badal was a veteran Akali Dal leader and five-time Chief Minister of Punjab who played a dominant role in state politics for decades.",
+      "examRelevance": "Parkash Singh Badal's 99th birth anniversary was marked by a joint BJP-SAD rally in Moga.",
+      "tags": [
+        "Parkash Singh Badal",
+        "Moga Rally",
+        "Punjab Politics",
+        "BJP and SAD"
+      ],
+      "source": {
+        "title": "AAP, Congress conspired to deny women’s quota, trapped Punjab’s youth in drugs: Modi",
+        "url": "https://www.thehindu.com/news/national/punjab/pm-modi-moga-rally-bjp-sad-2027-polls-alliance/article71790909.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q18",
+      "question": "Who was arrested from Mandya, Karnataka, as the prime suspect and mastermind behind the Palakkad jewellery robbery?",
+      "options": [
+        "Vinod",
+        "Suresh",
+        "Girish",
+        "Ramesh"
+      ],
+      "answerIndex": 2,
+      "category": "Miscellaneous",
+      "explanation": "Girish, a 26-year-old native of Mysuru identified as the mastermind behind a major jewellery robbery in Palakkad, was arrested from Mandya by a police team led by the Alathur DySP.",
+      "background": "Inter-state criminal investigations frequently involve coordination between police forces across southern states to apprehend suspects who flee across borders.",
+      "examRelevance": "Palakkad jewellery robbery mastermind Girish was arrested from Mandya by Kerala police.",
+      "tags": [
+        "Palakkad Jewellery Robbery",
+        "Girish",
+        "Karnataka Police",
+        "Kerala Police"
+      ],
+      "source": {
+        "title": "Prime suspect in Palakkad jewellery robbery arrested from Karnataka",
+        "url": "https://www.thehindu.com/news/national/kerala/prime-suspect-in-palakkad-jewellery-robbery-arrested-from-karnataka/article71791068.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q19",
+      "question": "Which AI models separately claimed to have disproved a version of the famous Poincaré conjecture in mathematics?",
+      "options": [
+        "Grok (xAI) and DeepSeek",
+        "OpenAI internal model and Claude (Anthropic)",
+        "Gemini (Google) and Copilot (Microsoft)",
+        "Llama (Meta) and Mistral AI"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "An OpenAI internal model and an unreleased version of Anthropic's Claude AI model separately claimed to have disproved a version of the Poincaré conjecture during recent advancements in mathematical AI.",
+      "background": "The Poincaré conjecture is one of the most famous problems in topology, originally posed by Henri Poincaré in 1904, with the original topological version famously solved by Grigori Perelman in 2003.",
+      "examRelevance": "OpenAI and Anthropic AI models claimed breakthroughs regarding versions of the Poincaré conjecture.",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "Poincare Conjecture",
+        "Artificial Intelligence"
+      ],
+      "source": {
+        "title": "OpenAI, Anthropic claim Poincaré conjecture in AI’s year of math miracles",
+        "url": "https://www.thehindu.com/sci-tech/science/openai-anthropic-claim-smooth-poincare-conjecture-ai-year-math-miracles/article71790920.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q20",
+      "question": "Which tribal deity's temple in Andhra Pradesh is being protected from submergence due to the Polavaram project construction?",
+      "options": [
+        "Mutyalamma",
+        "Samalamma",
+        "Poleramma",
+        "Gandipochamma"
+      ],
+      "answerIndex": 0,
+      "category": "Art & Culture",
+      "explanation": "The Andhra Pradesh Water Resources Minister directed officials to consult pontiffs and follow Agama traditions to protect the tribal deity Gandipochamma's temple from submergence caused by the Polavaram irrigation project.",
+      "background": "Large irrigation projects often require specialized engineering and heritage preservation efforts to safeguard culturally and spiritually significant local shrines from rising reservoir waters.",
+      "examRelevance": "Andhra Pradesh government is taking steps to protect the Gandipochamma temple from Polavaram project submergence.",
+      "tags": [
+        "Gandipochamma Temple",
+        "Polavaram Project",
+        "Andhra Pradesh",
+        "Agama Traditions"
+      ],
+      "source": {
+        "title": "Andhra Pradesh to protect tribal deity Gandipochamma’s temple from Polavaram submergence",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-to-protect-tribal-deity-gandipochammas-temple-from-polavaram-submergence/article71790420.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q21",
+      "question": "Which state's High Court pulled up local police for failing to register an FIR against the state's Deputy Speaker over an alleged assault on a resident?",
+      "options": [
+        "Gauhati High Court (Assam)",
+        "Kerala High Court",
+        "Karnataka High Court",
+        "Madras High Court (Tamil Nadu)"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The Madras High Court questioned the Tiruchi police on why an FIR had not been registered against the Tamil Nadu Deputy Speaker following allegations of assaulting a Thuraiyur resident who complained about civic issues.",
+      "background": "Judicial oversight on police inaction ensures accountability regardless of political affiliations or high-ranking public office.",
+      "examRelevance": "Madras High Court questioned police over not registering an FIR against the Tamil Nadu Deputy Speaker.",
+      "tags": [
+        "Madras High Court",
+        "Deputy Speaker",
+        "Tamil Nadu",
+        "FIR"
+      ],
+      "source": {
+        "title": "Stalin demands removal of Tamil Nadu Deputy Speaker after High Court pulls up police over no FIR in ‘assault’ case",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-demands-removal-of-tn-deputy-speaker-after-madras-hc-pulls-up-police-over-no-fir-in-assault-case/article71790406.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q22",
+      "question": "In which state is Meghalaya-style community forest conservation being examined as a model for paying farmers to keep trees standing?",
+      "options": [
+        "Nagaland",
+        "Mizoram",
+        "Meghalaya",
+        "Arunachal Pradesh"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "Meghalaya has emerged as a global laboratory for testing financial incentives to farmers to keep trees standing, breaking the cycle of deforestation driven by soil degradation and agricultural pressures.",
+      "background": "Innovative payments for ecosystem services (PES) are increasingly utilized globally to combat deforestation, preserve biodiversity, and mitigate climate change.",
+      "examRelevance": "Meghalaya is paying farmers to keep trees standing to combat deforestation and soil degradation.",
+      "tags": [
+        "Meghalaya",
+        "Deforestation",
+        "Environment",
+        "Tree Conservation"
+      ],
+      "source": {
+        "title": "Meghalaya is paying farmers to keep trees standing, as the world watches",
+        "url": "https://www.thehindu.com/sci-tech/energy-and-environment/meghalaya-is-paying-farmers-to-keep-trees-standing-as-the-world-watches/article71783218.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q23",
+      "question": "Which Indian state launched a pilot initiative implementing mandatory meal charges across 39 Vande Bharat trains?",
+      "options": [
+        "Indian Railways (Nationwide IRCTC initiative)",
+        "Maharashtra",
+        "Uttar Pradesh",
+        "West Bengal"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "IRCTC introduced a pilot catering initiative making meal charges compulsory for all passengers travelling on 39 specific Vande Bharat express trains.",
+      "background": "Vande Bharat Express trains operated by Indian Railways offer semi-high-speed travel with varying catering options that are periodically updated by IRCTC guidelines.",
+      "examRelevance": "IRCTC implemented mandatory meal charges on 39 Vande Bharat trains under a pilot initiative.",
+      "tags": [
+        "Vande Bharat",
+        "IRCTC",
+        "Indian Railways",
+        "Catering Charges"
+      ],
+      "source": {
+        "title": "Vande Bharat mandatory meal charges: List of 39 trains where it will be implemented",
+        "url": "https://www.thehindu.com/news/national/vande-bharat-food-price-train-catering-prices-list-of-39-trains/article71790735.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q24",
+      "question": "Which Indian political leader withdrew a 2021 petition in the Delhi High Court concerning evidence-leading in the National Herald case involving Sonia Gandhi and Rahul Gandhi?",
+      "options": [
+        "Kapil Sibal",
+        "Amar Singh",
+        "J.P. Nadda",
+        "Subramanian Swamy"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Subramanian Swamy withdrew his 2021 plea from the Delhi High Court that sought permission to lead certain evidence before the trial court in the National Herald case.",
+      "background": "The National Herald case involves legal proceedings centered around Associated Journals Limited (AJL) and Young Indian Private Limited.",
+      "examRelevance": "Subramanian Swamy withdrew his petition in the Delhi High Court regarding the National Herald case.",
+      "tags": [
+        "Subramanian Swamy",
+        "National Herald Case",
+        "Delhi High Court",
+        "Sonia Gandhi"
+      ],
+      "source": {
+        "title": "National Herald case: Subramanian Swamy withdraws plea in Delhi HC against Sonia Gandhi, Rahul Gandhi",
+        "url": "https://www.thehindu.com/news/national/national-herald-case-subramanian-swamy-withdraws-plea-in-delhi-hc-against-sonia-rahul/article71791050.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q25",
+      "question": "What weather warning was issued by meteorological authorities for the higher reaches of Himachal Pradesh in districts like Chamba, Kangra, Kullu, and Lahaul-Spiti?",
+      "options": [
+        "Orange Alert",
+        "Yellow Alert",
+        "Blue Alert",
+        "Red Alert"
+      ],
+      "answerIndex": 0,
+      "category": "Environment",
+      "explanation": "An orange alert for heavy snowfall was issued for higher reaches across Chamba, Kangra, Kullu, and Lahaul-Spiti districts in Himachal Pradesh.",
+      "background": "Western disturbances frequently bring heavy precipitation, rain, and snowfall to the Himalayan region during winter months.",
+      "examRelevance": "An orange alert for heavy snowfall was issued for parts of Himachal Pradesh.",
+      "tags": [
+        "Himachal Pradesh",
+        "Snowfall",
+        "Orange Alert",
+        "Weather"
+      ],
+      "source": {
+        "title": "Orange alert for heavy snowfall in parts of Himachal on December 10-11",
+        "url": "https://www.thehindu.com/news/national/himachal-pradesh/orange-alert-for-heavy-snowfall-in-parts-of-himachal-on-december-10-11/article71790932.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q26",
+      "question": "Which city's Mahalaxmi Racecourse recently made headlines for traffic advisories issued due to music concerts by artist Fred Again?",
+      "options": [
+        "Mumbai",
+        "Chennai",
+        "Hyderabad",
+        "Bengaluru"
+      ],
+      "answerIndex": 0,
+      "category": "Miscellaneous",
+      "explanation": "Mumbai Police issued a two-day traffic advisory cautioning motorists to avoid areas around Mahalaxmi Racecourse, Haji Ali, and Keshavrao Khadye Marg due to concerts by artist Fred Again.",
+      "background": "Major entertainment events in metropolitan areas frequently require extensive traffic management and advisory notifications to curb urban congestion.",
+      "examRelevance": "Mumbai Police issued traffic advisories around Mahalaxmi Racecourse for Fred Again concerts.",
+      "tags": [
+        "Fred Again",
+        "Mahalaxmi Racecourse",
+        "Mumbai Police",
+        "Traffic Advisory"
+      ],
+      "source": {
+        "title": "Two-day traffic advisory issued for Fred Again’s concerts at Mahalaxmi Racecourse",
+        "url": "https://www.thehindu.com/news/cities/mumbai/two-day-traffic-advisory-issued-for-fred-agains-concerts-at-mahalaxmi-racecourse/article71790603.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q27",
+      "question": "Which maker of Absolut Vodka inducted five new directors and named Shantanu Khosla as chairman amidst preparations for an IPO?",
+      "options": [
+        "United Spirits",
+        "Pernod Ricard India",
+        "Radico Khaitan",
+        "Diageo India"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Pernod Ricard India, the maker of Absolut Vodka, inducted five new directors and appointed Shantanu Khosla as chairman as part of its preparations for a stock market debut (IPO).",
+      "background": "Initial Public Offerings (IPOs) by major multinational subsidiaries in India are subject to regulatory approvals from SEBI and corporate governance restructurings.",
+      "examRelevance": "Pernod Ricard India named Shantanu Khosla as chairman ahead of IPO preparations.",
+      "tags": [
+        "Pernod Ricard",
+        "Absolut Vodka",
+        "Shantanu Khosla",
+        "IPO"
+      ],
+      "source": {
+        "title": "Absolut Vodka's maker readies team before D-St debut",
+        "url": "https://economictimes.indiatimes.com/industry/cons-products/liquor/pernod-ricard-india-inducts-five-directors-names-shantanu-khosla-as-chairman-amid-ipo-preparations/articleshow/136555178.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q28",
+      "question": "Which public service commission's recruitment notification for DIET and SCERT lecturer posts was issued with an application deadline of December 31?",
+      "options": [
+        "Kerala Public Service Commission",
+        "Telangana State Public Service Commission",
+        "Karnataka Public Service Commission",
+        "Andhra Pradesh Public Service Commission (APPSC)"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "The Andhra Pradesh Public Service Commission (APPSC) released Notification No. 30/2026 inviting online applications for DIET and SCERT lecturer posts, with the application deadline set for December 31.",
+      "background": "State Public Service Commissions conduct recruitment examinations for administrative, educational, and technical civil service positions under state government jurisdiction.",
+      "examRelevance": "APPSC recruitment 2026 set December 31 as the deadline for DIET and SCERT lecturer posts.",
+      "tags": [
+        "APPSC",
+        "Andhra Pradesh",
+        "Lecturer Recruitment",
+        "SCERT"
+      ],
+      "source": {
+        "title": "APPSC recruitment 2026: Apply online for DIET, SCERT lecturer posts by December 31",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/appsc-recruitment-2026-apply-online-for-diet-scert-lecturer-posts-by-december-31/article71789975.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q29",
+      "question": "Which high-security restaurant located in Lal Chowk, Srinagar, was visited by Rahul and Priyanka Gandhi for lunch during their Kashmir trip?",
+      "options": [
+        "Lhasa Restaurant",
+        "Mughal Darbar",
+        "Ahdoos",
+        "Stream Restaurant"
+      ],
+      "answerIndex": 2,
+      "category": "Miscellaneous",
+      "explanation": "During their family temple visit to Kashmir, Rahul and Priyanka Gandhi visited Ahdoos, a well-known local restaurant situated in the center of the high-security zone at Lal Chowk in Srinagar.",
+      "background": "Lal Chowk is a historic commercial and political hub in Srinagar, Jammu and Kashmir.",
+      "examRelevance": "Rahul and Priyanka Gandhi visited the famous Ahdoos restaurant in Lal Chowk, Srinagar.",
+      "tags": [
+        "Rahul Gandhi",
+        "Priyanka Gandhi",
+        "Srinagar",
+        "Lal Chowk"
+      ],
+      "source": {
+        "title": "Keeping with family tradition, Rahul and Priyanka Gandhi pay obeisance at Kashmir temple",
+        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/keeping-with-family-tradition-rahul-and-priyanka-gandhi-pay-obeisance-at-kashmir-temple/article71788117.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-08-q30",
+      "question": "Which airport's international cargo operations became the subject of a Public Interest Litigation (PIL) in the Supreme Court over alleged operational disruptions?",
+      "options": [
+        "Navi Mumbai Airport",
+        "Goa International Airport",
+        "Kannur International Airport",
+        "Jewar International Airport"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "A PIL was filed in the Supreme Court seeking a probe into alleged disruptions of international air-cargo operations at the Navi Mumbai airport, citing infrastructure shortcomings and customs clearance difficulties.",
+      "background": "Public Interest Litigations allow petitions to be filed in higher courts for matters affecting public welfare, infrastructure efficiency, and governance.",
+      "examRelevance": "A PIL in the Supreme Court sought a probe into cargo operation disruptions at Navi Mumbai airport.",
+      "tags": [
+        "Navi Mumbai Airport",
+        "Supreme Court",
+        "PIL",
+        "Cargo Operations"
+      ],
+      "source": {
+        "title": "PIL in Supreme Court seeks probe into 'disruption' of international cargo operations at Navi Mumbai airport",
+        "url": "https://www.thehindu.com/news/cities/mumbai/pil-in-supreme-court-seeks-probe-into-disruption-of-international-cargo-operations-at-navi-mumbai-airport/article71790688.ece"
+      }
+    }
+  ]
+}
