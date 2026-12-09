@@ -1,0 +1,729 @@
+{
+  "id": "daily-2026-12-09",
+  "type": "daily",
+  "date": "2026-12-09",
+  "title": "Current Affairs — 09 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-09-q1",
+      "question": "Which State recently won the FICCI Food Processing Excellence Award 2026?",
+      "options": [
+        "Karnataka",
+        "Tamil Nadu",
+        "Telangana",
+        "Andhra Pradesh"
+      ],
+      "answerIndex": 3,
+      "category": "Awards & Honours",
+      "explanation": "Andhra Pradesh has won the FICCI Food Processing Excellence Award 2026 in recognition of its achievements and advancements in the food processing sector. The award highlights the state's policies and infrastructure development in agribusiness.",
+      "background": "The Federation of Indian Chambers of Commerce & Industry (FICCI) regularly honors states and enterprises that demonstrate exceptional performance, innovation, and sustainable practices in the industrial and agricultural sectors.",
+      "examRelevance": "Andhra Pradesh won the FICCI Food Processing Excellence Award 2026.",
+      "tags": [
+        "Andhra Pradesh",
+        "FICCI",
+        "Food Processing"
+      ],
+      "source": {
+        "title": "Andhra Pradesh wins FICCI Food Processing Excellence Award 2026",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-wins-ficci-food-processing-excellence-award-2026/article71795537.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q2",
+      "question": "What is the financial outlay approved by the Union Cabinet for the Sagarmala 2.0 scheme?",
+      "options": [
+        "₹8,872.85 crore",
+        "₹5,451.00 crore",
+        "₹10,500.50 crore",
+        "₹3,300.25 crore"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "The Union Cabinet approved the Sagarmala 2.0 scheme with an outlay of ₹8,872.85 crore. The program is designed to transform India's ports, shipping, and coastal economy over a ten-year period from FY 2026-27 to FY 2035-36.",
+      "background": "Sagarmala is India's flagship port-led development program aimed at promoting port-centric growth and reducing logistics costs for EXIM and domestic trade by harnessing the country's extensive coastline.",
+      "examRelevance": "Sagarmala 2.0 outlay = ₹8,872.85 crore for FY 2026-27 to 2035-36.",
+      "tags": [
+        "Sagarmala 2.0",
+        "Union Cabinet",
+        "Infrastructure"
+      ],
+      "source": {
+        "title": "Union Cabinet approves Sagarmala 2.0 with ₹8,872.85 crore outlay",
+        "url": "https://www.thehindu.com/business/Industry/union-cabinet-sagarmala-programme-2-0-updates-on-december-9-2026/article71794219.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q3",
+      "question": "The Kalyana Chalukya-era Suryanarayana temple, which is undergoing a ₹4.17 crore conservation project, is located in Kalagi of which district?",
+      "options": [
+        "Kodagu",
+        "Mysuru",
+        "Hassan",
+        "Kalaburagi"
+      ],
+      "answerIndex": 3,
+      "category": "Art & Culture",
+      "explanation": "A ₹4.17 crore conservation project has been initiated to restore the 11th-century Kalyana Chalukya-era Suryanarayana temple located at Kalagi in Kalaburagi district. The project aims to bring the historic monument back from ruins and protect its architectural splendour.",
+      "background": "The Kalyana Chalukya dynasty ruled parts of the Deccan in the 10th to 12th centuries and left behind numerous intricately carved temples across northern Karnataka, known for their unique architectural style.",
+      "examRelevance": "11th-century Suryanarayana temple undergoing ₹4.17 cr restoration is in Kalagi, Kalaburagi.",
+      "tags": [
+        "Kalaburagi",
+        "Chalukya",
+        "Temple Restoration"
+      ],
+      "source": {
+        "title": "From ruins to restoration: Kalyana Chalukya-era Suryanarayana temple at Kalaburagi’s Kalagi to get a new lease of life",
+        "url": "https://www.thehindu.com/news/national/karnataka/from-ruins-to-restoration-kalyana-chalukya-era-suryanarayana-temple-at-kalaburagis-kalagi-to-get-a-new-lease-of-life/article71781213.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q4",
+      "question": "Which native of Keralam recently clinched his fifth Ironman title in an international event?",
+      "options": [
+        "Rupesh",
+        "Anish Gawande",
+        "Sobhandeb Chattopadhyay",
+        "Abhijeet Dipke"
+      ],
+      "answerIndex": 0,
+      "category": "Sports",
+      "explanation": "Rupesh, a native of Keralam, successfully clinched his fifth Ironman title at an international triathlon event. The competition faced unique challenges as organizers had to cancel the 3.8 km swimming segment due to rough sea conditions.",
+      "background": "The Ironman triathlon is widely considered one of the most grueling one-day sporting events in the world, consisting of swimming, cycling, and running segments held across various global destinations.",
+      "examRelevance": "Rupesh clinched his 5th Ironman title.",
+      "tags": [
+        "Ironman",
+        "Rupesh",
+        "Sports"
+      ],
+      "source": {
+        "title": "Keralam native Rupesh clinches fifth Ironman title",
+        "url": "https://www.thehindu.com/news/national/kerala/keralam-native-rupesh-clinches-fifth-ironman-title/article71794898.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q5",
+      "question": "The logo for the 31st International Film Festival of Kerala (IFFK) pays tribute to a classic design featuring which traditional element?",
+      "options": [
+        "Theyyam ritual performer",
+        "Tholpavakoothu puppet of Lankalakshmi",
+        "Mohiniyattam bronze lamp",
+        "Kathakali dancer in green make-up"
+      ],
+      "answerIndex": 1,
+      "category": "Art & Culture",
+      "explanation": "Designed by architect-cartoonist Suku Yesudasan, the logo of the 31st IFFK in Thiruvananthapuram pays tribute to the legendary logo designed by G Aravindan, featuring a Tholpavakoothu puppet of Lankalakshmi from the Ramayana.",
+      "background": "Tholpavakoothu is a traditional shadow puppet theater art form native to the state of Kerala, traditionally performed in temples dedicated to Goddess Kali.",
+      "examRelevance": "31st IFFK logo features Tholpavakoothu puppet of Lankalakshmi.",
+      "tags": [
+        "IFFK",
+        "Thiruvananthapuram",
+        "Tholpavakoothu"
+      ],
+      "source": {
+        "title": "IFFK 2026 | What does this year’s festival logo mean?",
+        "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-what-does-this-iffk-logo-mean-suku-yesudasan/article71794260.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q6",
+      "question": "Which country's state actors were identified by the U.K. as likely responsible for a July cyberattack that disrupted a British company?",
+      "options": [
+        "Iran",
+        "Russia",
+        "China",
+        "North Korea"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "The United Kingdom stated that Iranian state actors were likely responsible for a July cyberattack that disrupted operations at a British company. This incident forms part of a series of mysterious cyberattacks globally, including attacks on European supermarket refrigeration systems.",
+      "background": "State-sponsored cyberattacks have become a major geopolitical security concern, leading Western nations to formally attribute malicious digital operations to specific intelligence agencies.",
+      "examRelevance": "U.K. attributed July cyberattack on British company to Iranian State actors.",
+      "tags": [
+        "Cyberattack",
+        "UK",
+        "Iran"
+      ],
+      "source": {
+        "title": "U.K. says Iranian State actors likely carried out July cyberattack that disrupted a British company",
+        "url": "https://www.thehindu.com/news/international/uk-says-iranian-state-actors-likely-carried-out-july-cyberattack-that-disrupted-a-british-company/article71795156.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q7",
+      "question": "What is the designated deadline set by the Union Health Ministry for medical facilities to register if they previously administered stem cell therapy for autism?",
+      "options": [
+        "March 31",
+        "December 15",
+        "January 30",
+        "February 28"
+      ],
+      "answerIndex": 2,
+      "category": "Schemes & Projects",
+      "explanation": "The Union Health Ministry mandated that all facilities that administered stem cell therapy for autism must register through a newly added declaration field in the Health Facility Register (HFR) portal before January 30.",
+      "background": "Stem cell therapies for neurodevelopmental disorders like autism are subject to strict regulatory scrutiny in India to protect patients from unverified and unregulated medical procedures.",
+      "examRelevance": "Stem cell therapy registration deadline for autism facilities = January 30.",
+      "tags": [
+        "Health Ministry",
+        "Stem Cell Therapy",
+        "Autism"
+      ],
+      "source": {
+        "title": "Health Ministry mandates registration of facilities that administered stem cell therapy for autism before January 30",
+        "url": "https://www.thehindu.com/sci-tech/health/health-ministry-mandates-registration-of-facilities-that-administered-stem-cell-therapy-for-autism-before-january-30/article71795312.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q8",
+      "question": "Which Constitutional Amendment was referenced in the Meghalaya Assembly's resolution concerning a 50% increase in parliamentary seats and a one-third reservation for women?",
+      "options": [
+        "118th Constitutional Amendment",
+        "125th Constitutional Amendment",
+        "132nd Constitutional Amendment",
+        "106th Constitutional Amendment"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Meghalaya Assembly passed a resolution to ratify the 132nd Constitutional Amendment, which deals with a 50 per cent increase in the number of seats in the Lok Sabha and state assemblies, as well as the reservation of one-third of the seats for women.",
+      "background": "State legislative ratifications are constitutionally required for major structural amendments affecting federal representation and constituency demarcations.",
+      "examRelevance": "Meghalaya Assembly ratified the 132nd Constitutional Amendment.",
+      "tags": [
+        "Meghalaya Assembly",
+        "Constitutional Amendment",
+        "Women's Reservation"
+      ],
+      "source": {
+        "title": "Meghalaya Assembly passes resolution to ratify 132nd Constitutional Amendment",
+        "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment/article71795435.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q9",
+      "question": "According to the Supreme Court's ruling regarding children born out of rape, how are they to be classified?",
+      "options": [
+        "Independent victims entitled to separate compensation",
+        "Wards of the state without civil claim rights",
+        "Dependents requiring welfare maintenance only",
+        "Third-party witnesses to the crime"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The Supreme Court ruled that a child born out of rape is also a victim of the crime and is entitled to independent compensation, emphasizing that the harm extends beyond the woman subjected to sexual violence.",
+      "background": "This ruling sets a crucial legal precedent regarding victim compensation schemes and the recognition of children's rights under criminal jurisprudence in India.",
+      "examRelevance": "Child born out of rape is an independent victim entitled to compensation per Supreme Court.",
+      "tags": [
+        "Supreme Court",
+        "Rape Victim",
+        "Compensation"
+      ],
+      "source": {
+        "title": "Child born out of rape is also victim, entitled to independent compensation: Supreme Court",
+        "url": "https://www.thehindu.com/news/national/child-born-out-of-rape-is-also-victim-entitled-to-independent-compensation-supreme-court/article71795121.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q10",
+      "question": "Which agency or rating firm warned that weak monsoon, high household debt, and inflation will raise Non-Performing Asset (NPA) risks in India over the next 12-18 months?",
+      "options": [
+        "Moody’s Ratings",
+        "Standard & Poor's",
+        "CRISIL",
+        "Fitch Ratings"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Moody’s Ratings released a report warning that macroeconomic pressures such as a weak monsoon, elevated household debt, and inflation could increase NPA risks for Indian financial institutions over the next 12-18 months.",
+      "background": "Credit rating agencies continuously monitor household balance sheets and agricultural output indicators to evaluate asset quality and credit risk for commercial banks.",
+      "examRelevance": "Moody's warned of rising NPA risks due to weak monsoon and debt.",
+      "tags": [
+        "Moody's",
+        "NPA",
+        "Economy"
+      ],
+      "source": {
+        "title": "Weak monsoon, high household debt and inflation will raise NPA risks over next 12-18 months, says Moody’s Ratings",
+        "url": "https://www.thehindu.com/business/Economy/weak-monsoon-high-household-debt-and-inflation-will-raise-npa-risks-over-next-12-18-months-says-moodys-ratings/article71795143.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q11",
+      "question": "What initiative did former NCP(SP) spokesperson Anish Gawande announce after joining CJP?",
+      "options": [
+        "Project 100",
+        "Project Samvidhan",
+        "Project 850",
+        "Project Nyaya"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "Anish Gawande, following his resignation from the NCP(SP), joined CJP and announced the launch of 'Project 850', marking a new chapter in his political and civil activism career.",
+      "background": "Political realignments and the creation of targeted public campaigns often follow high-profile resignations from regional political parties in India.",
+      "examRelevance": "Anish Gawande launched 'Project 850' after joining CJP.",
+      "tags": [
+        "Anish Gawande",
+        "CJP",
+        "Project 850"
+      ],
+      "source": {
+        "title": "Former NCP(SP) spokesperson Anish Gawande joins CJP, announces ‘project 850’",
+        "url": "https://www.thehindu.com/news/national/former-ncpsp-spokesperson-anish-gawande-joins-cjp/article71791583.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q12",
+      "question": "The Central Board of Direct Taxes (CBDT) withdrew a 17-year-old tax treaty notification with which country, linked to the break-up of its erstwhile state union with Serbia?",
+      "options": [
+        "Montenegro",
+        "Slovenia",
+        "Bosnia and Herzegovina",
+        "Croatia"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "The CBDT withdrew the 2009 notification giving effect to the Double Taxation Avoidance Agreement (DTAA) with Montenegro, a move linked to the historical break-up of the state union of Serbia and Montenegro.",
+      "background": "Bilateral tax treaties often require administrative updates or formal rectifications when geopolitical boundaries and sovereign states undergo dissolution or restructuring.",
+      "examRelevance": "CBDT withdrew DTAA notification with Montenegro.",
+      "tags": [
+        "CBDT",
+        "Montenegro",
+        "DTAA"
+      ],
+      "source": {
+        "title": "Govt withdraws 17-year-old tax treaty notification with Montenegro",
+        "url": "https://www.livemint.com/economy/india-montenegro-dtaa-cbdt-withdraws-tax-treaty-notification-11796814169708.html"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q13",
+      "question": "Which tiger, captured in Gudalur in September 2026, recently escaped its enclosure at the Vandalur rescue centre?",
+      "options": [
+        "T-19",
+        "MT-4",
+        "ST-10",
+        "GFD-22"
+      ],
+      "answerIndex": 3,
+      "category": "Environment",
+      "explanation": "The tiger designated as GFD-22, which was captured in Gudalur in the Nilgiris in September 2026 and brought to the Vandalur rescue centre for observation, escaped near an enclosure, triggering a search operation involving kumki elephants.",
+      "background": "Wildlife rescue centers use alphanumeric tracking codes like GFD-22 to maintain registry details of animals captured from conflict zones before determining their rehabilitation or translocation.",
+      "examRelevance": "Tiger GFD-22 escaped from Vandalur rescue centre.",
+      "tags": [
+        "Vandalur",
+        "Tiger",
+        "GFD-22"
+      ],
+      "source": {
+        "title": "Vandalur tiger GFD-22 escape: How are tigers named?",
+        "url": "https://www.thehindu.com/news/national/chennai-vandalur-tiger-gfd-22-tiger-naming-explained/article71794861.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q14",
+      "question": "According to a warning by the Federation of Retailers Association of India, how many kirana stores are projected to shut down by 2030-31 due to quick commerce?",
+      "options": [
+        "18.5 lakh",
+        "25.0 lakh",
+        "10.2 lakh",
+        "12.8 lakh"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "The Federation of Retailers Association of India warned that approximately 18.5 lakh kirana stores could shut down by 2030-31 due to the rapid expansion of quick commerce, citing severe economic consequences for traditional retail livelihoods.",
+      "background": "The rise of 10-minute delivery apps and quick commerce platforms has sparked intense debates regarding the future of mom-and-pop grocery stores in urban Indian retail markets.",
+      "examRelevance": "18.5 lakh kirana stores projected to close by 2030-31 due to quick commerce.",
+      "tags": [
+        "Kirana Stores",
+        "Quick Commerce",
+        "Retail"
+      ],
+      "source": {
+        "title": "18.5 lakh kirana stores will shut down by 2030-31 due to quick commerce, warns retailers’ association",
+        "url": "https://www.thehindu.com/business/185-lakh-kirana-stores-will-shut-down-by-2030-31-due-to-quick-commerce-warns-retailers-association/article71795220.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q15",
+      "question": "Which country recently proposed a new Ganges water pact and sought a guarantee clause to prevent deprivation as the existing treaty nears expiry?",
+      "options": [
+        "Nepal",
+        "Bangladesh",
+        "Pakistan",
+        "Bhutan"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Bangladesh proposed a new Ganges water pact ahead of the December 12 expiry of the current treaty, requesting a specific guarantee clause to prevent water deprivation during the dry season.",
+      "background": "The Ganges Water Treaty, signed in 1996, governs water sharing during the dry season between India and Bangladesh and lacks an automatic renewal clause.",
+      "examRelevance": "Bangladesh proposed a new Ganges water pact ahead of the December 12 treaty expiration.",
+      "tags": [
+        "Bangladesh",
+        "Ganges Water Treaty",
+        "Water Sharing"
+      ],
+      "source": {
+        "title": "Bangladesh proposes new Ganges water pact, seeks guarantee clause to prevent 'deprivation'",
+        "url": "https://www.thehindu.com/news/international/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation/article71795069.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q16",
+      "question": "In which city was the IndiaJoy 2026 event held, drawing large crowds at the Invest Telangana Global Summit?",
+      "options": [
+        "Hyderabad",
+        "Kochi",
+        "Chennai",
+        "Bengaluru"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "IndiaJoy 2026 was hosted in Hyderabad, drawing large crowds of technology, gaming, and media professionals at the Invest Telangana Global Summit.",
+      "background": "IndiaJoy is an annual convention celebrating digital media, animation, VFX, gaming, and entertainment industries, positioning Hyderabad as a leading tech-media hub.",
+      "examRelevance": "IndiaJoy 2026 held in Hyderabad at Invest Telangana Global Summit.",
+      "tags": [
+        "IndiaJoy 2026",
+        "Hyderabad",
+        "Invest Telangana"
+      ],
+      "source": {
+        "title": "IndiaJoy 2026 draws large crowds at Invest Telangana Global Summit",
+        "url": "https://www.thehindu.com/news/national/telangana/indiajoy-2026-draws-large-crowds-at-invest-telangana-global-summit/article71795212.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q17",
+      "question": "Which State Assembly passed a unanimous resolution demanding the Central Government to sanction an All India Institute of Medical Sciences (AIIMS) for the State?",
+      "options": [
+        "Tamil Nadu",
+        "Telangana",
+        "Kerala",
+        "Andhra Pradesh"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Kerala Legislative Assembly passed a unanimous resolution urging the Centre to establish an AIIMS in the state to serve as a center of national excellence in medical education, research, and public health.",
+      "background": "AIIMS institutions are premier public medical universities established under acts of Parliament to provide high-end specialty healthcare and medical training across India.",
+      "examRelevance": "Kerala Assembly passed a unanimous resolution demanding an AIIMS for the state.",
+      "tags": [
+        "Kerala Assembly",
+        "AIIMS",
+        "Healthcare"
+      ],
+      "source": {
+        "title": "Keralam Assembly passes unanimous resolution demanding Centre to sanction AIIMS for State",
+        "url": "https://www.thehindu.com/news/national/kerala/keralam-assembly-passes-unanimous-resolution-demanding-centre-to-sanction-aiims-for-state/article71790981.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q18",
+      "question": "What is the primary objective of the ₹8-crore project announced for the Kodagu-Hassan-Chikkamagaluru region in Karnataka?",
+      "options": [
+        "To build hydroelectric power stations",
+        "To strengthen human-elephant co-existence",
+        "To establish tiger safari parks",
+        "To construct underground irrigation canals"
+      ],
+      "answerIndex": 1,
+      "category": "Environment",
+      "explanation": "An ₹8-crore project has been launched in the Kodagu-Hassan-Chikkamagaluru region of Karnataka specifically aimed at strengthening human-elephant co-existence in coffee plantations, agricultural lands, and fragmented forests.",
+      "background": "Human-elephant conflict is a critical conservation challenge in southern Karnataka due to the overlap of agricultural estates with traditional elephant migratory corridors.",
+      "examRelevance": "₹8-crore project launched for human-elephant co-existence in Kodagu-Hassan-Chikkamagaluru.",
+      "tags": [
+        "Karnataka",
+        "Human-Elephant Conflict",
+        "Conservation"
+      ],
+      "source": {
+        "title": "₹8-crore project to strengthen human-elephant co-existence in Kodagu-Hassan-Chikkamagaluru region,",
+        "url": "https://www.thehindu.com/news/national/karnataka/8-crore-project-to-strengthen-human-elephant-co-existence-in-kodagu-hassan-chikkamagaluru-region/article71795151.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q19",
+      "question": "Which assembly recently ratified the Delimitation Bill and the associated constitutional changes regarding constituency boundaries?",
+      "options": [
+        "Manipur Legislative Assembly",
+        "Tripura Legislative Assembly",
+        "Meghalaya Legislative Assembly",
+        "Arunachal Pradesh Legislative Assembly"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The Arunachal Pradesh Assembly ratified the Delimitation Bill, with Chief Minister Pema Khandu noting that consultations were held among all political parties to address potential tribal boundary sensitivities.",
+      "background": "Delimitation exercises determine the boundaries of parliamentary and assembly constituencies based on population census data to ensure fair representation.",
+      "examRelevance": "Arunachal Pradesh Assembly ratified the Delimitation Bill.",
+      "tags": [
+        "Arunachal Pradesh",
+        "Delimitation Bill",
+        "Pema Khandu"
+      ],
+      "source": {
+        "title": "Arunachal Assembly ratifies Delimitation Bill",
+        "url": "https://www.thehindu.com/news/national/arunachal-pradesh/arunachal-assembly-ratifies-132nd-constitutional-amendment-linked-to-womens-quota-delimitation/article71795270.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q20",
+      "question": "According to the recent agriculture census highlighted by Union Minister Shivraj Singh Chouhan, which of the following increased in India?",
+      "options": [
+        "Chemical fertilizer dependency and subsidy bills",
+        "Cropped area, irrigation, and women's land ownership",
+        "Agricultural import tariffs and duties",
+        "Total wasteland and fallow acreage"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Agriculture Minister Shivraj Singh Chouhan announced findings from the latest agriculture census, revealing positive growths in India's cropped area, irrigation coverage, and women's land ownership.",
+      "background": "Agriculture censuses are conducted periodically by the Ministry of Agriculture and Farmers Welfare to collect comprehensive structural data on operational land holdings across the country.",
+      "examRelevance": "Latest agriculture census shows rise in cropped area, irrigation, and women's land ownership.",
+      "tags": [
+        "Agriculture Census",
+        "Shivraj Singh Chouhan",
+        "Land Ownership"
+      ],
+      "source": {
+        "title": "India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government",
+        "url": "https://www.thehindu.com/sci-tech/agriculture/indias-cropped-area-irrigation-womens-land-ownership-rise-in-latest-agriculture-census-government/article71794872.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q21",
+      "question": "Which organization's 'Household Inflation Expectations Survey' reported that families apprehended inflation could reach 10% over the next three months?",
+      "options": [
+        "NITI Aayog",
+        "Securities and Exchange Board of India (SEBI)",
+        "Reserve Bank of India (RBI)",
+        "Ministry of Finance"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "In the Reserve Bank of India's 'Household Inflation Expectations Survey', urban households expressed apprehension that the inflation rate could reach 10% over the subsequent three months.",
+      "background": "The RBI conducts regular inflation expectation surveys across multiple urban centers to gauge consumer sentiment regarding future price movements of essential commodities.",
+      "examRelevance": "RBI Household Inflation Expectations Survey tracks consumer inflation sentiments.",
+      "tags": [
+        "RBI",
+        "Inflation",
+        "Economy"
+      ],
+      "source": {
+        "title": "One nation, one bumper inflation: Congress' dig at government",
+        "url": "https://www.thehindu.com/news/national/one-nation-one-bumper-inflation-congress-dig-at-government/article71795209.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q22",
+      "question": "What was the closing value of the BSE Sensex when it gained 105.51 points?",
+      "options": [
+        "26,500.50",
+        "82,100.20",
+        "84,512.45",
+        "25,963.35"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "The BSE Sensex gained 105.51 points, or 0.13%, to close at 84,512.45, while the NSE Nifty settled at 25,963.35 amidst market caution ahead of a U.S. Federal Reserve decision.",
+      "background": "Benchmark stock indices in India react closely to global monetary policy announcements, particularly interest rate decisions made by the United States Federal Reserve.",
+      "examRelevance": "BSE Sensex closed at 84,512.45; Nifty settled at 25,963.35.",
+      "tags": [
+        "BSE Sensex",
+        "Nifty",
+        "Stock Market"
+      ],
+      "source": {
+        "title": "Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision",
+        "url": "https://www.thehindu.com/business/markets/sensex-gains-105-points-nifty-ends-above-25950-amid-caution-ahead-of-us-fed-decision/article71795542.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q23",
+      "question": "What was the exchange rate at which the Indian Rupee closed against the U.S. dollar, rising 10 paise on softer crude prices?",
+      "options": [
+        "91.85",
+        "89.20",
+        "92.54",
+        "94.10"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "The Indian Rupee rose by 10 paise to close at 92.54 against the U.S. dollar, supported by softer crude oil prices and steady foreign currency inflows.",
+      "background": "Crude oil prices directly influence India's import bill and macroeconomic currency valuations, with Brent crude movements acting as key drivers for forex markets.",
+      "examRelevance": "Rupee closed at 92.54 against the U.S. dollar.",
+      "tags": [
+        "Indian Rupee",
+        "Forex",
+        "US Dollar"
+      ],
+      "source": {
+        "title": "Rupee rises 10 paise to close at 92.54 against U.S. dollar",
+        "url": "https://www.thehindu.com/business/Industry/rupee-rises-10-paise-to-close-at-92-54-against-us-dollar/article71795153.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q24",
+      "question": "Which institution's land survey was ordered by the Kerala High Court amidst allegations of property encroachment?",
+      "options": [
+        "EMS Academy",
+        "Secretariat Complex",
+        "AKG Centre",
+        "Kerala University"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Kerala High Court directed a land survey of the AKG Centre, telling the CPI(M) that an organization cannot hold onto property that does not belong to it amidst allegations of encroachment on university land.",
+      "background": "Disputes involving political party headquarters and public or university land encroachments are subject to judicial scrutiny through writ petitions and land surveys.",
+      "examRelevance": "Kerala HC ordered land survey of the AKG Centre.",
+      "tags": [
+        "Kerala High Court",
+        "AKG Centre",
+        "Land Survey"
+      ],
+      "source": {
+        "title": "Kerala High Court directs AKG Centre land survey",
+        "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-directs-akg-centre-land-survey/article71794632.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q25",
+      "question": "Which high-ranking Indian naval officer recently emphasized that while the Navy is technology-intensive, people remain at the heart of everything?",
+      "options": [
+        "Admiral Dinesh K. Tripathi",
+        "Admiral Krishna Swaminathan",
+        "Admiral R. Hari Kumar",
+        "Admiral Sunil Lanba"
+      ],
+      "answerIndex": 1,
+      "category": "Defence",
+      "explanation": "Admiral Krishna Swaminathan noted that despite the Indian Navy becoming increasingly technology-intensive, human personnel remain at the core of its operations and capability development.",
+      "background": "Modern naval modernization programs focus heavily on indigenous technology, artificial intelligence, and advanced platforms while maintaining emphasis on professional human resource training.",
+      "examRelevance": "Admiral Krishna Swaminathan spoke on human-centric technology in the Indian Navy.",
+      "tags": [
+        "Indian Navy",
+        "Krishna Swaminathan",
+        "Defence"
+      ],
+      "source": {
+        "title": "Indian Navy is technology-intensive, yet people remain at heart of everything: Admiral Krishna Swaminathan",
+        "url": "https://www.thehindu.com/news/national/telangana/indian-navy-is-technology-intensive-yet-people-remain-at-heart-of-everything-admiral-krishna-swaminathan/article71794738.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q26",
+      "question": "The Supreme Court deferred petitions challenging which statutory act to January 11?",
+      "options": [
+        "UAPA Act",
+        "National Security Act",
+        "Armed Forces Special Powers Act",
+        "CAPF Act"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The Supreme Court scheduled the hearing for petitions challenging the Central Armed Police Forces (CAPF) Act for January 11, directing that ongoing cadre review exercises continue.",
+      "background": "Service matters and challenges to institutional command structures in paramilitary forces frequently involve protracted legal battles regarding promotion quotas and cadre structures.",
+      "examRelevance": "Supreme Court scheduled petitions challenging the CAPF Act for January 11.",
+      "tags": [
+        "Supreme Court",
+        "CAPF Act",
+        "Cadre Review"
+      ],
+      "source": {
+        "title": "Supreme Court to hear pleas challenging CAPF Act from January 11",
+        "url": "https://www.thehindu.com/news/national/supreme-court-to-hear-pleas-challenging-capf-act-from-january-11/article71795272.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q27",
+      "question": "In which city did a parachute stunt from a high-rise under-construction building go viral, prompting a police probe?",
+      "options": [
+        "Ghaziabad",
+        "Faridabad",
+        "Gurugram",
+        "Noida"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "Videos showing a man jumping off a high-rise building in Noida and opening a parachute mid-air near protruding iron rods at an under-construction site went viral, leading police to probe the stunt's authorization.",
+      "background": "Stunts performed in residential and commercial high-rises without prior administrative clearance violate local safety regulations and public safety norms.",
+      "examRelevance": "Viral parachute stunt from a high-rise building investigated by Noida police.",
+      "tags": [
+        "Noida",
+        "Parachute Stunt",
+        "Police Probe"
+      ],
+      "source": {
+        "title": "Parachute stunt from Noida building goes viral, police probe authorisation",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/parachute-stunt-from-noida-building-goes-viral-police-probe-authorisation/article71790738.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q28",
+      "question": "Which state's assembly session witnessed discussions surrounding a 1.07 crore reduction in electoral rolls under the SIR process?",
+      "options": [
+        "Tamil Nadu",
+        "West Bengal",
+        "Odisha",
+        "Karnataka"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "During discussions in Karnataka, Rajya Sabha member G.C. Chandrashekar and Congress leaders raised concerns that 1.07 crore people had their names deleted from electoral rolls under the SIR process in the State.",
+      "background": "Electoral roll revisions and special summary revisions are routine statutory processes managed by the Election Commission of India to maintain accurate voter lists.",
+      "examRelevance": "SIR electoral roll deletions in Karnataka totaled 1.07 crore names.",
+      "tags": [
+        "Karnataka",
+        "Electoral Rolls",
+        "SIR"
+      ],
+      "source": {
+        "title": "Social audit planned to include eligible voters in electoral rolls, says Congress leader",
+        "url": "https://www.thehindu.com/news/national/karnataka/social-audit-planned-to-include-eligible-voters-in-electoral-rolls-says-congress-leader/article71795641.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q29",
+      "question": "Which city's corporation capped its streetlight expenditure funds after an RTI revealed ₹33 crore was spent over the last six financial years?",
+      "options": [
+        "Chennai Corporation",
+        "Hyderabad Municipal Corporation",
+        "Bengaluru Mahanagara Palike",
+        "Kochi Corporation"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Kochi Corporation capped its streetlight funds after an RTI inquiry revealed that ₹33 crore had been spent towards the installation, repair, and maintenance of streetlights over the previous six financial years.",
+      "background": "Urban local bodies utilize Right to Information (RTI) disclosures and municipal audits to monitor civic expenditure and implement fiscal controls on infrastructure upkeep.",
+      "examRelevance": "Kochi Corporation capped streetlight funds after scrutiny of ₹33 crore expenditure.",
+      "tags": [
+        "Kochi Corporation",
+        "Streetlights",
+        "RTI"
+      ],
+      "source": {
+        "title": "Kochi Corporation caps streetlight funds as ₹33 crore spent over last six financial years comes under scanner",
+        "url": "https://www.thehindu.com/news/cities/Kochi/kochi-corporation-caps-streetlight-funds-as-33-crore-spent-over-last-six-financial-years-comes-under-scanner/article71794424.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-09-q30",
+      "question": "Which country's citizen was among the 13 injured in a Houthi drone or missile attack targeting a tower in Riyadh, Saudi Arabia?",
+      "options": [
+        "Nepal",
+        "Bangladesh",
+        "Sri Lanka",
+        "India"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "An Indian national was among 13 people injured when a Houthi strike hit a tower in Riyadh, Saudi Arabia. The casualties included citizens from Saudi Arabia, Syria, Egypt, India, Yemen, Tunisia, and Palestine.",
+      "background": "Yemen's Houthi movement has frequently launched cross-border projectile and drone attacks targeting infrastructure in Gulf nations during regional conflicts.",
+      "examRelevance": "Indian national injured in Houthi attack in Riyadh, Saudi Arabia.",
+      "tags": [
+        "Houthi Attack",
+        "Riyadh",
+        "Indian National"
+      ],
+      "source": {
+        "title": "Indian among 13 injured in Houthi attack in Saudi Arabia’s Riyadh",
+        "url": "https://www.thehindu.com/news/international/yemens-houthis-struck-a-tower-in-riyadh/article71794095.ece"
+      }
+    }
+  ]
+}
