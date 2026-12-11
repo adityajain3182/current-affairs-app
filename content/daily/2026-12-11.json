@@ -1,0 +1,759 @@
+{
+  "id": "daily-2026-12-11",
+  "type": "daily",
+  "date": "2026-12-11",
+  "title": "Current Affairs — 11 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-11-q1",
+      "question": "Which public sector undertaking has recently become the first Railway PSU to attain Maharatna status?",
+      "options": [
+        "IRCON",
+        "RITES",
+        "RVNL",
+        "IRFC"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Indian Railway Finance Corporation (IRFC) has become the first Railway PSU to achieve Maharatna status. It also achieved the distinction of becoming the fastest company to attain Maharatna status since the category was introduced in February 2010.",
+      "background": "The Maharatna status is granted by the Central Government to select Central Public Sector Enterprises (CPSEs) to enhance their financial autonomy and empower them to expand their operations globally.",
+      "examRelevance": "IRFC = First Railway PSU to get Maharatna status.",
+      "tags": [
+        "IRFC",
+        "Maharatna",
+        "Railways",
+        "PSU"
+      ],
+      "source": {
+        "title": "IRFC becomes first Railway PSU to get Maharatna status",
+        "url": "https://www.thehindu.com/business/irfc-becomes-first-railway-psu-to-get-maharatna-status/article71805501.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q2",
+      "question": "Which historical site in Gujarat has been recognised as the 'Best Tourism Village 2026' by UN Tourism?",
+      "options": [
+        "Dholavira",
+        "Lothal",
+        "Modhera",
+        "Champaner"
+      ],
+      "answerIndex": 0,
+      "category": "Awards & Honours",
+      "explanation": "Dholavira in Gujarat has been officially recognised as the 'Best Tourism Village 2026' by UN Tourism. The announcement was made during the Second UN Tourism Conference on Tourism for Rural Development, Best Tourism Villages 2026.",
+      "background": "Dholavira is also a UNESCO World Heritage Site renowned for its well-preserved Harappan city planning, water management systems, and multi-layered fortifications.",
+      "examRelevance": "Dholavira (Gujarat) = Best Tourism Village 2026 by UN Tourism.",
+      "tags": [
+        "Dholavira",
+        "UN Tourism",
+        "Gujarat",
+        "Best Tourism Village"
+      ],
+      "source": {
+        "title": "Dholavira in Gujarat recognised as ‘Best Tourism Village 2026’ by UN Tourism",
+        "url": "https://www.thehindu.com/news/national/gujarat/dholavira-in-gujarat-recognised-as-best-tourism-village-2026-by-un-tourism/article71804653.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q3",
+      "question": "Under the newly proposed draft RBI (NBFCs – Acquisition of Shareholding or Control) Amendment Directions, 2026, shareholding or voting rights of what percentage or more will qualify as significant?",
+      "options": [
+        "25%",
+        "15%",
+        "10%",
+        "20%"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Under the draft RBI (NBFCs – Acquisition of Shareholding or Control) Amendment Directions, 2026, any holding of 25% or more will qualify as significant, bringing Trust structures under stricter regulatory scanner.",
+      "background": "The Reserve Bank of India continuously updates its regulatory frameworks for Non-Banking Financial Companies (NBFCs) to close regulatory loopholes and tighten corporate governance.",
+      "examRelevance": "RBI NBFC Amendment Directions 2026 = 25% or more holding qualifies as significant.",
+      "tags": [
+        "RBI",
+        "NBFC",
+        "Trust structures",
+        "Economy"
+      ],
+      "source": {
+        "title": "RBI tightens grip on NBFC ownership, puts Trust structures under scanner",
+        "url": "https://www.thehindu.com/business/rbi-tightens-grip-on-nbfc-ownership-puts-trust-structures-under-scanner/article71804979.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q4",
+      "question": "Which plant genus has seen the discovery of a new species in India, marking the first record of its kind in the country after 177 years?",
+      "options": [
+        "Impatiens",
+        "Rhododendron",
+        "Hedychium",
+        "Celosia"
+      ],
+      "answerIndex": 3,
+      "category": "Science & Tech",
+      "explanation": "A new Celosia species has been discovered in India after 177 years. Published in the international taxonomic journal Phytotaxa, the study represents the first comprehensive taxonomic revision of the genus Celosia, commonly known as cockscomb or kozhippoovan cheera, in India.",
+      "background": "Discoveries of new botanical species through rigorous taxonomic revisions help document India's rich biodiversity and aid in ecological conservation.",
+      "examRelevance": "New Celosia species discovered in India = First discovery in 177 years.",
+      "tags": [
+        "Celosia",
+        "Biodiversity",
+        "Botany",
+        "Phytotaxa"
+      ],
+      "source": {
+        "title": "New Celosia species discovered in India after 177 years",
+        "url": "https://www.thehindu.com/news/national/kerala/new-celosia-species-discovered-in-india-after-177-years/article71804686.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q5",
+      "question": "Which organisation has launched a campaign to spotlight 19 lesser-known Himalayan species across three countries starting from International Mountain Day?",
+      "options": [
+        "WWF",
+        "IUCN",
+        "Wildlife Trust of India",
+        "Greenpeace"
+      ],
+      "answerIndex": 0,
+      "category": "Environment",
+      "explanation": "WWF (World Wide Fund for Nature) is spotlighting 19 lesser-known Himalayan species in three countries. The global wildlife conservation organisation reveals the name of a species per day starting from International Mountain Day, with Pallas’ cat being the first unveiled.",
+      "background": "International Mountain Day is observed annually to create awareness about the importance of mountains to life and to highlight the vulnerabilities of mountain ecosystems.",
+      "examRelevance": "WWF = Spotlights 19 lesser-known Himalayan species starting International Mountain Day.",
+      "tags": [
+        "WWF",
+        "Himalayas",
+        "Pallas cat",
+        "Environment"
+      ],
+      "source": {
+        "title": "WWF spotlights 19 lesser-known Himalayan species in three countries",
+        "url": "https://www.thehindu.com/sci-tech/energy-and-environment/wwf-spotlights-19-lesser-known-himalayan-species-in-three-countries/article71803899.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q6",
+      "question": "Which state government has announced the 'CM-Kamal scheme' to provide a ₹10,000 initial grant and interest-free loans of up to ₹10 lakh to women voters?",
+      "options": [
+        "Uttar Pradesh",
+        "Uttarakhand",
+        "Gujarat",
+        "Madhya Pradesh"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "The Uttar Pradesh government announced the CM-Kamal scheme under which three crore women are set to receive a ₹10,000 initial grant, with total grants reaching ₹20,000 and interest-free loans of up to ₹10 lakh.",
+      "background": "Welfare schemes aimed at women empowerment and financial inclusion are widely rolled out by state administrations ahead of major electoral cycles.",
+      "examRelevance": "CM-Kamal scheme = Uttar Pradesh government initiative for women financial grants.",
+      "tags": [
+        "CM-Kamal scheme",
+        "Uttar Pradesh",
+        "Women Empowerment",
+        "Government Schemes"
+      ],
+      "source": {
+        "title": "Ahead of polls, U.P. CM Yogi announces scheme for 3 crore women to receive financial grant",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/20000-interest-free-loans-yogis-gift-to-three-crore-women-voters-ahead-of-uttar-pradesh-polls/article71803865.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q7",
+      "question": "Which entity in Keralam launched 'KITE Maps', an open-source digital atlas mapping all schools?",
+      "options": [
+        "KITE",
+        "General Education Department",
+        "KSHEC",
+        "Kerala State IT Mission"
+      ],
+      "answerIndex": 0,
+      "category": "Science & Tech",
+      "explanation": "KITE Maps, built on a FOSS platform, was launched by Minister for General Education N. Samsudheen to map all schools on an open-source digital atlas in Keralam.",
+      "background": "KITE (Kerala Infrastructure and Technology Education) leverages Free and Open Source Software (FOSS) to drive digital initiatives in the state's educational institutions.",
+      "examRelevance": "KITE Maps = Open-source digital atlas mapping all schools in Keralam.",
+      "tags": [
+        "KITE Maps",
+        "Keralam",
+        "FOSS",
+        "Digital Atlas"
+      ],
+      "source": {
+        "title": "Keralam maps all schools on open-source digital atlas",
+        "url": "https://www.thehindu.com/news/national/kerala/keralam-maps-all-schools-on-open-source-digital-atlas/article71800935.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q8",
+      "question": "Who was honoured with the VISWAS award by the Keralam Chief Minister for his contributions to the judiciary and crime victims' rehabilitation?",
+      "options": [
+        "Justice K. S. Radhakrishnan",
+        "Justice V. R. Krishna Iyer",
+        "Chettur Sankaran Nair",
+        "Justice Thottathil B. Radhakrishnan"
+      ],
+      "answerIndex": 2,
+      "category": "Awards & Honours",
+      "explanation": "Keralam CM presented the VISWAS award to Chettur Sankaran Nair, recognising his contributions to the judiciary and work for crime victims, including framing the state's victim rehabilitation scheme.",
+      "background": "The VISWAS award honors eminent jurists and personalities who have made monumental contributions to legal jurisprudence and humanitarian causes.",
+      "examRelevance": "Chettur Sankaran Nair = Recipient of Keralam's VISWAS award.",
+      "tags": [
+        "Chettur Sankaran Nair",
+        "VISWAS award",
+        "Keralam",
+        "Judiciary"
+      ],
+      "source": {
+        "title": "Keralam CM presents VISWAS award to Chettur Sankaran Nair",
+        "url": "https://www.thehindu.com/news/national/kerala/keralam-cm-presents-viswas-award-to-chettur-sankaran-nair/article71804782.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q9",
+      "question": "Which veteran filmmaker was honoured with the lifetime achievement award at the opening of the International Film Festival of Kerala (IFFK)?",
+      "options": [
+        "Jafar Panahi",
+        "Mohsen Makhmalbaf",
+        "Asghar Farhadi",
+        "Abbas Kiarostami"
+      ],
+      "answerIndex": 1,
+      "category": "Art & Culture",
+      "explanation": "The IFFK opened with a lifetime achievement award presented to acclaimed Iranian filmmaker Mohsen Makhmalbaf, with the festival beginning with the screening of Cristian Mungiu’s Fjord.",
+      "background": "The International Film Festival of Kerala (IFFK) is one of India's prominent international film events, celebrating world cinema and auteur works.",
+      "examRelevance": "Mohsen Makhmalbaf = Lifetime achievement award at IFFK.",
+      "tags": [
+        "IFFK",
+        "Mohsen Makhmalbaf",
+        "Film Festival",
+        "Keralam"
+      ],
+      "source": {
+        "title": "IFFK opens with lifetime achievement award for Mohsen Makhmalbaf",
+        "url": "https://www.thehindu.com/news/national/kerala/iffk-opens-with-lifetime-achievement-award-for-mohsen-makhmalbaf/article71805007.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q10",
+      "question": "Visakhapatnam’s 12,864-acre Bay Tech City has been officially notified under which administrative designation to fast-track infrastructure?",
+      "options": [
+        "Industrial Smart Corridor",
+        "Technology Investment Region",
+        "Special Economic Zone",
+        "Special Development Area"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Visakhapatnam’s 12,864-acre Bay Tech City has been notified as a Special Development Area, putting a dedicated administrative framework in place to fast-track infrastructure and generate employment in North Andhra Pradesh.",
+      "background": "Special Development Areas are strategically demarcated zones empowered with streamlined planning and execution authorities to attract high-value industrial and technological investments.",
+      "examRelevance": "Bay Tech City (Visakhapatnam) = Notified as Special Development Area.",
+      "tags": [
+        "Bay Tech City",
+        "Visakhapatnam",
+        "Special Development Area",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "Visakhapatnam’s 12,864-acre Bay Tech City notified as Special Development Area",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/visakhapatnams-12864-acre-bay-tech-city-notified-as-special-development-area/article71804682.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q11",
+      "question": "Which state legislature passed the Karnataka Protection of Cow and Preservation of Cattle Bill 2026 to replace the earlier anti-cow slaughter legislation?",
+      "options": [
+        "Gujarat",
+        "Uttar Pradesh",
+        "Karnataka",
+        "Maharashtra"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Karnataka Legislature passed the Karnataka Protection of Cow and Preservation of Cattle Bill 2026, which replaces the previous administration's stringent anti-cow slaughter law while permitting farmers to sell bulls, bullocks, and buffaloes older than 13 years.",
+      "background": "Cattle preservation legislation often sparks intense political debate over agricultural livelihoods, traditional farming requirements, and state-level regulatory enforcement.",
+      "examRelevance": "Karnataka Protection of Cow and Preservation of Cattle Bill 2026 = Passed by Karnataka Legislature.",
+      "tags": [
+        "Karnataka",
+        "Cattle Bill",
+        "Legislation",
+        "Agriculture"
+      ],
+      "source": {
+        "title": "Karnataka Legislature passes Cow Protection Bill to replace the BJP govt’s Anti-Cow Slaughter law amid protests by BJP",
+        "url": "https://www.thehindu.com/news/national/karnataka/assembly-passes-karnataka-protection-of-cow-and-preservation-of-cattle-bill-2026-replaces-law-that-had-draconian-provision/article71803232.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q12",
+      "question": "What is the name of the Army Chief-reviewed innovation event where 32 shortlisted innovations were examined for potential industry sharing?",
+      "options": [
+        "Inno-Yoddha 2026-27",
+        "Defence Innovation Samman",
+        "Army Tech-Expo 2026",
+        "Bharat Military Hackathon"
+      ],
+      "answerIndex": 0,
+      "category": "Defence",
+      "explanation": "The Army chief reviewed 32 shortlisted innovations at Inno-Yoddha 2026-27, out of which 17 innovations were selected for sharing with industry partners for further development and production.",
+      "background": "Inno-Yoddha acts as a key platform for the Indian Army to harness indigenous technological solutions and promote Atmanirbharta (self-reliance) in defence equipment.",
+      "examRelevance": "Inno-Yoddha 2026-27 = Army innovation review platform for indigenous defence tech.",
+      "tags": [
+        "Inno-Yoddha",
+        "Indian Army",
+        "Defence Innovations",
+        "Atmanirbharta"
+      ],
+      "source": {
+        "title": "Army chief reviews 32 shortlisted innovations at Inno-Yoddha 2026-27",
+        "url": "https://www.thehindu.com/news/national/army-chief-reviews-32-shortlisted-innovations-at-inno-yoddha-2026-27/article71804909.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q13",
+      "question": "Which international treaty’s expiration and subsequent deadlock were highlighted in news regarding New Delhi's stance that it is structurally one-sided?",
+      "options": [
+        "India-Bangladesh Ganga Treaty",
+        "Mahakali Treaty",
+        "Indus Waters Treaty",
+        "Teesta Water Sharing Treaty"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "The India-Bangladesh Ganga treaty has expired, and the deadlock continues as New Delhi maintains that the treaty is structurally one-sided and has declined to renew it on existing terms.",
+      "background": "Transboundary water-sharing agreements are critical components of bilateral diplomacy between India and its neighboring countries in South Asia.",
+      "examRelevance": "India-Bangladesh Ganga treaty = Expired; India calls terms structurally one-sided.",
+      "tags": [
+        "Ganga treaty",
+        "India",
+        "Bangladesh",
+        "International Relations"
+      ],
+      "source": {
+        "title": "India-Bangladesh Ganga treaty expires; deadlock continues",
+        "url": "https://www.thehindu.com/news/national/india-bangladesh-ganga-treaty-expires-deadlock-continues/article71804891.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q14",
+      "question": "Which IT services company recently unified its marketing and digital experience capabilities under the brand 'Designit'?",
+      "options": [
+        "Wipro",
+        "TCS",
+        "Infosys",
+        "HCL Technologies"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Wipro has unified its marketing and digital experience capabilities under Designit, focusing on AI-powered creativity, sharper insights, and human-centered design.",
+      "background": "IT majors continually restructure their specialised design and digital consultancy units to capture higher-margin digital transformation and creative agency mandates globally.",
+      "examRelevance": "Wipro = Unifies marketing and digital experience capabilities under Designit.",
+      "tags": [
+        "Wipro",
+        "Designit",
+        "IT Sector",
+        "Business"
+      ],
+      "source": {
+        "title": "Wipro unifies its marketing, digital experience capabilities under Designit",
+        "url": "https://www.thehindu.com/business/wipro-unifies-its-marketing-digital-experience-capabilities-under-designit/article71804624.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q15",
+      "question": "What is the name of the awareness initiative stepped up by the Thrissur Fisheries department to curb illegal fishing of juvenile fish in Keralam?",
+      "options": [
+        "Operation Meen",
+        "Operation Matsya",
+        "Operation Paithal",
+        "Operation Shishu"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "'Operation Paithal' was stepped up by the Thrissur Fisheries department, alongside an awareness mini-marathon, as part of a Statewide crackdown on illegal fishing of juvenile fish.",
+      "background": "Targeting juvenile fishing is crucial for preserving marine biodiversity and ensuring sustainable fish stocks in coastal water bodies.",
+      "examRelevance": "Operation Paithal = Keralam initiative to curb juvenile fish catch.",
+      "tags": [
+        "Operation Paithal",
+        "Thrissur",
+        "Fisheries",
+        "Keralam"
+      ],
+      "source": {
+        "title": "‘Operation Paithal’ stepped up to curb juvenile fish catch in Thrissur",
+        "url": "https://www.thehindu.com/news/national/kerala/operation-paithal-stepped-up-to-curb-juvenile-fish-catch-in-thrissur/article71804749.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q16",
+      "question": "Which country's capital city recently experienced a high-profile car bomb attack that killed a senior military commander?",
+      "options": [
+        "Lebanon",
+        "Syria",
+        "Yemen",
+        "Ukraine"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "A Kyiv car bomb killed four people, including a senior military commander, marking one of the highest-profile attacks of its kind in the Ukrainian capital.",
+      "background": "The ongoing conflict in Eastern Europe continues to witness targeted security incidents and high-intensity urban attacks.",
+      "examRelevance": "Kyiv car bomb attack = Killed 4 including a senior military commander in Ukraine.",
+      "tags": [
+        "Kyiv",
+        "Ukraine",
+        "Car bomb",
+        "International"
+      ],
+      "source": {
+        "title": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20",
+        "url": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q17",
+      "question": "Which country announced a second nationwide or regional shutdown on December 12 to combat severe gas shortages and flu spread?",
+      "options": [
+        "Egypt",
+        "Pakistan",
+        "Iran",
+        "Iraq"
+      ],
+      "answerIndex": 2,
+      "category": "International",
+      "explanation": "Iran announced a second shutdown on December 12 to face gas shortages and flu spread, with government spokesperson Fatemeh Mohajerani noting a 20% cut in energy consumption was needed.",
+      "background": "Winter energy crunches and high domestic heating demands frequently strain natural gas grids in West Asian countries during peak cold months.",
+      "examRelevance": "Iran = Announced second shutdown on Dec 12 due to gas shortages and flu spread.",
+      "tags": [
+        "Iran",
+        "Gas shortage",
+        "Shutdown",
+        "International"
+      ],
+      "source": {
+        "title": "Iran announces second shutdown on December 12 to face gas shortages, flu spread",
+        "url": "https://www.thehindu.com/news/international/iran-announces-second-shutdown-on-december-12-to-face-gas-shortages-flu-spread/article71804365.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q18",
+      "question": "Ahead of Prime Minister Narendra Modi's visit, India and Canada signed a series of agreements focusing on which of the following areas?",
+      "options": [
+        "Critical minerals exploration and semiconductor fabrication",
+        "Defence manufacturing and naval intelligence",
+        "Students, skilled workers, customs assistance and food safety regulations",
+        "Space station docking and lunar sample exchange"
+      ],
+      "answerIndex": 2,
+      "category": "International",
+      "explanation": "Ahead of Prime Minister Narendra Modi's visit to North America, India and Canada signed a series of agreements focusing on students, skilled workers, customs assistance, and food safety regulations.",
+      "background": "Bilateral agreements involving student mobility and workforce skills form an essential pillar of India-Canada people-to-people and economic ties.",
+      "examRelevance": "India-Canada agreements = Focus on students, skilled workers, customs assistance, food safety.",
+      "tags": [
+        "India-Canada",
+        "Agreements",
+        "Modi tour",
+        "International Relations"
+      ],
+      "source": {
+        "title": "PM Modi four-nation tour LIVE: India, Canada sign series of agreements ahead of PM Modi's visit",
+        "url": "https://www.thehindu.com/news/international/pm-nanrendra-modi-four-nation-tour-canada-mark-carney-czech-republic-prague-us-belgium-live-updates-december-11-2026/article71802979.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q19",
+      "question": "Who is the ethical hacker behind high-profile passport leaks of global celebrities and politicians, as reported recently?",
+      "options": [
+        "Gary McKinnon",
+        "Eaton Zveare",
+        "George Hotz",
+        "Adrian Lamo"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "Eaton Zveare was identified as the ethical hacker who leaked passport details of celebrities and politicians, including Modi and Macron, after previously hacking gaming platforms like Pokémon and Halo.",
+      "background": "Cybersecurity reports frequently spotlight ethical hackers who uncover critical vulnerabilities in government and corporate digital infrastructure.",
+      "examRelevance": "Eaton Zveare = Ethical hacker behind high-profile passport detail leaks.",
+      "tags": [
+        "Eaton Zveare",
+        "Cybersecurity",
+        "Hacker",
+        "Passport leaks"
+      ],
+      "source": {
+        "title": "Meet Eaton Zveare, the hacker behind passport leaks",
+        "url": "https://www.thehindu.com/news/international/world-news/meet-eaton-zveare-the-ethical-hacker-who-leaked-passport-details-of-celebrities-politicians-including-modi-and-macron-he-had-earlier-hacked-pokmon-and-halo-games/articleshow/136658390.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q20",
+      "question": "What is India's projected trend economic growth rate as estimated by Chief Economic Advisor (CEA) V. Anantha Nageswaran?",
+      "options": [
+        "7.5%",
+        "7.0%",
+        "8.5%",
+        "8.0%"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Chief Economic Advisor V. Anantha Nageswaran stated that India's trend growth is seen rising to 8% supported by structural reforms.",
+      "background": "Trend growth estimations reflect the long-term sustainable growth path of an economy independent of short-term cyclical fluctuations.",
+      "examRelevance": "CEA V. Anantha Nageswaran = Sees India's trend growth rising to 8%.",
+      "tags": [
+        "CEA",
+        "Economic Growth",
+        "V. Anantha Nageswaran",
+        "Economy"
+      ],
+      "source": {
+        "title": "CEA sees India's trend growth rising to 8%",
+        "url": "https://economictimes.indiatimes.com/news/economy/indicators/cea-v-anantha-nageswaran-sees-indias-trend-growth-rising-to-8-with-reforms/articleshow/136658638.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q21",
+      "question": "Which institution called for an integrated approach across agricultural development, markets, nutrition, and environmental sustainability as global food-system goals for 2030 are off track?",
+      "options": [
+        "IFPRI",
+        "ICAR",
+        "ICRISAT",
+        "FAO"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "ICRISAT highlighted that global food-system goals for 2030 are off track and put forward five priorities calling for an integrated approach to agricultural development, markets, nutrition, and environmental sustainability.",
+      "background": "International agricultural research bodies like ICRISAT focus on dryland agriculture and food security challenges in developing nations.",
+      "examRelevance": "ICRISAT = Calls for integrated policy approach as 2030 food-system goals go off track.",
+      "tags": [
+        "ICRISAT",
+        "Food Systems",
+        "Agriculture",
+        "Environment"
+      ],
+      "source": {
+        "title": "Global food-system goals for 2030 off track; ICRISAT calls for integration of policies",
+        "url": "https://www.thehindu.com/news/national/global-food-system-goals-for-2030-off-track-icrisat-calls-for-integration-of-policies/article71802954.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q22",
+      "question": "Which horse won the Ashoka Chakra Cup according to recent racing news?",
+      "options": [
+        "Storm Bound",
+        "Frederika",
+        "Royal Command",
+        "Magnificent"
+      ],
+      "answerIndex": 1,
+      "category": "Sports",
+      "explanation": "Frederika claimed the prestigious Ashoka Chakra Cup in recent racing events covered under sports news.",
+      "background": "Named after gallantry awards or historical insignia, major racing cups are fiercely contested events in Indian turf racing calendars.",
+      "examRelevance": "Frederika = Winner of the Ashoka Chakra Cup.",
+      "tags": [
+        "Frederika",
+        "Ashoka Chakra Cup",
+        "Horse Racing",
+        "Sports"
+      ],
+      "source": {
+        "title": "Frederika claims the Ashoka Chakra Cup",
+        "url": "https://www.thehindu.com/sport/races/frederika-claims-the-ashoka-chakra-cup/article71804505.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q23",
+      "question": "Which pharmaceutical major announced the completion of its acquisition of US-based Organon Co?",
+      "options": [
+        "Lupin",
+        "Sun Pharma",
+        "Cipla",
+        "Dr. Reddy's Laboratories"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Sun Pharmaceutical Industries announced the successful completion of its acquisition of the US-based Organon Co.",
+      "background": "Indian pharmaceutical giants routinely engage in cross-border acquisitions to strengthen their global footprint and diversify their product portfolios.",
+      "examRelevance": "Sun Pharma = Completed acquisition of US-based Organon Co.",
+      "tags": [
+        "Sun Pharma",
+        "Organon Co",
+        "Healthcare",
+        "Acquisition"
+      ],
+      "source": {
+        "title": "Sun Pharma completes acquisition of Organon Co",
+        "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/sun-pharmaceutical-completes-acquisition-of-us-based-organon-co/articleshow/136658976.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q24",
+      "question": "What is the name of the anti-drug community-level initiative for which Janamaithri beat officers are undergoing a special training programme in Kozhikode?",
+      "options": [
+        "Nasha Mukt Abhiyan",
+        "Vimukthi Kerala",
+        "Toofan Thaddesham",
+        "Operation Suraksha"
+      ],
+      "answerIndex": 2,
+      "category": "Schemes & Projects",
+      "explanation": "Around 250 Janamaithri beat officers in Kozhikode are undergoing a five-day training programme to spearhead the State government’s ‘Toofan Thaddesham’ anti-drug drive at the ward and family levels.",
+      "background": "Community policing initiatives like Janamaithri play a vital role in grassroots-level social campaigns and crime prevention in Keralam.",
+      "examRelevance": "Toofan Thaddesham = State government anti-drug drive spearheaded by Janamaithri beat officers.",
+      "tags": [
+        "Toofan Thaddesham",
+        "Janamaithri",
+        "Anti-drug drive",
+        "Keralam"
+      ],
+      "source": {
+        "title": "Janamaithri beat officers to spearhead community-level anti-drug drive in Kozhikode",
+        "url": "https://www.thehindu.com/news/national/kerala/janamaithri-beat-officers-to-spearhead-community-level-anti-drug-drive-in-kozhikode/article71803767.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q25",
+      "question": "Which military group or faction threatened Saudi Arabia's capital towers and Jeddah port in response to strikes on Hodeidah port?",
+      "options": [
+        "Al-Shabaab",
+        "Houthis",
+        "Hezbollah",
+        "Hamas"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Yemen’s Houthi movement threatened Saudi Arabia's capital towers and Jeddah port, with military spokesman Yahya Saree declaring Jeddah port a 'legitimate target' in response to Saudi strikes on Hodeidah port.",
+      "background": "Regional tensions involving militant groups in Yemen continue to pose security risks to vital commercial shipping lanes and infrastructure in the Red Sea region.",
+      "examRelevance": "Yemen's Houthis = Threatened Jeddah port and Saudi capital towers.",
+      "tags": [
+        "Houthis",
+        "Yemen",
+        "Saudi Arabia",
+        "International"
+      ],
+      "source": {
+        "title": "Yemen’s Houthis threaten Saudi capital's towers, Jeddah port",
+        "url": "https://www.thehindu.com/news/international/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/article71805290.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q26",
+      "question": "According to a recent report by financial firm KKR, India's affluent consumers are shifting their spending primarily from goods to which category?",
+      "options": [
+        "Experiences",
+        "Precious metals",
+        "Real estate assets",
+        "Luxury automobiles"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "KKR reported that India’s affluent consumers are shifting their spending from goods to experiences, though it cautions against viewing this as a broad-based consumption boom given middle-income pressures.",
+      "background": "Consumer spending patterns in India reflect a K-shaped or divergent trend where upper-income brackets drive experiential luxury sectors while middle-income households face cost pressures.",
+      "examRelevance": "KKR report = India's affluent consumers shift spending from goods to experiences.",
+      "tags": [
+        "KKR",
+        "Consumer spending",
+        "Experiences",
+        "Economy"
+      ],
+      "source": {
+        "title": "India’s affluent consumers shift spending from goods to experiences: KKR",
+        "url": "https://www.thehindu.com/business/indias-affluent-consumers-shift-spending-from-goods-to-experiences-kkr/article71804194.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q27",
+      "question": "What is the name of the literary festival whose second edition began in Munnar?",
+      "options": [
+        "Highrange Words Festival",
+        "Theyila literary festival",
+        "Western Ghats Book Meet",
+        "Nilgiri LitFest"
+      ],
+      "answerIndex": 1,
+      "category": "Art & Culture",
+      "explanation": "The second edition of the Theyila literary festival began in Munnar, aiming to create a literary confluence by bringing together writers from the high ranges and those who write about the region.",
+      "background": "Regional literary festivals celebrate local history, ecology, and culture, providing a vibrant platform for regional and national authors.",
+      "examRelevance": "Theyila literary festival = Second edition held in Munnar, Keralam.",
+      "tags": [
+        "Theyila literary festival",
+        "Munnar",
+        "Literature",
+        "Keralam"
+      ],
+      "source": {
+        "title": "Second edition of Theyila literary festival to begin in Munnar on Saturday",
+        "url": "https://www.thehindu.com/news/national/kerala/second-edition-of-theyila-literary-festival-to-begin-in-munnar-on-saturday/article71804207.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q28",
+      "question": "Which organisation signed two MoUs with Tirumala Tirupati Devasthanams (TTD) to offer tech-based skill training?",
+      "options": [
+        "IIIT Hyderabad",
+        "IISc Bangalore",
+        "NIT Warangal",
+        "IIT Tirupati"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "TTD and IIT Tirupati signed two Memorandums of Understanding (MoUs) to collaborate on offering technology-based skill training programmes.",
+      "background": "Temple trusts frequently partner with premier technical institutes to modernise educational initiatives and provide certified vocational training to youth.",
+      "examRelevance": "TTD and IIT Tirupati = Signed MoUs to offer tech-based skill training.",
+      "tags": [
+        "TTD",
+        "IIT Tirupati",
+        "Skill training",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "TTD, IIT Tirupati sign two MoUs to offer tech-based skill training",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/ttd-iit-tirupati-sign-two-mous-to-offer-tech-based-skill-training/article71804662.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q29",
+      "question": "Who was elected as the president of the Indian Medical Association (IMA) Kalaburagi branch?",
+      "options": [
+        "Mallikarjun Patil",
+        "Sanjeev Patil",
+        "Basavaraj Patil",
+        "Veeresh Patil"
+      ],
+      "answerIndex": 1,
+      "category": "Appointments",
+      "explanation": "Sanjeev Patil was elected as the president of the Indian Medical Association (IMA) Kalaburagi branch.",
+      "background": "The Indian Medical Association is the national voluntary organization of doctors practicing modern scientific medicine in India, holding regular organizational elections at local and state levels.",
+      "examRelevance": "Sanjeev Patil = Elected president of IMA Kalaburagi branch.",
+      "tags": [
+        "Sanjeev Patil",
+        "IMA",
+        "Kalaburagi",
+        "Appointments"
+      ],
+      "source": {
+        "title": "Sanjeev Patil elected president of IMA Kalaburagi branch",
+        "url": "https://www.thehindu.com/news/national/karnataka/sanjeev-patil-elected-president-of-ima-kalaburagi-branch/article71804562.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-11-q30",
+      "question": "Which regional vahan was ridden by Goddess Padmavathi on the sixth day of the Karthika Brahmotsavams?",
+      "options": [
+        "Gaja Vahanam",
+        "Garuda Vahanam",
+        "Sarvabhoopala Vahanam",
+        "Hanumantha Vahanam"
+      ],
+      "answerIndex": 2,
+      "category": "Art & Culture",
+      "explanation": "Goddess Padmavathi rode the Sarvabhoopala Vahanam on the sixth day of the annual Karthika Brahmotsavams.",
+      "background": "Brahmotsavams are grand annual temple festivals celebrated with great religious fervor, featuring processions of presiding deities on various traditional vahanas.",
+      "examRelevance": "Goddess Padmavathi = Rode Sarvabhoopala Vahanam on the sixth day of Karthika Brahmotsavams.",
+      "tags": [
+        "Goddess Padmavathi",
+        "Sarvabhoopala Vahanam",
+        "Brahmotsavams",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "Goddess Padmavathi rides Sarvabhoopala Vahanam on sixth day of Karthika Brahmotsavams",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/goddess-padmavathi-rides-sarvabhoopala-vahanam-on-sixth-day-of-karthika-brahmotsavams/article71804727.ece"
+      }
+    }
+  ]
+}
