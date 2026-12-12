@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-11T16:45:01.917Z",
+  "updatedAt": "2026-12-12T15:46:46.553Z",
   "daily": [
+    {
+      "id": "daily-2026-12-12",
+      "type": "daily",
+      "date": "2026-12-12",
+      "title": "Current Affairs — 12 Dec 2026",
+      "path": "content/daily/2026-12-12.json",
+      "questionCount": 30
+    },
     {
       "id": "daily-2026-12-11",
       "type": "daily",
@@ -711,14 +719,6 @@
       "date": "2026-08-22",
       "title": "Current Affairs — 22 Aug 2026",
       "path": "content/daily/2026-08-22.json",
-      "questionCount": 30
-    },
-    {
-      "id": "daily-2026-08-21",
-      "type": "daily",
-      "date": "2026-08-21",
-      "title": "Current Affairs — 21 Aug 2026",
-      "path": "content/daily/2026-08-21.json",
       "questionCount": 30
     }
   ],
