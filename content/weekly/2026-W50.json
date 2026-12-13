@@ -1,0 +1,2461 @@
+{
+  "id": "weekly-2026-W50",
+  "type": "weekly",
+  "date": "2026-12-13",
+  "title": "Weekly Current Affairs — Week 50, 2026",
+  "questionCount": 100,
+  "questions": [
+    {
+      "id": "weekly-2026-W50-q1",
+      "question": "Which educational institution's 1,268 students recently enrolled in the IBM SkillsBuild upskilling programme focusing on AI and Generative AI?",
+      "options": [
+        "IIT Guwahati",
+        "BKIT",
+        "IIIT Ranchi",
+        "NIT Surathkal"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "A total of 1,268 students of BKIT enrolled in the IBM SkillsBuild upskilling programme, where trainers introduced them to Artificial Intelligence, Generative AI, and career readiness.",
+      "background": "Industry-academia partnerships aimed at upskilling engineering and technical students in emerging tech domains are expanding across Indian technical campuses.",
+      "examRelevance": "1,268 BKIT students enrolled in IBM SkillsBuild upskilling programme for AI.",
+      "tags": [
+        "IBM SkillsBuild",
+        "BKIT",
+        "Artificial Intelligence",
+        "Upskilling"
+      ],
+      "source": {
+        "title": "1,268 students of BKIT enrol in IBM SkillsBuild upskilling programme",
+        "url": "https://www.thehindu.com/news/national/karnataka/1268-students-of-bkit-enrol-in-ibm-skillsbuild-upskilling-programme/article71784037.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q2",
+      "question": "Which country recently announced a sweeping social media ban for children under 16 set to begin in May 2027?",
+      "options": [
+        "Australia",
+        "United Kingdom",
+        "France",
+        "Canada"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Britain announced a sweeping social media ban targeting children under 16, slated to begin in May 2027, making it one of the most comprehensive bans globally against platforms featuring infinite feeds or addictive engagement algorithms.",
+      "background": "Governments worldwide are increasingly scrutinizing social media companies regarding mental health impacts and data privacy for minors.",
+      "examRelevance": "Britain's social media ban for under-16s is scheduled to begin in May 2027.",
+      "tags": [
+        "United Kingdom",
+        "Social Media Ban",
+        "Technology",
+        "Under-16s"
+      ],
+      "source": {
+        "title": "Britain’s sweeping social media ban for under-16s to begin in May 2027",
+        "url": "https://www.thehindu.com/sci-tech/health/britains-sweeping-social-media-ban-for-under-16s-to-begin-in-may-2027/article71790370.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q3",
+      "question": "What project was jointly foundation-stoned by Union Defence Minister Rajnath Singh and Telangana Chief Minister A. Revanth Reddy during the Invest Telangana Global Summit?",
+      "options": [
+        "Sardar Patel Hub",
+        "Gandhi Sarovar",
+        "Telangana Green Corridor",
+        "Hyderabad Tech Valley"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "Union Defence Minister Rajnath Singh and Telangana Chief Minister A. Revanth Reddy laid the foundation stone for the 'Gandhi Sarovar' project during the Invest Telangana Global Summit in Hyderabad.",
+      "background": "Investment summits are frequently utilized by state governments to unveil new industrial policies, sectoral packages, and urban infrastructure projects.",
+      "examRelevance": "'Gandhi Sarovar' project foundation stone laid in Hyderabad by Rajnath Singh and Revanth Reddy.",
+      "tags": [
+        "Gandhi Sarovar",
+        "Telangana",
+        "Rajnath Singh",
+        "Revanth Reddy"
+      ],
+      "source": {
+        "title": "Invest Telangana Global Summit in Hyderabad LIVE: Govt unveils new policies, 51 industrial parks",
+        "url": "https://www.thehindu.com/news/national/telangana/invest-telangana-global-summit-hyderabad-live-updates-december-7-2026/article71785729.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q4",
+      "question": "Ahead of Prime Minister Narendra Modi's visit, India and Canada signed a series of agreements focusing on which of the following areas?",
+      "options": [
+        "Critical minerals exploration and semiconductor fabrication",
+        "Defence manufacturing and naval intelligence",
+        "Students, skilled workers, customs assistance and food safety regulations",
+        "Space station docking and lunar sample exchange"
+      ],
+      "answerIndex": 2,
+      "category": "International",
+      "explanation": "Ahead of Prime Minister Narendra Modi's visit to North America, India and Canada signed a series of agreements focusing on students, skilled workers, customs assistance, and food safety regulations.",
+      "background": "Bilateral agreements involving student mobility and workforce skills form an essential pillar of India-Canada people-to-people and economic ties.",
+      "examRelevance": "India-Canada agreements = Focus on students, skilled workers, customs assistance, food safety.",
+      "tags": [
+        "India-Canada",
+        "Agreements",
+        "Modi tour",
+        "International Relations"
+      ],
+      "source": {
+        "title": "PM Modi four-nation tour LIVE: India, Canada sign series of agreements ahead of PM Modi's visit",
+        "url": "https://www.thehindu.com/news/international/pm-nanrendra-modi-four-nation-tour-canada-mark-carney-czech-republic-prague-us-belgium-live-updates-december-11-2026/article71802979.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q5",
+      "question": "Which international pact did the Ministry of External Affairs inform a Parliamentary panel was signed in Doha on October 21 for defence-industrial cooperation?",
+      "options": [
+        "Persian Gulf Framework",
+        "Gulf Defense Pact",
+        "Doha Security Agreement",
+        "Badr Memorandum of Understanding"
+      ],
+      "answerIndex": 3,
+      "category": "Defence",
+      "explanation": "The Ministry of External Affairs informed a parliamentary panel that Qatar, Pakistan, Türkiye, and Indonesia signed the Badr Memorandum of Understanding in Doha on October 21 as a framework for defence-industrial cooperation.",
+      "background": "Bilateral and multilateral defense-industrial pacts establish protocols for joint production, military hardware maintenance, and strategic technology sharing.",
+      "examRelevance": "Qatar, Pakistan, Türkiye, and Indonesia signed the Badr Memorandum of Understanding in Doha.",
+      "tags": [
+        "Badr MoU",
+        "MEA",
+        "Defence Cooperation",
+        "Doha"
+      ],
+      "source": {
+        "title": "Pakistani troops said to have been deployed in Yemen: MEA to Parliamentary panel",
+        "url": "https://www.thehindu.com/news/national/pakistani-troops-said-to-have-been-deployed-in-yemen-mea-to-parliamentary-panel/article71790888.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q6",
+      "question": "Which meteor shower lit up the night sky across regions recently?",
+      "options": [
+        "Perseids",
+        "Geminids",
+        "Quadrantids",
+        "Leonids"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "The Geminid meteor shower lit up the night sky across various regions, providing a spectacular astronomical event for stargazers and astronomy enthusiasts.",
+      "background": "The Geminids are considered one of the best and most reliable annual meteor showers, originating from the asteroid 3200 Phaethon rather than a comet.",
+      "examRelevance": "Geminid meteor shower lights up night skies in December",
+      "tags": [
+        "Geminid",
+        "Meteor Shower",
+        "Astronomy"
+      ],
+      "source": {
+        "title": "Geminid meteor shower to light up the night sky today, tomorrow",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/geminid-meteor-shower-to-light-up-the-night-sky-today-tomorrow/article71808130.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q7",
+      "question": "Which district in Telangana reported Nipah virus-related deaths and implemented a week-long ban on toddy collection and consumption?",
+      "options": [
+        "Karimnagar",
+        "Warangal",
+        "Jagtial",
+        "Khammam"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "Following Nipah-related deaths and suspected cases in Telangana's Jagtial district, authorities ordered a week-long ban on toddy collection, sale, and consumption, shutting down all local vending centres.",
+      "background": "Nipah virus outbreaks are frequently linked to the consumption of raw palm sap (toddy) contaminated by fruit bats, which are natural reservoirs of the virus.",
+      "examRelevance": "Jagtial district (Telangana) enforced a week-long ban on toddy trade amid Nipah virus cases.",
+      "tags": [
+        "Nipah Virus",
+        "Jagtial",
+        "Telangana",
+        "Toddy Ban"
+      ],
+      "source": {
+        "title": "Week-long ban on toddy collection, sale and consumption in Telangana’s Jagtial district amid Nipah cases",
+        "url": "https://www.thehindu.com/news/national/telangana/week-long-ban-on-toddy-collection-sale-and-consumption-in-telanganas-jagtial-district-amid-nipah-cases/article71790587.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q8",
+      "question": "Which race horse won the Zavaray S. Poonawalla Bangalore 2000 Guineas?",
+      "options": [
+        "Saiko",
+        "Black Irish",
+        "Saint Sizzle",
+        "Staria"
+      ],
+      "answerIndex": 1,
+      "category": "Sports",
+      "explanation": "The horse named Black Irish clinched victory by bagging the Zavaray S. Poonawalla Bangalore 2000 Guineas.",
+      "background": "The Guineas races are prestigious annual classic horse racing events held across premier Indian turf clubs, testing elite thoroughbreds over middle distances.",
+      "examRelevance": "Zavaray S. Poonawalla Bangalore 2000 Guineas winner = Black Irish",
+      "tags": [
+        "Horse Racing",
+        "Black Irish",
+        "Bangalore 2000 Guineas"
+      ],
+      "source": {
+        "title": "Black Irish bags the Zavaray S. Poonawalla Bangalore 2000 Guineas",
+        "url": "https://www.thehindu.com/sport/races/black-irish-bags-the-zavaray-s-poonawalla-bangalore-2000-guineas/article71808244.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q9",
+      "question": "The hot air balloon expedition that recently touched down in Belagavi was organized to celebrate the legacy and service of which entity?",
+      "options": [
+        "Army Service Corps",
+        "Border Security Force",
+        "National Cadet Corps",
+        "Indian Air Force"
+      ],
+      "answerIndex": 0,
+      "category": "Defence",
+      "explanation": "A hot air balloon expedition touched down in Belagavi, Karnataka, celebrating the rich legacy, service, and spirit of the Army Service Corps.",
+      "background": "Adventure expeditions conducted by the Indian Armed Forces serve to foster esprit de corps, promote adventure sports, and connect with the civilian populace.",
+      "examRelevance": "Hot air balloon expedition in Belagavi celebrated the Army Service Corps.",
+      "tags": [
+        "Army Service Corps",
+        "Hot Air Balloon",
+        "Belagavi",
+        "Defence"
+      ],
+      "source": {
+        "title": "Hot air balloon expedition touches down in Belagavi",
+        "url": "https://www.thehindu.com/news/national/karnataka/hot-air-balloon-expedition-touches-down-in-belagavi/article71783922.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q10",
+      "question": "Who is the ethical hacker behind high-profile passport leaks of global celebrities and politicians, as reported recently?",
+      "options": [
+        "Gary McKinnon",
+        "Eaton Zveare",
+        "George Hotz",
+        "Adrian Lamo"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "Eaton Zveare was identified as the ethical hacker who leaked passport details of celebrities and politicians, including Modi and Macron, after previously hacking gaming platforms like Pokémon and Halo.",
+      "background": "Cybersecurity reports frequently spotlight ethical hackers who uncover critical vulnerabilities in government and corporate digital infrastructure.",
+      "examRelevance": "Eaton Zveare = Ethical hacker behind high-profile passport detail leaks.",
+      "tags": [
+        "Eaton Zveare",
+        "Cybersecurity",
+        "Hacker",
+        "Passport leaks"
+      ],
+      "source": {
+        "title": "Meet Eaton Zveare, the hacker behind passport leaks",
+        "url": "https://www.thehindu.com/news/international/world-news/meet-eaton-zveare-the-ethical-hacker-who-leaked-passport-details-of-celebrities-politicians-including-modi-and-macron-he-had-earlier-hacked-pokmon-and-halo-games/articleshow/136658390.cms"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q11",
+      "question": "Which regulatory body imposed a ₹2 crore penalty on HDFC Ergo General Insurance?",
+      "options": [
+        "RBI",
+        "CCI",
+        "IRDAI",
+        "SEBI"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "The Insurance Regulatory and Development Authority of India (IRDAI) imposed a ₹2 crore penalty on HDFC Ergo General Insurance, which is to be paid from the shareholders’ account within 45 days.",
+      "background": "IRDAI is the statutory apex body tasked with regulating and promoting the insurance industry in India, ensuring consumer protection and compliance with financial guidelines.",
+      "examRelevance": "IRDAI penalty on HDFC Ergo General Insurance = ₹2 crore",
+      "tags": [
+        "IRDAI",
+        "HDFC Ergo",
+        "Insurance Penalty"
+      ],
+      "source": {
+        "title": "IRDAI imposes ₹2 cr penalty on HDFC Ergo General Insurance",
+        "url": "https://www.thehindu.com/business/Industry/irdai-imposes-2-cr-penalty-on-hdfc-ergo-general-insurance/article71808227.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q12",
+      "question": "Which state assembly recently ratified the Constitution (132nd Amendment) Bill relating to delimitation and women's quotas?",
+      "options": [
+        "All of the above",
+        "Madhya Pradesh",
+        "Assam",
+        "Bihar"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "Multiple state assemblies including Assam, Bihar, and Madhya Pradesh ratified the Constitution (132nd Amendment) Bill, which addresses delimitation and women's reservations ahead of upcoming general elections.",
+      "background": "Constitutional amendments involving state ratification require approval from a specified number of state legislatures under Article 368 of the Indian Constitution.",
+      "examRelevance": "State assemblies ratified the 132nd Constitution Amendment Bill on delimitation and women's quota.",
+      "tags": [
+        "Constitution Amendment",
+        "Delimitation",
+        "Women Quota",
+        "Polity"
+      ],
+      "source": {
+        "title": "Assam Assembly ratifies Delimitation Bills",
+        "url": "https://www.thehindu.com/news/national/assam/assam-assembly-ratifies-delimitation-bills/article71786207.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q13",
+      "question": "In which state is Meghalaya-style community forest conservation being examined as a model for paying farmers to keep trees standing?",
+      "options": [
+        "Nagaland",
+        "Mizoram",
+        "Meghalaya",
+        "Arunachal Pradesh"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "Meghalaya has emerged as a global laboratory for testing financial incentives to farmers to keep trees standing, breaking the cycle of deforestation driven by soil degradation and agricultural pressures.",
+      "background": "Innovative payments for ecosystem services (PES) are increasingly utilized globally to combat deforestation, preserve biodiversity, and mitigate climate change.",
+      "examRelevance": "Meghalaya is paying farmers to keep trees standing to combat deforestation and soil degradation.",
+      "tags": [
+        "Meghalaya",
+        "Deforestation",
+        "Environment",
+        "Tree Conservation"
+      ],
+      "source": {
+        "title": "Meghalaya is paying farmers to keep trees standing, as the world watches",
+        "url": "https://www.thehindu.com/sci-tech/energy-and-environment/meghalaya-is-paying-farmers-to-keep-trees-standing-as-the-world-watches/article71783218.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q14",
+      "question": "What is the name of the awareness initiative stepped up by the Thrissur Fisheries department to curb illegal fishing of juvenile fish in Keralam?",
+      "options": [
+        "Operation Meen",
+        "Operation Matsya",
+        "Operation Paithal",
+        "Operation Shishu"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "'Operation Paithal' was stepped up by the Thrissur Fisheries department, alongside an awareness mini-marathon, as part of a Statewide crackdown on illegal fishing of juvenile fish.",
+      "background": "Targeting juvenile fishing is crucial for preserving marine biodiversity and ensuring sustainable fish stocks in coastal water bodies.",
+      "examRelevance": "Operation Paithal = Keralam initiative to curb juvenile fish catch.",
+      "tags": [
+        "Operation Paithal",
+        "Thrissur",
+        "Fisheries",
+        "Keralam"
+      ],
+      "source": {
+        "title": "‘Operation Paithal’ stepped up to curb juvenile fish catch in Thrissur",
+        "url": "https://www.thehindu.com/news/national/kerala/operation-paithal-stepped-up-to-curb-juvenile-fish-catch-in-thrissur/article71804749.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q15",
+      "question": "Which state government announced toll refunds for electric vehicle (EV) owners travelling across specific highways?",
+      "options": [
+        "Maharashtra",
+        "Tamil Nadu",
+        "Gujarat",
+        "Karnataka"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "The Maharashtra government announced a policy enabling electric vehicle owners to claim toll tax refunds if they travel on designated major highways.",
+      "background": "This initiative aims to incentivize the adoption of sustainable electric mobility and reduce vehicular emissions across state infrastructure.",
+      "examRelevance": "Maharashtra government announced toll refunds for EV owners on select highways.",
+      "tags": [
+        "Maharashtra",
+        "Electric Vehicles",
+        "Toll Refund",
+        "EV Policy"
+      ],
+      "source": {
+        "title": "Maharashtra announces toll refunds for EV owners",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/ev-owners-can-get-their-toll-tax-back-maharashtra-govt-says-if-you-have-travelled-on-these-3-highways-then-you-are-eligible-for-a-refund-check-the-process-to-apply-and-deadline/articleshow/136553432.cms"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q16",
+      "question": "The Kalyana Chalukya-era Suryanarayana temple, which is undergoing a ₹4.17 crore conservation project, is located in Kalagi of which district?",
+      "options": [
+        "Kodagu",
+        "Mysuru",
+        "Hassan",
+        "Kalaburagi"
+      ],
+      "answerIndex": 3,
+      "category": "Art & Culture",
+      "explanation": "A ₹4.17 crore conservation project has been initiated to restore the 11th-century Kalyana Chalukya-era Suryanarayana temple located at Kalagi in Kalaburagi district. The project aims to bring the historic monument back from ruins and protect its architectural splendour.",
+      "background": "The Kalyana Chalukya dynasty ruled parts of the Deccan in the 10th to 12th centuries and left behind numerous intricately carved temples across northern Karnataka, known for their unique architectural style.",
+      "examRelevance": "11th-century Suryanarayana temple undergoing ₹4.17 cr restoration is in Kalagi, Kalaburagi.",
+      "tags": [
+        "Kalaburagi",
+        "Chalukya",
+        "Temple Restoration"
+      ],
+      "source": {
+        "title": "From ruins to restoration: Kalyana Chalukya-era Suryanarayana temple at Kalaburagi’s Kalagi to get a new lease of life",
+        "url": "https://www.thehindu.com/news/national/karnataka/from-ruins-to-restoration-kalyana-chalukya-era-suryanarayana-temple-at-kalaburagis-kalagi-to-get-a-new-lease-of-life/article71781213.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q17",
+      "question": "Bandi Sanjay provided 3,000 PPE kits to hospitals in Karimnagar and Jagtial using funds from which scheme?",
+      "options": [
+        "PM-KISAN",
+        "MPLADS",
+        "SAGAR MALA",
+        "AMRUT"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "Bandi Sanjay provided 3,000 PPE kits to hospitals in Karimnagar and Jagtial using funds from the Member of Parliament Local Area Development Scheme (MPLADS).",
+      "background": "The MPLADS scheme enables Members of Parliament to recommend developmental works of developmental nature with emphasis on the creation of durable community assets based on locally felt needs.",
+      "examRelevance": "MPLADS funds used for 3,000 PPE kits in Karimnagar and Jagtial by Bandi Sanjay",
+      "tags": [
+        "MPLADS",
+        "Bandi Sanjay",
+        "Healthcare"
+      ],
+      "source": {
+        "title": "Bandi Sanjay provides 3,000 PPE kits to hospitals in Karimnagar, Jagtial using MPLADS funds",
+        "url": "https://www.thehindu.com/news/national/telangana/bandi-sanjay-provides-3000-ppe-kits-to-hospitals-in-karimnagar-jagtial-using-mplads-funds/article71808081.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q18",
+      "question": "Andhra Pradesh Chief Minister N. Chandrababu Naidu inaugurated a solar power project worth ₹550 crore in which location?",
+      "options": [
+        "Kuppam",
+        "Tirupati",
+        "Visakhapatnam",
+        "Vijayawada"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "Andhra Pradesh Chief Minister N. Chandrababu Naidu inaugurated a ₹550-crore solar power project in Kuppam. Spread across 594 acres, the project is expected to benefit 32,106 farmers.",
+      "background": "Kuppam serves as a key constituency where major infrastructural, industrial, and renewable energy investments are being deployed to boost local economic growth and rural electrification.",
+      "examRelevance": "₹550-crore solar power project inaugurated in Kuppam by Chief Minister Naidu",
+      "tags": [
+        "Chandrababu Naidu",
+        "Solar Power",
+        "Kuppam"
+      ],
+      "source": {
+        "title": "Andhra CM Naidu inaugurates ₹550-crore solar power project in Kuppam",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-cm-naidu-inaugurates-550-crore-solar-power-project-in-kuppam/article71807760.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q19",
+      "question": "Which company's Chief Financial Officer Suman Hegde is reportedly being tapped by Godrej Consumer Products as its new CFO?",
+      "options": [
+        "Nestle India",
+        "Hindustan Unilever",
+        "ITC Limited",
+        "Jubilant FoodWorks"
+      ],
+      "answerIndex": 3,
+      "category": "Appointments",
+      "explanation": "Godrej Consumer Products is reportedly roping in Suman Hegde, the CFO of Jubilant FoodWorks, as its new Chief Financial Officer.",
+      "background": "Godrej Consumer Products manufactures popular consumer goods such as Cinthol soap and Good Knight insecticides.",
+      "examRelevance": "Suman Hegde (CFO of Jubilant FoodWorks) to join Godrej Consumer Products as CFO.",
+      "tags": [
+        "Suman Hegde",
+        "Godrej Consumer Products",
+        "Jubilant FoodWorks",
+        "Appointments"
+      ],
+      "source": {
+        "title": "Godrej may tap Jubilant FoodWorks CFO",
+        "url": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/godrej-consumer-may-rope-in-jubilant-foodworks-cfo-suman-hegde-as-its-new-finance-chief/articleshow/136558262.cms"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q20",
+      "question": "Which high-security restaurant located in Lal Chowk, Srinagar, was visited by Rahul and Priyanka Gandhi for lunch during their Kashmir trip?",
+      "options": [
+        "Lhasa Restaurant",
+        "Mughal Darbar",
+        "Ahdoos",
+        "Stream Restaurant"
+      ],
+      "answerIndex": 2,
+      "category": "Miscellaneous",
+      "explanation": "During their family temple visit to Kashmir, Rahul and Priyanka Gandhi visited Ahdoos, a well-known local restaurant situated in the center of the high-security zone at Lal Chowk in Srinagar.",
+      "background": "Lal Chowk is a historic commercial and political hub in Srinagar, Jammu and Kashmir.",
+      "examRelevance": "Rahul and Priyanka Gandhi visited the famous Ahdoos restaurant in Lal Chowk, Srinagar.",
+      "tags": [
+        "Rahul Gandhi",
+        "Priyanka Gandhi",
+        "Srinagar",
+        "Lal Chowk"
+      ],
+      "source": {
+        "title": "Keeping with family tradition, Rahul and Priyanka Gandhi pay obeisance at Kashmir temple",
+        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/keeping-with-family-tradition-rahul-and-priyanka-gandhi-pay-obeisance-at-kashmir-temple/article71788117.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q21",
+      "question": "What is the primary objective of the ₹8-crore project announced for the Kodagu-Hassan-Chikkamagaluru region in Karnataka?",
+      "options": [
+        "To build hydroelectric power stations",
+        "To strengthen human-elephant co-existence",
+        "To establish tiger safari parks",
+        "To construct underground irrigation canals"
+      ],
+      "answerIndex": 1,
+      "category": "Environment",
+      "explanation": "An ₹8-crore project has been launched in the Kodagu-Hassan-Chikkamagaluru region of Karnataka specifically aimed at strengthening human-elephant co-existence in coffee plantations, agricultural lands, and fragmented forests.",
+      "background": "Human-elephant conflict is a critical conservation challenge in southern Karnataka due to the overlap of agricultural estates with traditional elephant migratory corridors.",
+      "examRelevance": "₹8-crore project launched for human-elephant co-existence in Kodagu-Hassan-Chikkamagaluru.",
+      "tags": [
+        "Karnataka",
+        "Human-Elephant Conflict",
+        "Conservation"
+      ],
+      "source": {
+        "title": "₹8-crore project to strengthen human-elephant co-existence in Kodagu-Hassan-Chikkamagaluru region,",
+        "url": "https://www.thehindu.com/news/national/karnataka/8-crore-project-to-strengthen-human-elephant-co-existence-in-kodagu-hassan-chikkamagaluru-region/article71795151.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q22",
+      "question": "Which plant genus has seen the discovery of a new species in India, marking the first record of its kind in the country after 177 years?",
+      "options": [
+        "Impatiens",
+        "Rhododendron",
+        "Hedychium",
+        "Celosia"
+      ],
+      "answerIndex": 3,
+      "category": "Science & Tech",
+      "explanation": "A new Celosia species has been discovered in India after 177 years. Published in the international taxonomic journal Phytotaxa, the study represents the first comprehensive taxonomic revision of the genus Celosia, commonly known as cockscomb or kozhippoovan cheera, in India.",
+      "background": "Discoveries of new botanical species through rigorous taxonomic revisions help document India's rich biodiversity and aid in ecological conservation.",
+      "examRelevance": "New Celosia species discovered in India = First discovery in 177 years.",
+      "tags": [
+        "Celosia",
+        "Biodiversity",
+        "Botany",
+        "Phytotaxa"
+      ],
+      "source": {
+        "title": "New Celosia species discovered in India after 177 years",
+        "url": "https://www.thehindu.com/news/national/kerala/new-celosia-species-discovered-in-india-after-177-years/article71804686.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q23",
+      "question": "Which AI models separately claimed to have disproved a version of the famous Poincaré conjecture in mathematics?",
+      "options": [
+        "Grok (xAI) and DeepSeek",
+        "OpenAI internal model and Claude (Anthropic)",
+        "Gemini (Google) and Copilot (Microsoft)",
+        "Llama (Meta) and Mistral AI"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "An OpenAI internal model and an unreleased version of Anthropic's Claude AI model separately claimed to have disproved a version of the Poincaré conjecture during recent advancements in mathematical AI.",
+      "background": "The Poincaré conjecture is one of the most famous problems in topology, originally posed by Henri Poincaré in 1904, with the original topological version famously solved by Grigori Perelman in 2003.",
+      "examRelevance": "OpenAI and Anthropic AI models claimed breakthroughs regarding versions of the Poincaré conjecture.",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "Poincare Conjecture",
+        "Artificial Intelligence"
+      ],
+      "source": {
+        "title": "OpenAI, Anthropic claim Poincaré conjecture in AI’s year of math miracles",
+        "url": "https://www.thehindu.com/sci-tech/science/openai-anthropic-claim-smooth-poincare-conjecture-ai-year-math-miracles/article71790920.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q24",
+      "question": "Which State Assembly passed a unanimous resolution demanding the Central Government to sanction an All India Institute of Medical Sciences (AIIMS) for the State?",
+      "options": [
+        "Tamil Nadu",
+        "Telangana",
+        "Kerala",
+        "Andhra Pradesh"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Kerala Legislative Assembly passed a unanimous resolution urging the Centre to establish an AIIMS in the state to serve as a center of national excellence in medical education, research, and public health.",
+      "background": "AIIMS institutions are premier public medical universities established under acts of Parliament to provide high-end specialty healthcare and medical training across India.",
+      "examRelevance": "Kerala Assembly passed a unanimous resolution demanding an AIIMS for the state.",
+      "tags": [
+        "Kerala Assembly",
+        "AIIMS",
+        "Healthcare"
+      ],
+      "source": {
+        "title": "Keralam Assembly passes unanimous resolution demanding Centre to sanction AIIMS for State",
+        "url": "https://www.thehindu.com/news/national/kerala/keralam-assembly-passes-unanimous-resolution-demanding-centre-to-sanction-aiims-for-state/article71790981.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q25",
+      "question": "What is the name of the scheme in Andhra Pradesh through which free medical services are provided to 14 lakh people every year?",
+      "options": [
+        "YSR Cheyutha",
+        "Aarogyasri",
+        "Dr. NTR Vaidya Seva scheme",
+        "Jagananna Amma Vodi"
+      ],
+      "answerIndex": 2,
+      "category": "Schemes & Projects",
+      "explanation": "Free medical services are provided to 14 lakh people every year through the Dr. NTR Vaidya Seva scheme in Andhra Pradesh, which helps reduce the financial burden on poor families.",
+      "background": "State-backed health insurance and medical welfare schemes in Andhra Pradesh offer cashless tertiary and secondary healthcare services to eligible low-income households.",
+      "examRelevance": "Dr. NTR Vaidya Seva scheme provides free medical services to 14 lakh people annually in Andhra Pradesh",
+      "tags": [
+        "Dr. NTR Vaidya Seva",
+        "Healthcare",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "Central healthcare schemes helped reduce financial burden on poor, says Minister",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/central-healthcare-schemes-helped-reduce-financial-burden-on-poor-says-minister/article71808268.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q26",
+      "question": "In which hill station of Keralam did temperatures drop to 2°C, with expert predictions of reaching sub-zero levels in late December?",
+      "options": [
+        "Munnar",
+        "Ponmudi",
+        "Vagamon",
+        "Wayanad"
+      ],
+      "answerIndex": 0,
+      "category": "Environment",
+      "explanation": "While several parts of Keralam experienced sweltering weather, Munnar chilled at 2°C, with experts expecting temperatures to drop further to sub-zero levels in the last week of December.",
+      "background": "High-altitude hill stations in the Western Ghats frequently experience sharp nocturnal temperature drops during winter due to clear skies and radiative cooling.",
+      "examRelevance": "Munnar temperature drops to 2°C in winter season",
+      "tags": [
+        "Munnar",
+        "Weather",
+        "Kerala"
+      ],
+      "source": {
+        "title": "Keralam swelters, but Munnar chills at 2°C",
+        "url": "https://www.thehindu.com/news/national/kerala/keralam-swelters-but-munnar-chills-at-2c/article71807984.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q27",
+      "question": "Which central trade agreement recently involved Indian Customs easing the process to release seized U.K. scotch shipments?",
+      "options": [
+        "India-U.K. Free Trade Accord",
+        "India-U.K. Bilateral Trade Agreement",
+        "India-U.K. Enhanced Trade Partnership",
+        "India-U.K. Comprehensive Economic Partnership Agreement"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Indian Customs made a major breakthrough by easing processes to release seized U.K. scotch shipments following tariff disputes concerning concentrated and bulk scotch whisky under the bilateral trade pact.",
+      "background": "The tariff treatment of scotch whisky became a major bone of contention between India and the U.K. after their bilateral trade deal came into effect on July 15.",
+      "examRelevance": "Indian Customs eased procedures to release seized U.K. scotch whisky shipments following trade agreement implementation.",
+      "tags": [
+        "Indian Customs",
+        "UK Scotch",
+        "Trade Deal",
+        "Economy"
+      ],
+      "source": {
+        "title": "In major breakthrough, Indian Customs eases process to release seized U.K. scotch shipments",
+        "url": "https://www.thehindu.com/business/Economy/in-major-breakthrough-indian-customs-eases-process-to-release-seized-uk-scotch-shipments/article71790204.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q28",
+      "question": "Prime Minister Narendra Modi attended a 'Sadbhavna rally' in Moga to mark the 99th birth anniversary of which prominent political figure?",
+      "options": [
+        "Charanjit Singh Channi",
+        "Parkash Singh Badal",
+        "Captain Amarinder Singh",
+        "Surjit Singh Barnala"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "Prime Minister Narendra Modi addressed a 'Sadbhavna rally' in Moga, Punjab, organized jointly by the BJP and SAD to mark the 99th birth anniversary of SAD patriarch and former Punjab Chief Minister Parkash Singh Badal.",
+      "background": "Parkash Singh Badal was a veteran Akali Dal leader and five-time Chief Minister of Punjab who played a dominant role in state politics for decades.",
+      "examRelevance": "Parkash Singh Badal's 99th birth anniversary was marked by a joint BJP-SAD rally in Moga.",
+      "tags": [
+        "Parkash Singh Badal",
+        "Moga Rally",
+        "Punjab Politics",
+        "BJP and SAD"
+      ],
+      "source": {
+        "title": "AAP, Congress conspired to deny women’s quota, trapped Punjab’s youth in drugs: Modi",
+        "url": "https://www.thehindu.com/news/national/punjab/pm-modi-moga-rally-bjp-sad-2027-polls-alliance/article71790909.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q29",
+      "question": "The logo for the 31st International Film Festival of Kerala (IFFK) pays tribute to a classic design featuring which traditional element?",
+      "options": [
+        "Theyyam ritual performer",
+        "Tholpavakoothu puppet of Lankalakshmi",
+        "Mohiniyattam bronze lamp",
+        "Kathakali dancer in green make-up"
+      ],
+      "answerIndex": 1,
+      "category": "Art & Culture",
+      "explanation": "Designed by architect-cartoonist Suku Yesudasan, the logo of the 31st IFFK in Thiruvananthapuram pays tribute to the legendary logo designed by G Aravindan, featuring a Tholpavakoothu puppet of Lankalakshmi from the Ramayana.",
+      "background": "Tholpavakoothu is a traditional shadow puppet theater art form native to the state of Kerala, traditionally performed in temples dedicated to Goddess Kali.",
+      "examRelevance": "31st IFFK logo features Tholpavakoothu puppet of Lankalakshmi.",
+      "tags": [
+        "IFFK",
+        "Thiruvananthapuram",
+        "Tholpavakoothu"
+      ],
+      "source": {
+        "title": "IFFK 2026 | What does this year’s festival logo mean?",
+        "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-what-does-this-iffk-logo-mean-suku-yesudasan/article71794260.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q30",
+      "question": "What is the capital investment planned by Megha Engineering and Infrastructures Limited (MEIL) in Telangana, announced during the investment summit?",
+      "options": [
+        "₹10,500 crore",
+        "₹35,000 crore",
+        "₹17,500 crore",
+        "₹27,100 crore"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Megha Engineering and Infrastructures Limited (MEIL) announced plans to pump ₹27,100 crore into Telangana, backing the state's energy storage and electric vehicle (EV) ecosystems.",
+      "background": "Large infrastructure and engineering firms play a pivotal role in backing state-level green energy transitions and industrial park developments.",
+      "examRelevance": "MEIL to invest ₹27,100 crore in Telangana's energy storage and EV ecosystem.",
+      "tags": [
+        "MEIL",
+        "Telangana",
+        "Investment",
+        "EV Ecosystem"
+      ],
+      "source": {
+        "title": "MEIL to pump Rs 27,100 crore into Telangana",
+        "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/meil-to-pump-rs-27100-crore-into-telangana-backs-energy-storage-and-ev-ecosystem/articleshow/136520547.cms"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q31",
+      "question": "Which organisation signed two MoUs with Tirumala Tirupati Devasthanams (TTD) to offer tech-based skill training?",
+      "options": [
+        "IIIT Hyderabad",
+        "IISc Bangalore",
+        "NIT Warangal",
+        "IIT Tirupati"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "TTD and IIT Tirupati signed two Memorandums of Understanding (MoUs) to collaborate on offering technology-based skill training programmes.",
+      "background": "Temple trusts frequently partner with premier technical institutes to modernise educational initiatives and provide certified vocational training to youth.",
+      "examRelevance": "TTD and IIT Tirupati = Signed MoUs to offer tech-based skill training.",
+      "tags": [
+        "TTD",
+        "IIT Tirupati",
+        "Skill training",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "TTD, IIT Tirupati sign two MoUs to offer tech-based skill training",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/ttd-iit-tirupati-sign-two-mous-to-offer-tech-based-skill-training/article71804662.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q32",
+      "question": "Which institution's land survey was ordered by the Kerala High Court amidst allegations of property encroachment?",
+      "options": [
+        "EMS Academy",
+        "Secretariat Complex",
+        "AKG Centre",
+        "Kerala University"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Kerala High Court directed a land survey of the AKG Centre, telling the CPI(M) that an organization cannot hold onto property that does not belong to it amidst allegations of encroachment on university land.",
+      "background": "Disputes involving political party headquarters and public or university land encroachments are subject to judicial scrutiny through writ petitions and land surveys.",
+      "examRelevance": "Kerala HC ordered land survey of the AKG Centre.",
+      "tags": [
+        "Kerala High Court",
+        "AKG Centre",
+        "Land Survey"
+      ],
+      "source": {
+        "title": "Kerala High Court directs AKG Centre land survey",
+        "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-directs-akg-centre-land-survey/article71794632.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q33",
+      "question": "Which state's assembly assembly witnessed a debate where Chief Minister N. Chandrababu Naidu recalled moving a historic 33% women's reservation resolution 31 years ago in 1995?",
+      "options": [
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Karnataka",
+        "Telangana"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "Andhra Pradesh Chief Minister N. Chandrababu Naidu recalled moving a resolution seeking 33% reservation for women in legislatures in the Assembly, noting that a three-decade-old aspiration was being fulfilled 31 years to the day.",
+      "background": "Legislative debates on women's reservations frequently trace state-level political milestones leading up to national constitutional amendments.",
+      "examRelevance": "Andhra Pradesh CM N. Chandrababu Naidu recalled 1995 women's quota resolution in Assembly.",
+      "tags": [
+        "Andhra Pradesh",
+        "Chandrababu Naidu",
+        "Women Reservation"
+      ],
+      "source": {
+        "title": "Naidu recalls 1995 women’s quota resolution in Assembly debate, calls timing ‘coincidence or divine will’",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-recalls-1995-womens-quota-resolution-in-assembly-debate-calls-timing-coincidence-or-divine-will/article71785800.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q34",
+      "question": "Who has assumed charge as the new Chairman of Oil and Natural Gas Corporation (ONGC)?",
+      "options": [
+        "D.S. Chougale",
+        "Gadi Eisenkot",
+        "Balagopal Kunduvara",
+        "Sunil Kumar"
+      ],
+      "answerIndex": 3,
+      "category": "Appointments",
+      "explanation": "Sunil Kumar has assumed charge as the new Chairman of ONGC. Prior to this, he served as the Nominee Director of ONGC on the board of ONGC TERI Biotech Ltd (OTBL) since January 2025.",
+      "background": "ONGC is a central public sector undertaking under the Ministry of Petroleum and Natural Gas, Government of India, and is India's largest crude oil and natural gas producer.",
+      "examRelevance": "Sunil Kumar assumed charge as new ONGC Chairman.",
+      "tags": [
+        "Sunil Kumar",
+        "ONGC",
+        "Appointments"
+      ],
+      "source": {
+        "title": "Sunil Kumar assumes charge as new ONGC Chairman",
+        "url": "https://www.thehindu.com/business/Industry/sunil-kumar-assumes-charge-as-new-ongc-chairman/article71786305.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q35",
+      "question": "St. Paul’s High School, which recently celebrated its 170th anniversary, is located in which city?",
+      "options": [
+        "Belagavi",
+        "Bengaluru",
+        "Mangaluru",
+        "Mysuru"
+      ],
+      "answerIndex": 0,
+      "category": "Miscellaneous",
+      "explanation": "The Karnataka Chief Minister inaugurated the 170th anniversary of St. Paul’s High School in Belagavi and laid the foundation stone for a new building. He lauded the long-standing educational legacy of the institution.",
+      "background": "Historic educational institutions across Karnataka often host milestone anniversary celebrations graced by top dignitaries to recognize their contribution to regional education.",
+      "examRelevance": "St. Paul’s High School 170th anniversary location = Belagavi, Karnataka",
+      "tags": [
+        "St. Paul's High School",
+        "Belagavi",
+        "Education"
+      ],
+      "source": {
+        "title": "Karnataka Chief Minister inaugurates 170th anniversary of St. Paul’s High School in Belagavi",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-inaugurates-170th-anniversary-of-st-pauls-high-school-in-belagavi/article71808257.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q36",
+      "question": "Which temple in Visakhapatnam recently earned the FSSAI 'Eat Right' certification for its prasadam?",
+      "options": [
+        "Kanaka Mahalakshmi Temple",
+        "Simhachalam Temple",
+        "Sri Varaha Lakshmi Narasimha Temple",
+        "Appikonda Temple"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "The Kanaka Mahalakshmi temple in Visakhapatnam has been awarded the FSSAI 'Eat Right' certification for the quality and hygiene standards maintained in preparing its prasadam.",
+      "background": "The certification process involves an FSSAI-recognised agency thoroughly inspecting the temple’s raw materials, kitchens, drinking water sources, and staff hygiene before granting approval.",
+      "examRelevance": "Kanaka Mahalakshmi temple (Visakhapatnam) received FSSAI Eat Right certification for prasadam.",
+      "tags": [
+        "FSSAI",
+        "Kanaka Mahalakshmi Temple",
+        "Visakhapatnam",
+        "Eat Right Certification"
+      ],
+      "source": {
+        "title": "Kanaka Mahalakshmi temple in Visakhapatnam earns FSSAI Eat Right certification for prasadam",
+        "url": "https://www.thehindu.com/news/cities/Visakhapatnam/kanaka-mahalakshmi-temple-in-visakhapatnam-earns-fssai-eat-right-certification-for-prasadam/article71790995.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q37",
+      "question": "What weather warning was issued by meteorological authorities for the higher reaches of Himachal Pradesh in districts like Chamba, Kangra, Kullu, and Lahaul-Spiti?",
+      "options": [
+        "Orange Alert",
+        "Yellow Alert",
+        "Blue Alert",
+        "Red Alert"
+      ],
+      "answerIndex": 0,
+      "category": "Environment",
+      "explanation": "An orange alert for heavy snowfall was issued for higher reaches across Chamba, Kangra, Kullu, and Lahaul-Spiti districts in Himachal Pradesh.",
+      "background": "Western disturbances frequently bring heavy precipitation, rain, and snowfall to the Himalayan region during winter months.",
+      "examRelevance": "An orange alert for heavy snowfall was issued for parts of Himachal Pradesh.",
+      "tags": [
+        "Himachal Pradesh",
+        "Snowfall",
+        "Orange Alert",
+        "Weather"
+      ],
+      "source": {
+        "title": "Orange alert for heavy snowfall in parts of Himachal on December 10-11",
+        "url": "https://www.thehindu.com/news/national/himachal-pradesh/orange-alert-for-heavy-snowfall-in-parts-of-himachal-on-december-10-11/article71790932.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q38",
+      "question": "Which State recently won the FICCI Food Processing Excellence Award 2026?",
+      "options": [
+        "Karnataka",
+        "Tamil Nadu",
+        "Telangana",
+        "Andhra Pradesh"
+      ],
+      "answerIndex": 3,
+      "category": "Awards & Honours",
+      "explanation": "Andhra Pradesh has won the FICCI Food Processing Excellence Award 2026 in recognition of its achievements and advancements in the food processing sector. The award highlights the state's policies and infrastructure development in agribusiness.",
+      "background": "The Federation of Indian Chambers of Commerce & Industry (FICCI) regularly honors states and enterprises that demonstrate exceptional performance, innovation, and sustainable practices in the industrial and agricultural sectors.",
+      "examRelevance": "Andhra Pradesh won the FICCI Food Processing Excellence Award 2026.",
+      "tags": [
+        "Andhra Pradesh",
+        "FICCI",
+        "Food Processing"
+      ],
+      "source": {
+        "title": "Andhra Pradesh wins FICCI Food Processing Excellence Award 2026",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-wins-ficci-food-processing-excellence-award-2026/article71795537.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q39",
+      "question": "What is the venue where a missing tiger was spotted on a camera trap, prompting authorities to intensify surveillance amidst dense vegetation?",
+      "options": [
+        "Vandalur rescue centre",
+        "Bandipur tiger reserve",
+        "Wayanad wildlife park",
+        "Mudumalai sanctuary"
+      ],
+      "answerIndex": 0,
+      "category": "Environment",
+      "explanation": "A missing tiger was spotted on a camera trap at the Vandalur rescue centre, where forest officials intensified surveillance despite challenges posed by dense vegetation and thick undergrowth.",
+      "background": "Camera trapping and telemetry are standard wildlife management tools used to monitor displaced or captive wild animals in rescue facilities.",
+      "examRelevance": "Missing tiger spotted on camera trap at Vandalur rescue centre.",
+      "tags": [
+        "Vandalur",
+        "Tiger",
+        "Wildlife",
+        "Environment"
+      ],
+      "source": {
+        "title": "Missing tiger spotted on camera trap at Vandalur rescue centre; surveillance intensified",
+        "url": "https://www.thehindu.com/news/cities/chennai/missing-tiger-spotted-on-camera-trap-at-vandalur-rescue-centre-surveillance-intensified/article71786044.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q40",
+      "question": "What is the cost of the National Academy of Construction (NAC) training centre whose foundation stone was laid by Minister P. Narayana in Andhra Pradesh?",
+      "options": [
+        "₹4.20 crore",
+        "₹2.10 crore",
+        "₹8.90 crore",
+        "₹6.50 crore"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "Minister P. Narayana laid the foundation stone for an NAC training centre being built at a cost of ₹4.20 crore in Andhra Pradesh, aimed at providing high-quality skill training to enhance youth employability.",
+      "background": "The National Academy of Construction (NAC) focuses on skill development and vocational training for youth in the construction and infrastructure sectors.",
+      "examRelevance": "NAC training centre foundation cost in AP = ₹4.20 crore",
+      "tags": [
+        "NAC",
+        "Skill Development",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "Govt. aiming to generate 20 lakh job opportunities across A.P., says Minister",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/govt-aiming-to-generate-20-lakh-job-opportunities-across-ap-says-minister/article71807687.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q41",
+      "question": "In which city was the IndiaJoy 2026 event held, drawing large crowds at the Invest Telangana Global Summit?",
+      "options": [
+        "Hyderabad",
+        "Kochi",
+        "Chennai",
+        "Bengaluru"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "IndiaJoy 2026 was hosted in Hyderabad, drawing large crowds of technology, gaming, and media professionals at the Invest Telangana Global Summit.",
+      "background": "IndiaJoy is an annual convention celebrating digital media, animation, VFX, gaming, and entertainment industries, positioning Hyderabad as a leading tech-media hub.",
+      "examRelevance": "IndiaJoy 2026 held in Hyderabad at Invest Telangana Global Summit.",
+      "tags": [
+        "IndiaJoy 2026",
+        "Hyderabad",
+        "Invest Telangana"
+      ],
+      "source": {
+        "title": "IndiaJoy 2026 draws large crowds at Invest Telangana Global Summit",
+        "url": "https://www.thehindu.com/news/national/telangana/indiajoy-2026-draws-large-crowds-at-invest-telangana-global-summit/article71795212.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q42",
+      "question": "Which organisation has launched a campaign to spotlight 19 lesser-known Himalayan species across three countries starting from International Mountain Day?",
+      "options": [
+        "WWF",
+        "IUCN",
+        "Wildlife Trust of India",
+        "Greenpeace"
+      ],
+      "answerIndex": 0,
+      "category": "Environment",
+      "explanation": "WWF (World Wide Fund for Nature) is spotlighting 19 lesser-known Himalayan species in three countries. The global wildlife conservation organisation reveals the name of a species per day starting from International Mountain Day, with Pallas’ cat being the first unveiled.",
+      "background": "International Mountain Day is observed annually to create awareness about the importance of mountains to life and to highlight the vulnerabilities of mountain ecosystems.",
+      "examRelevance": "WWF = Spotlights 19 lesser-known Himalayan species starting International Mountain Day.",
+      "tags": [
+        "WWF",
+        "Himalayas",
+        "Pallas cat",
+        "Environment"
+      ],
+      "source": {
+        "title": "WWF spotlights 19 lesser-known Himalayan species in three countries",
+        "url": "https://www.thehindu.com/sci-tech/energy-and-environment/wwf-spotlights-19-lesser-known-himalayan-species-in-three-countries/article71803899.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q43",
+      "question": "Which state legislature passed the Karnataka Protection of Cow and Preservation of Cattle Bill 2026 to replace the earlier anti-cow slaughter legislation?",
+      "options": [
+        "Gujarat",
+        "Uttar Pradesh",
+        "Karnataka",
+        "Maharashtra"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Karnataka Legislature passed the Karnataka Protection of Cow and Preservation of Cattle Bill 2026, which replaces the previous administration's stringent anti-cow slaughter law while permitting farmers to sell bulls, bullocks, and buffaloes older than 13 years.",
+      "background": "Cattle preservation legislation often sparks intense political debate over agricultural livelihoods, traditional farming requirements, and state-level regulatory enforcement.",
+      "examRelevance": "Karnataka Protection of Cow and Preservation of Cattle Bill 2026 = Passed by Karnataka Legislature.",
+      "tags": [
+        "Karnataka",
+        "Cattle Bill",
+        "Legislation",
+        "Agriculture"
+      ],
+      "source": {
+        "title": "Karnataka Legislature passes Cow Protection Bill to replace the BJP govt’s Anti-Cow Slaughter law amid protests by BJP",
+        "url": "https://www.thehindu.com/news/national/karnataka/assembly-passes-karnataka-protection-of-cow-and-preservation-of-cattle-bill-2026-replaces-law-that-had-draconian-provision/article71803232.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q44",
+      "question": "Which country's capital city recently experienced a high-profile car bomb attack that killed a senior military commander?",
+      "options": [
+        "Lebanon",
+        "Syria",
+        "Yemen",
+        "Ukraine"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "A Kyiv car bomb killed four people, including a senior military commander, marking one of the highest-profile attacks of its kind in the Ukrainian capital.",
+      "background": "The ongoing conflict in Eastern Europe continues to witness targeted security incidents and high-intensity urban attacks.",
+      "examRelevance": "Kyiv car bomb attack = Killed 4 including a senior military commander in Ukraine.",
+      "tags": [
+        "Kyiv",
+        "Ukraine",
+        "Car bomb",
+        "International"
+      ],
+      "source": {
+        "title": "Kyiv car bomb kills 4, including a senior military commander, and Russian bus attack kills 20",
+        "url": "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q45",
+      "question": "What is the name of the literary festival whose second edition began in Munnar?",
+      "options": [
+        "Highrange Words Festival",
+        "Theyila literary festival",
+        "Western Ghats Book Meet",
+        "Nilgiri LitFest"
+      ],
+      "answerIndex": 1,
+      "category": "Art & Culture",
+      "explanation": "The second edition of the Theyila literary festival began in Munnar, aiming to create a literary confluence by bringing together writers from the high ranges and those who write about the region.",
+      "background": "Regional literary festivals celebrate local history, ecology, and culture, providing a vibrant platform for regional and national authors.",
+      "examRelevance": "Theyila literary festival = Second edition held in Munnar, Keralam.",
+      "tags": [
+        "Theyila literary festival",
+        "Munnar",
+        "Literature",
+        "Keralam"
+      ],
+      "source": {
+        "title": "Second edition of Theyila literary festival to begin in Munnar on Saturday",
+        "url": "https://www.thehindu.com/news/national/kerala/second-edition-of-theyila-literary-festival-to-begin-in-munnar-on-saturday/article71804207.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q46",
+      "question": "Which visual artist collaborated with the Brave Souls Foundation for a photo series reframing conversations around acid attack survivors, showcased at Bikaner House?",
+      "options": [
+        "Raghubir Singh",
+        "Monica Dhaka",
+        "Dayanita Singh",
+        "Vivan Sundaram"
+      ],
+      "answerIndex": 1,
+      "category": "Art & Culture",
+      "explanation": "Visual artist Monica Dhaka created a powerful photo series in collaboration with the Delhi-based NGO Brave Souls Foundation, aimed at challenging social stigma and highlighting the lives of acid attack survivors.",
+      "background": "The exhibition was hosted at Bikaner House in New Delhi to broaden public awareness and empathy regarding gender-based violence and survival.",
+      "examRelevance": "Monica Dhaka's photo series on acid attack survivors was exhibited at Bikaner House, New Delhi.",
+      "tags": [
+        "Monica Dhaka",
+        "Bikaner House",
+        "Art & Culture",
+        "Brave Souls Foundation"
+      ],
+      "source": {
+        "title": "Visual artist Monica Dhaka’s photo series reframes the conversation around acid attacks",
+        "url": "https://www.thehindu.com/society/visual-artist-monica-dhakas-photo-series-reframes-the-conversation-around-acid-attacks/article71710945.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q47",
+      "question": "What disaster led to a 12-hour bandh across 12 blocks in the Balasore district of Odisha?",
+      "options": [
+        "A major train derailment",
+        "A severe hooch tragedy",
+        "A massive industrial chemical leak",
+        "A flash flood caused by dam overflow"
+      ],
+      "answerIndex": 1,
+      "category": "Miscellaneous",
+      "explanation": "A severe hooch tragedy in the Simulia area of Balasore district, Odisha, resulted in a death toll mounting to 42 and sparked a 12-hour bandh across 12 blocks.",
+      "background": "Illicit liquor (hooch) tragedies periodically prompt widespread public outrage, political protests, and crackdowns on illegal brewing operations in various states.",
+      "examRelevance": "Odisha hooch tragedy in Balasore claimed 42 lives, triggering public protests.",
+      "tags": [
+        "Odisha",
+        "Hooch Tragedy",
+        "Balasore",
+        "Simulia"
+      ],
+      "source": {
+        "title": "Odisha hooch tragedy: Toll mounts to 42, bandh underway in Balasore",
+        "url": "https://www.thehindu.com/news/national/odisha/odisha-hooch-tragedy-toll-updates-bandh-underway-in-balasore-december-7-2026/article71785984.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q48",
+      "question": "Who was honoured with the VISWAS award by the Keralam Chief Minister for his contributions to the judiciary and crime victims' rehabilitation?",
+      "options": [
+        "Justice K. S. Radhakrishnan",
+        "Justice V. R. Krishna Iyer",
+        "Chettur Sankaran Nair",
+        "Justice Thottathil B. Radhakrishnan"
+      ],
+      "answerIndex": 2,
+      "category": "Awards & Honours",
+      "explanation": "Keralam CM presented the VISWAS award to Chettur Sankaran Nair, recognising his contributions to the judiciary and work for crime victims, including framing the state's victim rehabilitation scheme.",
+      "background": "The VISWAS award honors eminent jurists and personalities who have made monumental contributions to legal jurisprudence and humanitarian causes.",
+      "examRelevance": "Chettur Sankaran Nair = Recipient of Keralam's VISWAS award.",
+      "tags": [
+        "Chettur Sankaran Nair",
+        "VISWAS award",
+        "Keralam",
+        "Judiciary"
+      ],
+      "source": {
+        "title": "Keralam CM presents VISWAS award to Chettur Sankaran Nair",
+        "url": "https://www.thehindu.com/news/national/kerala/keralam-cm-presents-viswas-award-to-chettur-sankaran-nair/article71804782.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q49",
+      "question": "Which regional vahan was ridden by Goddess Padmavathi on the sixth day of the Karthika Brahmotsavams?",
+      "options": [
+        "Gaja Vahanam",
+        "Garuda Vahanam",
+        "Sarvabhoopala Vahanam",
+        "Hanumantha Vahanam"
+      ],
+      "answerIndex": 2,
+      "category": "Art & Culture",
+      "explanation": "Goddess Padmavathi rode the Sarvabhoopala Vahanam on the sixth day of the annual Karthika Brahmotsavams.",
+      "background": "Brahmotsavams are grand annual temple festivals celebrated with great religious fervor, featuring processions of presiding deities on various traditional vahanas.",
+      "examRelevance": "Goddess Padmavathi = Rode Sarvabhoopala Vahanam on the sixth day of Karthika Brahmotsavams.",
+      "tags": [
+        "Goddess Padmavathi",
+        "Sarvabhoopala Vahanam",
+        "Brahmotsavams",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "Goddess Padmavathi rides Sarvabhoopala Vahanam on sixth day of Karthika Brahmotsavams",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/goddess-padmavathi-rides-sarvabhoopala-vahanam-on-sixth-day-of-karthika-brahmotsavams/article71804727.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q50",
+      "question": "OmniActive Health Technologies has diversified from its initial focus on botanical extracts for eye health into how many new wellness categories?",
+      "options": [
+        "10",
+        "5",
+        "3",
+        "7"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Initially focused on botanical extraction and ingredients for eye health, OmniActive has diversified into 7 new science-led product innovation categories: cognitive health, sleep, stress management, metabolic health, women’s health, and sports nutrition.",
+      "background": "Nutraceutical and active ingredient companies are pivoting toward science-led product innovations to tap into growing consumer demand for preventive healthcare and specialized wellness solutions.",
+      "examRelevance": "OmniActive diversified into 7 new categories including cognitive health, sleep, and metabolic health",
+      "tags": [
+        "OmniActive",
+        "Nutraceuticals",
+        "Business"
+      ],
+      "source": {
+        "title": "OmniActive shifts from botanical extracts to science-led product innovation",
+        "url": "https://www.thehindu.com/business/Industry/omniactive-shifts-from-botanical-extracts-to-science-led-product-innovation/article71807799.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q51",
+      "question": "According to auto retail data for November, calendar year 2026 has crossed which milestone in retail units for the first time in India's history?",
+      "options": [
+        "1 crore retail units",
+        "3 crore retail units",
+        "5 crore retail units",
+        "2 crore retail units"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "With one month still to go, calendar year 2026 crossed 3 crore retail units for the first time in a single year in India, driven by a 21% surge in November auto retails and electric vehicles crossing 10% of retail.",
+      "background": "The auto retail sector serves as a vital barometer of consumer demand and domestic economic momentum in India.",
+      "examRelevance": "India's calendar year 2026 auto retail crossed 3 crore units for the first time.",
+      "tags": [
+        "Auto Retails",
+        "Electric Vehicles",
+        "Economy"
+      ],
+      "source": {
+        "title": "November auto retails surge 21%, electric vehicles cross 10% of retail, volumes up 50%",
+        "url": "https://www.thehindu.com/business/Industry/november-auto-retails-surge-21-electric-vehicles-cross-10-of-retail-volumes-up-50/article71786016.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q52",
+      "question": "Which veteran filmmaker was honoured with the lifetime achievement award at the opening of the International Film Festival of Kerala (IFFK)?",
+      "options": [
+        "Jafar Panahi",
+        "Mohsen Makhmalbaf",
+        "Asghar Farhadi",
+        "Abbas Kiarostami"
+      ],
+      "answerIndex": 1,
+      "category": "Art & Culture",
+      "explanation": "The IFFK opened with a lifetime achievement award presented to acclaimed Iranian filmmaker Mohsen Makhmalbaf, with the festival beginning with the screening of Cristian Mungiu’s Fjord.",
+      "background": "The International Film Festival of Kerala (IFFK) is one of India's prominent international film events, celebrating world cinema and auteur works.",
+      "examRelevance": "Mohsen Makhmalbaf = Lifetime achievement award at IFFK.",
+      "tags": [
+        "IFFK",
+        "Mohsen Makhmalbaf",
+        "Film Festival",
+        "Keralam"
+      ],
+      "source": {
+        "title": "IFFK opens with lifetime achievement award for Mohsen Makhmalbaf",
+        "url": "https://www.thehindu.com/news/national/kerala/iffk-opens-with-lifetime-achievement-award-for-mohsen-makhmalbaf/article71805007.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q53",
+      "question": "In which city did a parachute stunt from a high-rise under-construction building go viral, prompting a police probe?",
+      "options": [
+        "Ghaziabad",
+        "Faridabad",
+        "Gurugram",
+        "Noida"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "Videos showing a man jumping off a high-rise building in Noida and opening a parachute mid-air near protruding iron rods at an under-construction site went viral, leading police to probe the stunt's authorization.",
+      "background": "Stunts performed in residential and commercial high-rises without prior administrative clearance violate local safety regulations and public safety norms.",
+      "examRelevance": "Viral parachute stunt from a high-rise building investigated by Noida police.",
+      "tags": [
+        "Noida",
+        "Parachute Stunt",
+        "Police Probe"
+      ],
+      "source": {
+        "title": "Parachute stunt from Noida building goes viral, police probe authorisation",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/parachute-stunt-from-noida-building-goes-viral-police-probe-authorisation/article71790738.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q54",
+      "question": "Who was arrested from Mandya, Karnataka, as the prime suspect and mastermind behind the Palakkad jewellery robbery?",
+      "options": [
+        "Vinod",
+        "Suresh",
+        "Girish",
+        "Ramesh"
+      ],
+      "answerIndex": 2,
+      "category": "Miscellaneous",
+      "explanation": "Girish, a 26-year-old native of Mysuru identified as the mastermind behind a major jewellery robbery in Palakkad, was arrested from Mandya by a police team led by the Alathur DySP.",
+      "background": "Inter-state criminal investigations frequently involve coordination between police forces across southern states to apprehend suspects who flee across borders.",
+      "examRelevance": "Palakkad jewellery robbery mastermind Girish was arrested from Mandya by Kerala police.",
+      "tags": [
+        "Palakkad Jewellery Robbery",
+        "Girish",
+        "Karnataka Police",
+        "Kerala Police"
+      ],
+      "source": {
+        "title": "Prime suspect in Palakkad jewellery robbery arrested from Karnataka",
+        "url": "https://www.thehindu.com/news/national/kerala/prime-suspect-in-palakkad-jewellery-robbery-arrested-from-karnataka/article71791068.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q55",
+      "question": "What is the projected daily waste collection capacity of Bengaluru’s revamped waste collection system powered by 4,881 vehicles and 12,972 personnel?",
+      "options": [
+        "9,000 tonnes",
+        "7,000 tonnes",
+        "5,000 tonnes",
+        "12,000 tonnes"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "Bengaluru’s revamped waste collection system will be powered by 4,881 vehicles and 12,972 personnel, increasing the city’s waste collection capacity to nearly 9,000 tonnes a day, which is about 3,000 tonnes more than the volume currently generated daily.",
+      "background": "Urban local bodies in major metropolitan cities are continuously upgrading their solid waste management infrastructure to handle rising waste generation and comply with environmental mandates.",
+      "examRelevance": "Bengaluru revamped waste collection capacity = nearly 9,000 tonnes per day",
+      "tags": [
+        "Bengaluru",
+        "Waste Management",
+        "Civic Infrastructure"
+      ],
+      "source": {
+        "title": "4,881 vehicles, 12,972 personnel to power Bengaluru’s revamped waste collection system",
+        "url": "https://www.thehindu.com/news/cities/bangalore/4881-vehicles-12972-personnel-to-power-bengalurus-revamped-waste-collection-system/article71807798.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q56",
+      "question": "Which native of Keralam recently clinched his fifth Ironman title in an international event?",
+      "options": [
+        "Rupesh",
+        "Anish Gawande",
+        "Sobhandeb Chattopadhyay",
+        "Abhijeet Dipke"
+      ],
+      "answerIndex": 0,
+      "category": "Sports",
+      "explanation": "Rupesh, a native of Keralam, successfully clinched his fifth Ironman title at an international triathlon event. The competition faced unique challenges as organizers had to cancel the 3.8 km swimming segment due to rough sea conditions.",
+      "background": "The Ironman triathlon is widely considered one of the most grueling one-day sporting events in the world, consisting of swimming, cycling, and running segments held across various global destinations.",
+      "examRelevance": "Rupesh clinched his 5th Ironman title.",
+      "tags": [
+        "Ironman",
+        "Rupesh",
+        "Sports"
+      ],
+      "source": {
+        "title": "Keralam native Rupesh clinches fifth Ironman title",
+        "url": "https://www.thehindu.com/news/national/kerala/keralam-native-rupesh-clinches-fifth-ironman-title/article71794898.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q57",
+      "question": "Which horse won the Ashoka Chakra Cup according to recent racing news?",
+      "options": [
+        "Storm Bound",
+        "Frederika",
+        "Royal Command",
+        "Magnificent"
+      ],
+      "answerIndex": 1,
+      "category": "Sports",
+      "explanation": "Frederika claimed the prestigious Ashoka Chakra Cup in recent racing events covered under sports news.",
+      "background": "Named after gallantry awards or historical insignia, major racing cups are fiercely contested events in Indian turf racing calendars.",
+      "examRelevance": "Frederika = Winner of the Ashoka Chakra Cup.",
+      "tags": [
+        "Frederika",
+        "Ashoka Chakra Cup",
+        "Horse Racing",
+        "Sports"
+      ],
+      "source": {
+        "title": "Frederika claims the Ashoka Chakra Cup",
+        "url": "https://www.thehindu.com/sport/races/frederika-claims-the-ashoka-chakra-cup/article71804505.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q58",
+      "question": "Which public sector undertaking has recently become the first Railway PSU to attain Maharatna status?",
+      "options": [
+        "IRCON",
+        "RITES",
+        "RVNL",
+        "IRFC"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Indian Railway Finance Corporation (IRFC) has become the first Railway PSU to achieve Maharatna status. It also achieved the distinction of becoming the fastest company to attain Maharatna status since the category was introduced in February 2010.",
+      "background": "The Maharatna status is granted by the Central Government to select Central Public Sector Enterprises (CPSEs) to enhance their financial autonomy and empower them to expand their operations globally.",
+      "examRelevance": "IRFC = First Railway PSU to get Maharatna status.",
+      "tags": [
+        "IRFC",
+        "Maharatna",
+        "Railways",
+        "PSU"
+      ],
+      "source": {
+        "title": "IRFC becomes first Railway PSU to get Maharatna status",
+        "url": "https://www.thehindu.com/business/irfc-becomes-first-railway-psu-to-get-maharatna-status/article71805501.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q59",
+      "question": "Which railway construction model was introduced by Minister Ashwini Vaishnaw for building a fast subway that prevents waterlogging?",
+      "options": [
+        "Delhi model",
+        "Jaipur model",
+        "Mumbai model",
+        "Kolkata model"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "Railway Minister Ashwini Vaishnaw introduced a faster construction model named after Jaipur for building a new subway in 6.5 hours that is specifically engineered not to fill up with rainwater, preventing waterlogging.",
+      "background": "Innovative rapid infrastructure construction techniques deployed by Indian Railways minimize traffic disruption and solve chronic urban engineering challenges like waterlogging during monsoons.",
+      "examRelevance": "No water-logging subway built in 6.5 hours named after Jaipur model",
+      "tags": [
+        "Ashwini Vaishnaw",
+        "Indian Railways",
+        "Jaipur Model"
+      ],
+      "source": {
+        "title": "Railway builds 'no water-logging' subway in 6.5 hrs",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/railways/railways-builds-a-new-subway-in-6-5-hours-which-will-not-fill-up-with-rainwater-ashwini-vaishnaw-introduces-a-faster-construction-model-which-also-prevents-jaipur/articleshow/136682958.cms"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q60",
+      "question": "Which military group or faction threatened Saudi Arabia's capital towers and Jeddah port in response to strikes on Hodeidah port?",
+      "options": [
+        "Al-Shabaab",
+        "Houthis",
+        "Hezbollah",
+        "Hamas"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Yemen’s Houthi movement threatened Saudi Arabia's capital towers and Jeddah port, with military spokesman Yahya Saree declaring Jeddah port a 'legitimate target' in response to Saudi strikes on Hodeidah port.",
+      "background": "Regional tensions involving militant groups in Yemen continue to pose security risks to vital commercial shipping lanes and infrastructure in the Red Sea region.",
+      "examRelevance": "Yemen's Houthis = Threatened Jeddah port and Saudi capital towers.",
+      "tags": [
+        "Houthis",
+        "Yemen",
+        "Saudi Arabia",
+        "International"
+      ],
+      "source": {
+        "title": "Yemen’s Houthis threaten Saudi capital's towers, Jeddah port",
+        "url": "https://www.thehindu.com/news/international/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/article71805290.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q61",
+      "question": "Who was elected as the president of the Indian Medical Association (IMA) Kalaburagi branch?",
+      "options": [
+        "Mallikarjun Patil",
+        "Sanjeev Patil",
+        "Basavaraj Patil",
+        "Veeresh Patil"
+      ],
+      "answerIndex": 1,
+      "category": "Appointments",
+      "explanation": "Sanjeev Patil was elected as the president of the Indian Medical Association (IMA) Kalaburagi branch.",
+      "background": "The Indian Medical Association is the national voluntary organization of doctors practicing modern scientific medicine in India, holding regular organizational elections at local and state levels.",
+      "examRelevance": "Sanjeev Patil = Elected president of IMA Kalaburagi branch.",
+      "tags": [
+        "Sanjeev Patil",
+        "IMA",
+        "Kalaburagi",
+        "Appointments"
+      ],
+      "source": {
+        "title": "Sanjeev Patil elected president of IMA Kalaburagi branch",
+        "url": "https://www.thehindu.com/news/national/karnataka/sanjeev-patil-elected-president-of-ima-kalaburagi-branch/article71804562.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q62",
+      "question": "Which entity in Keralam launched 'KITE Maps', an open-source digital atlas mapping all schools?",
+      "options": [
+        "KITE",
+        "General Education Department",
+        "KSHEC",
+        "Kerala State IT Mission"
+      ],
+      "answerIndex": 0,
+      "category": "Science & Tech",
+      "explanation": "KITE Maps, built on a FOSS platform, was launched by Minister for General Education N. Samsudheen to map all schools on an open-source digital atlas in Keralam.",
+      "background": "KITE (Kerala Infrastructure and Technology Education) leverages Free and Open Source Software (FOSS) to drive digital initiatives in the state's educational institutions.",
+      "examRelevance": "KITE Maps = Open-source digital atlas mapping all schools in Keralam.",
+      "tags": [
+        "KITE Maps",
+        "Keralam",
+        "FOSS",
+        "Digital Atlas"
+      ],
+      "source": {
+        "title": "Keralam maps all schools on open-source digital atlas",
+        "url": "https://www.thehindu.com/news/national/kerala/keralam-maps-all-schools-on-open-source-digital-atlas/article71800935.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q63",
+      "question": "Odisha has expanded its industrial focus from four traditional sectors to how many sectors while shifting focus from ease to speed of doing business?",
+      "options": [
+        "14",
+        "20",
+        "8",
+        "10"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Odisha has expanded its industrial focus from four traditional sectors to 14 sectors as part of its strategic shift from the ease of doing business to the speed of doing business.",
+      "background": "State governments in eastern India are aggressively revamping industrial policies to diversify manufacturing bases beyond traditional metal and mining sectors into emerging high-growth industries.",
+      "examRelevance": "Odisha expanded industrial focus sectors from 4 to 14",
+      "tags": [
+        "Odisha",
+        "Ease of Doing Business",
+        "Industry"
+      ],
+      "source": {
+        "title": "‘Odisha shifts focus from ease to speed of doing business’",
+        "url": "https://www.thehindu.com/business/odisha-shifts-focus-from-ease-to-speed-of-doing-business/article71807792.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q64",
+      "question": "How many people were reported killed in the massive blast at the Prva Iskra Baric explosives factory in Serbia?",
+      "options": [
+        "25",
+        "5",
+        "11",
+        "19"
+      ],
+      "answerIndex": 2,
+      "category": "International",
+      "explanation": "An explosion and a series of detonations at the Prva Iskra Baric explosives factory in Serbia resulted in 11 deaths and over 1,600 injuries, damaging parts of the town home to 6,000 residents.",
+      "background": "Industrial accidents in ammunition and explosives manufacturing facilities pose severe safety hazards, necessitating emergency evacuations and international news attention.",
+      "examRelevance": "Prva Iskra Baric explosives factory blast in Serbia killed 11 people",
+      "tags": [
+        "Serbia",
+        "Factory Blast",
+        "Industrial Accident"
+      ],
+      "source": {
+        "title": "11 killed, over 1,600 injured in huge blast at Serbian explosives factory",
+        "url": "https://www.thehindu.com/news/international/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations/article71807113.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q65",
+      "question": "D.K. Shivakumar launched an integrated renewable energy project involving solar, wind, and hydel power generation in which district?",
+      "options": [
+        "Kalaburagi",
+        "Ballari",
+        "Belagavi",
+        "Yadgir"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "Karnataka Deputy Chief Minister D.K. Shivakumar launched a historic integrated renewable energy project in Belagavi that involves electricity generation through a combination of solar, wind, and hydel power.",
+      "background": "Hybrid renewable energy projects integrate multiple clean sources to optimize land use, ensure better capacity utilization factors, and accelerate the transition toward green energy.",
+      "examRelevance": "Integrated renewable energy project (solar, wind, hydel) launched in = Belagavi, Karnataka",
+      "tags": [
+        "Renewable Energy",
+        "Belagavi",
+        "D.K. Shivakumar"
+      ],
+      "source": {
+        "title": "Karnataka Chief Minister D.K. Shivakumar launches integrated renewable energy project in Belagavi",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-dk-shivakumar-launches-integrated-renewable-energy-project-in-belagavi/article71808190.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q66",
+      "question": "Which city's corporation capped its streetlight expenditure funds after an RTI revealed ₹33 crore was spent over the last six financial years?",
+      "options": [
+        "Chennai Corporation",
+        "Hyderabad Municipal Corporation",
+        "Bengaluru Mahanagara Palike",
+        "Kochi Corporation"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Kochi Corporation capped its streetlight funds after an RTI inquiry revealed that ₹33 crore had been spent towards the installation, repair, and maintenance of streetlights over the previous six financial years.",
+      "background": "Urban local bodies utilize Right to Information (RTI) disclosures and municipal audits to monitor civic expenditure and implement fiscal controls on infrastructure upkeep.",
+      "examRelevance": "Kochi Corporation capped streetlight funds after scrutiny of ₹33 crore expenditure.",
+      "tags": [
+        "Kochi Corporation",
+        "Streetlights",
+        "RTI"
+      ],
+      "source": {
+        "title": "Kochi Corporation caps streetlight funds as ₹33 crore spent over last six financial years comes under scanner",
+        "url": "https://www.thehindu.com/news/cities/Kochi/kochi-corporation-caps-streetlight-funds-as-33-crore-spent-over-last-six-financial-years-comes-under-scanner/article71794424.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q67",
+      "question": "Who was named in Delhi's squad for the Vijay Hazare Trophy, continuing a family cricketing legacy?",
+      "options": [
+        "Aaryavir Sehwag",
+        "Samarth Dravid",
+        "Arjun Tendulkar",
+        "Angkrish Raghuvanshi"
+      ],
+      "answerIndex": 0,
+      "category": "Sports",
+      "explanation": "Aaryavir Sehwag, son of former Indian opener Virender Sehwag, was named in Delhi's Vijay Hazare Trophy squad, with Rishabh Pant named captain.",
+      "background": "The Vijay Hazare Trophy is India's premier domestic 50-over cricket tournament, managed by the Board of Control for Cricket in India (BCCI).",
+      "examRelevance": "Aaryavir Sehwag named in Delhi's Vijay Hazare Trophy squad.",
+      "tags": [
+        "Aaryavir Sehwag",
+        "Vijay Hazare Trophy",
+        "Delhi Cricket",
+        "BCCI"
+      ],
+      "source": {
+        "title": "Sehwag's son Aaryavir to play Vijay Hazare Trophy",
+        "url": "https://economictimes.indiatimes.com/news/sports/cricket/virender-sehwags-son-aaryavir-sehwag-named-in-delhis-vijay-hazare-squad-pant-named-captain/articleshow/136556404.cms"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q68",
+      "question": "Which state's health department initiated isolation beds and a dedicated helpline following Nipah virus-related deaths reported in neighbouring Telangana?",
+      "options": [
+        "Tamil Nadu",
+        "Karnataka",
+        "Andhra Pradesh",
+        "Kerala"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "Following Nipah virus deaths in neighbouring Telangana, the Andhra Pradesh government went on high alert, setting up 56 isolation beds across six government hospitals, launching a helpline (9032384168), and planning screenings at airports and seaports.",
+      "background": "Nipah virus is a zoonotic pathogen that causes severe disease characterized by symptoms like encephalitis and respiratory illness, with high case fatality rates.",
+      "examRelevance": "Andhra Pradesh set up 56 isolation beds and a helpline following Nipah virus deaths in Telangana.",
+      "tags": [
+        "Nipah Virus",
+        "Andhra Pradesh",
+        "Telangana",
+        "Health Alert"
+      ],
+      "source": {
+        "title": "Nipah deaths in Telangana put Andhra Pradesh on alert; isolation beds, helpline set up",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/nipah-deaths-in-telangana-put-andhra-pradesh-on-alert-isolation-beds-helpline-set-up/article71790552.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q69",
+      "question": "Bart De Wever resigned from which position after failing to break a budget deadlock that lasted over a year?",
+      "options": [
+        "Prime Minister of Belgium",
+        "Chancellor of Germany",
+        "President of France",
+        "Prime Minister of Netherlands"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "Belgium’s Prime Minister Bart De Wever resigned after failing to break a budget deadlock that had plagued his government for more than a year, as confirmed by the Belgian Royal Palace.",
+      "background": "European parliamentary and coalition governments frequently face complex political stalemates over national budgets and fiscal reforms, occasionally resulting in prime ministerial resignations.",
+      "examRelevance": "Bart De Wever = Prime Minister of Belgium who resigned due to budget deadlock",
+      "tags": [
+        "Bart De Wever",
+        "Belgium",
+        "Resignation"
+      ],
+      "source": {
+        "title": "Belgium’s Prime Minister resigns after failing to break budget deadlock",
+        "url": "https://www.thehindu.com/news/international/belgiums-prime-minister-resigns-after-failing-to-break-budget-deadlock/article71808231.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q70",
+      "question": "The Supreme Court deferred petitions challenging which statutory act to January 11?",
+      "options": [
+        "UAPA Act",
+        "National Security Act",
+        "Armed Forces Special Powers Act",
+        "CAPF Act"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The Supreme Court scheduled the hearing for petitions challenging the Central Armed Police Forces (CAPF) Act for January 11, directing that ongoing cadre review exercises continue.",
+      "background": "Service matters and challenges to institutional command structures in paramilitary forces frequently involve protracted legal battles regarding promotion quotas and cadre structures.",
+      "examRelevance": "Supreme Court scheduled petitions challenging the CAPF Act for January 11.",
+      "tags": [
+        "Supreme Court",
+        "CAPF Act",
+        "Cadre Review"
+      ],
+      "source": {
+        "title": "Supreme Court to hear pleas challenging CAPF Act from January 11",
+        "url": "https://www.thehindu.com/news/national/supreme-court-to-hear-pleas-challenging-capf-act-from-january-11/article71795272.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q71",
+      "question": "Which country recently became the third nation to successfully collect dust samples from an asteroid through its space mission?",
+      "options": [
+        "India",
+        "Japan",
+        "China",
+        "Russia"
+      ],
+      "answerIndex": 2,
+      "category": "Science & Tech",
+      "explanation": "China became the third nation to collect dust from an asteroid through its Tianwen-2 mission. This milestone advances China's capabilities in deep space exploration and infrastructure development for solar system exploration.",
+      "background": "Asteroid sample-return missions provide vital insights into the primordial composition of the solar system. Previously, countries like the US and Japan accomplished similar feats.",
+      "examRelevance": "China became the third nation to collect asteroid dust via Tianwen-2 mission.",
+      "tags": [
+        "China",
+        "Asteroid",
+        "Tianwen-2",
+        "Space Exploration"
+      ],
+      "source": {
+        "title": "China becomes third nation to collect dust from an asteroid",
+        "url": "https://www.thehindu.com/sci-tech/science/china-third-nation-tianwen-2-collect-dust-asteroid-space-exploration/article71786328.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q72",
+      "question": "Which Constitutional Amendment was referenced in the Meghalaya Assembly's resolution concerning a 50% increase in parliamentary seats and a one-third reservation for women?",
+      "options": [
+        "118th Constitutional Amendment",
+        "125th Constitutional Amendment",
+        "132nd Constitutional Amendment",
+        "106th Constitutional Amendment"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Meghalaya Assembly passed a resolution to ratify the 132nd Constitutional Amendment, which deals with a 50 per cent increase in the number of seats in the Lok Sabha and state assemblies, as well as the reservation of one-third of the seats for women.",
+      "background": "State legislative ratifications are constitutionally required for major structural amendments affecting federal representation and constituency demarcations.",
+      "examRelevance": "Meghalaya Assembly ratified the 132nd Constitutional Amendment.",
+      "tags": [
+        "Meghalaya Assembly",
+        "Constitutional Amendment",
+        "Women's Reservation"
+      ],
+      "source": {
+        "title": "Meghalaya Assembly passes resolution to ratify 132nd Constitutional Amendment",
+        "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment/article71795435.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q73",
+      "question": "Which institution's student death prompted a Ministry of Education (MoE) panel to flag infrastructure gaps and lack of support systems?",
+      "options": [
+        "IIIT Hyderabad",
+        "NIT Trichy",
+        "IIIT Ranchi",
+        "IIT Delhi"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "An MoE panel probing the student death at IIIT Ranchi flagged severe infrastructure gaps and a lack of adequate support systems on campus.",
+      "background": "Student welfare and campus mental health infrastructure in premier technical institutions have increasingly drawn regulatory and ministerial scrutiny.",
+      "examRelevance": "MoE panel probing IIIT Ranchi student death flagged infrastructure and support gaps.",
+      "tags": [
+        "IIIT Ranchi",
+        "Ministry of Education",
+        "Campus Safety"
+      ],
+      "source": {
+        "title": "MoE panel probing IIIT Ranchi student death flags infrastructure gaps, lack of support systems",
+        "url": "https://www.thehindu.com/news/national/jharkhand/moe-panel-probing-iiit-ranchi-student-death-flags-infrastructure-gaps-lack-of-support-systems/article71786427.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q74",
+      "question": "Which organization's investigation into Alice Huang for alleged foreign agent violations was reported by international media?",
+      "options": [
+        "Department of Justice",
+        "CIA",
+        "Securities and Exchange Commission",
+        "FBI"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "The FBI is investigating Alice Huang for foreign agent violations, a probe separate from export control investigations involving Singapore-based cloud-computing company Megaspeed.",
+      "background": "Cross-border tech exports and foreign agent registrations are subject to rigorous national security oversight by federal agencies in the United States.",
+      "examRelevance": "FBI investigating Alice Huang for foreign agent violations.",
+      "tags": [
+        "FBI",
+        "Alice Huang",
+        "International"
+      ],
+      "source": {
+        "title": "FBI investigating Alice Huang for foreign agent violations: Report",
+        "url": "https://www.thehindu.com/news/international/fbi-investigating-alice-huang-for-foreign-agent-violations-report/article71785709.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q75",
+      "question": "Which institution called for an integrated approach across agricultural development, markets, nutrition, and environmental sustainability as global food-system goals for 2030 are off track?",
+      "options": [
+        "IFPRI",
+        "ICAR",
+        "ICRISAT",
+        "FAO"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "ICRISAT highlighted that global food-system goals for 2030 are off track and put forward five priorities calling for an integrated approach to agricultural development, markets, nutrition, and environmental sustainability.",
+      "background": "International agricultural research bodies like ICRISAT focus on dryland agriculture and food security challenges in developing nations.",
+      "examRelevance": "ICRISAT = Calls for integrated policy approach as 2030 food-system goals go off track.",
+      "tags": [
+        "ICRISAT",
+        "Food Systems",
+        "Agriculture",
+        "Environment"
+      ],
+      "source": {
+        "title": "Global food-system goals for 2030 off track; ICRISAT calls for integration of policies",
+        "url": "https://www.thehindu.com/news/national/global-food-system-goals-for-2030-off-track-icrisat-calls-for-integration-of-policies/article71802954.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q76",
+      "question": "Which tiger, captured in Gudalur in September 2026, recently escaped its enclosure at the Vandalur rescue centre?",
+      "options": [
+        "T-19",
+        "MT-4",
+        "ST-10",
+        "GFD-22"
+      ],
+      "answerIndex": 3,
+      "category": "Environment",
+      "explanation": "The tiger designated as GFD-22, which was captured in Gudalur in the Nilgiris in September 2026 and brought to the Vandalur rescue centre for observation, escaped near an enclosure, triggering a search operation involving kumki elephants.",
+      "background": "Wildlife rescue centers use alphanumeric tracking codes like GFD-22 to maintain registry details of animals captured from conflict zones before determining their rehabilitation or translocation.",
+      "examRelevance": "Tiger GFD-22 escaped from Vandalur rescue centre.",
+      "tags": [
+        "Vandalur",
+        "Tiger",
+        "GFD-22"
+      ],
+      "source": {
+        "title": "Vandalur tiger GFD-22 escape: How are tigers named?",
+        "url": "https://www.thehindu.com/news/national/chennai-vandalur-tiger-gfd-22-tiger-naming-explained/article71794861.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q77",
+      "question": "According to official figures in Telangana, over-speeding accounted for what percentage of road accident deaths in the State in 2025?",
+      "options": [
+        "88%",
+        "65%",
+        "82%",
+        "75%"
+      ],
+      "answerIndex": 0,
+      "category": "Miscellaneous",
+      "explanation": "According to transport and police data in Telangana, over-speeding accounted for 88% of road accident deaths in the State in 2025, highlighting the severe safety risks associated with speeding.",
+      "background": "Road safety analyses across Indian states consistently identify over-speeding and reckless driving as the leading causes of fatal traffic collisions on national and state highways.",
+      "examRelevance": "Over-speeding share of road accident deaths in Telangana (2025) = 88%",
+      "tags": [
+        "Road Safety",
+        "Telangana",
+        "Traffic Accidents"
+      ],
+      "source": {
+        "title": "Over-speeding accounts for 88% of road accident deaths in Telangana in 2025",
+        "url": "https://www.thehindu.com/news/national/telangana/over-speeding-accounts-for-88-of-road-accident-deaths-in-telangana-in-2025/article71807712.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q78",
+      "question": "The Central Board of Direct Taxes (CBDT) withdrew a 17-year-old tax treaty notification with which country, linked to the break-up of its erstwhile state union with Serbia?",
+      "options": [
+        "Montenegro",
+        "Slovenia",
+        "Bosnia and Herzegovina",
+        "Croatia"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "The CBDT withdrew the 2009 notification giving effect to the Double Taxation Avoidance Agreement (DTAA) with Montenegro, a move linked to the historical break-up of the state union of Serbia and Montenegro.",
+      "background": "Bilateral tax treaties often require administrative updates or formal rectifications when geopolitical boundaries and sovereign states undergo dissolution or restructuring.",
+      "examRelevance": "CBDT withdrew DTAA notification with Montenegro.",
+      "tags": [
+        "CBDT",
+        "Montenegro",
+        "DTAA"
+      ],
+      "source": {
+        "title": "Govt withdraws 17-year-old tax treaty notification with Montenegro",
+        "url": "https://www.livemint.com/economy/india-montenegro-dtaa-cbdt-withdraws-tax-treaty-notification-11796814169708.html"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q79",
+      "question": "During the Canada-India hackathon, External Affairs Minister S. Jaishankar highlighted the potential of responsible AI. How many young innovators from India and Canada participated in the event?",
+      "options": [
+        "50",
+        "30",
+        "40",
+        "20"
+      ],
+      "answerIndex": 2,
+      "category": "Science & Tech",
+      "explanation": "External Affairs Minister S. Jaishankar highlighted the potential of responsible AI at a Canada-India hackathon which brought together 40 young innovators from India and Canada to develop AI-based solutions to shared healthcare challenges.",
+      "background": "Bilateral innovation challenges and hackathons between India and partner countries like Canada foster technological cooperation in critical fields such as artificial intelligence and healthcare.",
+      "examRelevance": "Canada-India AI hackathon participants = 40 young innovators",
+      "tags": [
+        "S. Jaishankar",
+        "Artificial Intelligence",
+        "Canada-India"
+      ],
+      "source": {
+        "title": "External Affairs Minister Jaishankar highlights potential of responsible AI at Canada-India hackathon",
+        "url": "https://www.thehindu.com/news/national/external-affairs-minister-jaishankar-highlights-potential-of-responsible-ai-at-canada-india-hackathon/article71808070.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q80",
+      "question": "Which historical site in Gujarat has been recognised as the 'Best Tourism Village 2026' by UN Tourism?",
+      "options": [
+        "Dholavira",
+        "Lothal",
+        "Modhera",
+        "Champaner"
+      ],
+      "answerIndex": 0,
+      "category": "Awards & Honours",
+      "explanation": "Dholavira in Gujarat has been officially recognised as the 'Best Tourism Village 2026' by UN Tourism. The announcement was made during the Second UN Tourism Conference on Tourism for Rural Development, Best Tourism Villages 2026.",
+      "background": "Dholavira is also a UNESCO World Heritage Site renowned for its well-preserved Harappan city planning, water management systems, and multi-layered fortifications.",
+      "examRelevance": "Dholavira (Gujarat) = Best Tourism Village 2026 by UN Tourism.",
+      "tags": [
+        "Dholavira",
+        "UN Tourism",
+        "Gujarat",
+        "Best Tourism Village"
+      ],
+      "source": {
+        "title": "Dholavira in Gujarat recognised as ‘Best Tourism Village 2026’ by UN Tourism",
+        "url": "https://www.thehindu.com/news/national/gujarat/dholavira-in-gujarat-recognised-as-best-tourism-village-2026-by-un-tourism/article71804653.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q81",
+      "question": "Which Indian manufacturing firm emerged as the largest paperboard manufacturer in India following a ₹3,500 crore acquisition of a Century Pulp and Paper (CPP) facility?",
+      "options": [
+        "ITC",
+        "Adani Enterprises",
+        "Reliance Industries",
+        "Tata Steel"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "ITC emerged as the largest paperboard manufacturer in India following its acquisition of a CPP facility in Uttarakhand worth ₹3,500 crore, with plans to unlock further value through capacity debottlenecking.",
+      "background": "Strategic acquisitions in the packaging and paperboard sector help large conglomerates expand their sustainable packaging footprint.",
+      "examRelevance": "ITC became India's largest paperboard manufacturer after acquiring Uttarakhand CPP unit for ₹3,500 crore.",
+      "tags": [
+        "ITC",
+        "CPP Acquisition",
+        "Paperboard",
+        "Economy"
+      ],
+      "source": {
+        "title": "ITC plans to unlock more value from ₹3,500 cr CPP acquisition",
+        "url": "https://www.thehindu.com/business/Industry/itc-mulls-tweaks-to-raise-output-of-cpp-unit-enhance-quality/article71780961.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q82",
+      "question": "Which tribal deity's temple in Andhra Pradesh is being protected from submergence due to the Polavaram project construction?",
+      "options": [
+        "Mutyalamma",
+        "Samalamma",
+        "Poleramma",
+        "Gandipochamma"
+      ],
+      "answerIndex": 0,
+      "category": "Art & Culture",
+      "explanation": "The Andhra Pradesh Water Resources Minister directed officials to consult pontiffs and follow Agama traditions to protect the tribal deity Gandipochamma's temple from submergence caused by the Polavaram irrigation project.",
+      "background": "Large irrigation projects often require specialized engineering and heritage preservation efforts to safeguard culturally and spiritually significant local shrines from rising reservoir waters.",
+      "examRelevance": "Andhra Pradesh government is taking steps to protect the Gandipochamma temple from Polavaram project submergence.",
+      "tags": [
+        "Gandipochamma Temple",
+        "Polavaram Project",
+        "Andhra Pradesh",
+        "Agama Traditions"
+      ],
+      "source": {
+        "title": "Andhra Pradesh to protect tribal deity Gandipochamma’s temple from Polavaram submergence",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-to-protect-tribal-deity-gandipochammas-temple-from-polavaram-submergence/article71790420.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q83",
+      "question": "The Supreme Court set aside a Madras High Court order that sought to summon court witnesses in an illegal telephone exchange case involving which former Union Minister?",
+      "options": [
+        "A. Raja",
+        "P. Chidambaram",
+        "Dayanidhi Maran",
+        "T.R. Baalu"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Supreme Court set aside a Madras High Court order to summon court witnesses in the illegal telephone exchange case against Dayanidhi Maran, which pertained to his tenure as Union Minister for Communications and Information Technology between 2004 and 2007.",
+      "background": "Criminal proceedings involving high-profile political figures frequently reach apex court scrutiny regarding procedural correctness and evidence standards.",
+      "examRelevance": "Supreme Court set aside Madras HC order in Dayanidhi Maran illegal telephone exchange case.",
+      "tags": [
+        "Dayanidhi Maran",
+        "Supreme Court",
+        "Madras High Court",
+        "Polity"
+      ],
+      "source": {
+        "title": "Supreme Court sets aside Madras HC order to summon court witnesses in Dayanidhi Maran’s illegal telephone exchange case",
+        "url": "https://www.thehindu.com/news/national/supreme-court-sets-aside-madras-hc-order-to-summon-court-witnesses-in-dayanidhi-marans-illegal-telephone-exchange-case/article71785989.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q84",
+      "question": "Which high-ranking Indian naval officer recently emphasized that while the Navy is technology-intensive, people remain at the heart of everything?",
+      "options": [
+        "Admiral Dinesh K. Tripathi",
+        "Admiral Krishna Swaminathan",
+        "Admiral R. Hari Kumar",
+        "Admiral Sunil Lanba"
+      ],
+      "answerIndex": 1,
+      "category": "Defence",
+      "explanation": "Admiral Krishna Swaminathan noted that despite the Indian Navy becoming increasingly technology-intensive, human personnel remain at the core of its operations and capability development.",
+      "background": "Modern naval modernization programs focus heavily on indigenous technology, artificial intelligence, and advanced platforms while maintaining emphasis on professional human resource training.",
+      "examRelevance": "Admiral Krishna Swaminathan spoke on human-centric technology in the Indian Navy.",
+      "tags": [
+        "Indian Navy",
+        "Krishna Swaminathan",
+        "Defence"
+      ],
+      "source": {
+        "title": "Indian Navy is technology-intensive, yet people remain at heart of everything: Admiral Krishna Swaminathan",
+        "url": "https://www.thehindu.com/news/national/telangana/indian-navy-is-technology-intensive-yet-people-remain-at-heart-of-everything-admiral-krishna-swaminathan/article71794738.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q85",
+      "question": "Which country recently proposed a new Ganges water pact and sought a guarantee clause to prevent deprivation as the existing treaty nears expiry?",
+      "options": [
+        "Nepal",
+        "Bangladesh",
+        "Pakistan",
+        "Bhutan"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Bangladesh proposed a new Ganges water pact ahead of the December 12 expiry of the current treaty, requesting a specific guarantee clause to prevent water deprivation during the dry season.",
+      "background": "The Ganges Water Treaty, signed in 1996, governs water sharing during the dry season between India and Bangladesh and lacks an automatic renewal clause.",
+      "examRelevance": "Bangladesh proposed a new Ganges water pact ahead of the December 12 treaty expiration.",
+      "tags": [
+        "Bangladesh",
+        "Ganges Water Treaty",
+        "Water Sharing"
+      ],
+      "source": {
+        "title": "Bangladesh proposes new Ganges water pact, seeks guarantee clause to prevent 'deprivation'",
+        "url": "https://www.thehindu.com/news/international/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation/article71795069.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q86",
+      "question": "What is the estimated cost of the modern hockey turf for which the foundation stone was laid by Chief Minister Naidu in Kuppam?",
+      "options": [
+        "₹7.50 crore",
+        "₹5.50 crore",
+        "₹1.25 crore",
+        "₹3.25 crore"
+      ],
+      "answerIndex": 3,
+      "category": "Sports",
+      "explanation": "Andhra Pradesh Chief Minister N. Chandrababu Naidu laid the foundation stone for three industrial projects worth ₹2,314 crore in Kuppam, launched 122 road works worth ₹72.55 crore, and laid the foundation stone for a modern hockey turf costing ₹3.25 crore.",
+      "background": "Grassroots sports infrastructure development, including modern synthetic turf installation, is part of Andhra Pradesh's push to enhance athletic training facilities in non-metro regions.",
+      "examRelevance": "Modern hockey turf foundation in Kuppam cost = ₹3.25 crore",
+      "tags": [
+        "Hockey Turf",
+        "Kuppam",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "Andhra Pradesh CM lays stone for three industrial projects worth ₹2,314 crore in Kuppam",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-lays-stone-for-three-industrial-projects-worth-2314-crore-in-kuppam/article71807813.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q87",
+      "question": "D.S. Chougale, who emphasized that writers must bear social responsibility, is a recipient of which award?",
+      "options": [
+        "Padma Shri",
+        "Jnanapith Award",
+        "Rajyotsava Award",
+        "Sahitya Akademi Award"
+      ],
+      "answerIndex": 2,
+      "category": "Awards & Honours",
+      "explanation": "D.S. Chougale is a Rajyotsava award winner who recently spoke on the social responsibility of writers in Karnataka.",
+      "background": "The Rajyotsava Prashasti is the second-highest civilian honour of the State of Karnataka, awarded annually during the Kannada Rajyotsava celebrations.",
+      "examRelevance": "D.S. Chougale is a Rajyotsava award winner.",
+      "tags": [
+        "D.S. Chougale",
+        "Rajyotsava Award",
+        "Karnataka"
+      ],
+      "source": {
+        "title": "Writers must bear social responsibility, says D. S. Chougale",
+        "url": "https://www.thehindu.com/news/national/karnataka/writers-must-bear-social-responsibility-says-d-s-chougale/article71785713.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q88",
+      "question": "Vijayawada is gearing up to host which edition of its annual book festival starting from January 1?",
+      "options": [
+        "31st",
+        "37th",
+        "42nd",
+        "25th"
+      ],
+      "answerIndex": 1,
+      "category": "Art & Culture",
+      "explanation": "Vijayawada is gearing up for the 37th edition of its book festival starting from January 1. Representatives highlighted the event's significant role in promoting a reading culture among youngsters and the general public.",
+      "background": "Regional book festivals in Andhra Pradesh are major cultural fixtures that bring together publishers, authors, and readers to foster literature appreciation.",
+      "examRelevance": "Vijayawada Book Festival 37th edition commences January 1",
+      "tags": [
+        "Vijayawada Book Festival",
+        "Literature",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "Vijayawada gears up for 37th edition of book festival from January 1",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/vijayawada-gears-up-for-37th-edition-of-book-festival-from-january-1/article71808053.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q89",
+      "question": "Which state recently announced plans to establish 'She Marts' integrated with 'Akka Cafes' to economically empower rural women through Self-Help Groups?",
+      "options": [
+        "Karnataka",
+        "Kerala",
+        "Telangana",
+        "Andhra Pradesh"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "The Karnataka government announced plans to set up 'She Marts' featuring 'Akka Cafes' inside to provide dedicated marketing and commercial spaces for products made by women's Self-Help Groups (SHGs) from rural areas.",
+      "background": "This initiative is designed to strengthen women-led micro-enterprises and improve financial independence in rural communities.",
+      "examRelevance": "Karnataka government plans She Marts with Akka Cafe to empower rural women SHGs.",
+      "tags": [
+        "Karnataka",
+        "She Marts",
+        "Akka Cafe",
+        "Women Empowerment"
+      ],
+      "source": {
+        "title": "Karnataka plans She Marts with Akka Cafe inside to empower rural women",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-plans-she-marts-with-akka-cafe-inside-to-empower-rural-women/article71790447.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q90",
+      "question": "Which city's Mahalaxmi Racecourse recently made headlines for traffic advisories issued due to music concerts by artist Fred Again?",
+      "options": [
+        "Mumbai",
+        "Chennai",
+        "Hyderabad",
+        "Bengaluru"
+      ],
+      "answerIndex": 0,
+      "category": "Miscellaneous",
+      "explanation": "Mumbai Police issued a two-day traffic advisory cautioning motorists to avoid areas around Mahalaxmi Racecourse, Haji Ali, and Keshavrao Khadye Marg due to concerts by artist Fred Again.",
+      "background": "Major entertainment events in metropolitan areas frequently require extensive traffic management and advisory notifications to curb urban congestion.",
+      "examRelevance": "Mumbai Police issued traffic advisories around Mahalaxmi Racecourse for Fred Again concerts.",
+      "tags": [
+        "Fred Again",
+        "Mahalaxmi Racecourse",
+        "Mumbai Police",
+        "Traffic Advisory"
+      ],
+      "source": {
+        "title": "Two-day traffic advisory issued for Fred Again’s concerts at Mahalaxmi Racecourse",
+        "url": "https://www.thehindu.com/news/cities/mumbai/two-day-traffic-advisory-issued-for-fred-agains-concerts-at-mahalaxmi-racecourse/article71790603.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q91",
+      "question": "Who has been appointed as the Chief Financial Officer (CFO) of Air India, drawing from his experience as a former Singapore Airlines executive?",
+      "options": [
+        "Harish Parvathaneni",
+        "Balagopal Kunduvara",
+        "Sunil Kumar",
+        "Gadi Eisenkot"
+      ],
+      "answerIndex": 1,
+      "category": "Appointments",
+      "explanation": "Air India appointed former Singapore Airlines executive Balagopal Kunduvara as its new Chief Financial Officer (CFO). The appointment comes as part of the airline's ongoing restructuring and leadership expansion.",
+      "background": "Air India, now under the Tata Group umbrella, has been actively revamping its leadership ranks with seasoned international aviation veterans.",
+      "examRelevance": "Balagopal Kunduvara appointed as Air India CFO.",
+      "tags": [
+        "Air India",
+        "Balagopal Kunduvara",
+        "Appointments"
+      ],
+      "source": {
+        "title": "Air India taps ex-Singapore Airlines executive as CFO",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-appoints-former-singapore-airlines-executive-balagopal-kunduvara-as-cfo/articleshow/136520237.cms"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q92",
+      "question": "Which country's citizen was among the 13 injured in a Houthi drone or missile attack targeting a tower in Riyadh, Saudi Arabia?",
+      "options": [
+        "Nepal",
+        "Bangladesh",
+        "Sri Lanka",
+        "India"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "An Indian national was among 13 people injured when a Houthi strike hit a tower in Riyadh, Saudi Arabia. The casualties included citizens from Saudi Arabia, Syria, Egypt, India, Yemen, Tunisia, and Palestine.",
+      "background": "Yemen's Houthi movement has frequently launched cross-border projectile and drone attacks targeting infrastructure in Gulf nations during regional conflicts.",
+      "examRelevance": "Indian national injured in Houthi attack in Riyadh, Saudi Arabia.",
+      "tags": [
+        "Houthi Attack",
+        "Riyadh",
+        "Indian National"
+      ],
+      "source": {
+        "title": "Indian among 13 injured in Houthi attack in Saudi Arabia’s Riyadh",
+        "url": "https://www.thehindu.com/news/international/yemens-houthis-struck-a-tower-in-riyadh/article71794095.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q93",
+      "question": "According to India's Envoy to the UN, Harish Parvathaneni, how many Indian seafarers have been killed this year in attacks on commercial shipping in West Asia and the Black Sea?",
+      "options": [
+        "15 seafarers",
+        "25 seafarers",
+        "20 seafarers",
+        "10 seafarers"
+      ],
+      "answerIndex": 2,
+      "category": "International",
+      "explanation": "India's Envoy to the UN, Harish Parvathaneni, stated that 20 Indian seafarers have been killed in attacks on commercial shipping in West Asia and the Black Sea this year.",
+      "background": "Geopolitical conflicts in vital maritime trade chokepoints like the Red Sea, Hormuz, and the Black Sea pose severe security risks to international merchant shipping crews.",
+      "examRelevance": "20 Indian seafarers killed in shipping attacks in West Asia and Black Sea this year, per UN Envoy.",
+      "tags": [
+        "Harish Parvathaneni",
+        "UN",
+        "Indian Seafarers",
+        "International"
+      ],
+      "source": {
+        "title": "Iran responsible for killing of Indian seafarers in Hormuz: U.S. Envoy to UN",
+        "url": "https://www.thehindu.com/news/international/iran-responsible-for-killing-of-indian-seafarers-in-hormuz-us-envoy-to-un/article71786375.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q94",
+      "question": "Which country's state actors were identified by the U.K. as likely responsible for a July cyberattack that disrupted a British company?",
+      "options": [
+        "Iran",
+        "Russia",
+        "China",
+        "North Korea"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "The United Kingdom stated that Iranian state actors were likely responsible for a July cyberattack that disrupted operations at a British company. This incident forms part of a series of mysterious cyberattacks globally, including attacks on European supermarket refrigeration systems.",
+      "background": "State-sponsored cyberattacks have become a major geopolitical security concern, leading Western nations to formally attribute malicious digital operations to specific intelligence agencies.",
+      "examRelevance": "U.K. attributed July cyberattack on British company to Iranian State actors.",
+      "tags": [
+        "Cyberattack",
+        "UK",
+        "Iran"
+      ],
+      "source": {
+        "title": "U.K. says Iranian State actors likely carried out July cyberattack that disrupted a British company",
+        "url": "https://www.thehindu.com/news/international/uk-says-iranian-state-actors-likely-carried-out-july-cyberattack-that-disrupted-a-british-company/article71795156.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q95",
+      "question": "The Asian Infrastructure Investment Bank (AIIB) recently signed green financing agreements worth how much with 7 Indian institutions for renewable energy?",
+      "options": [
+        "USD 500 million",
+        "USD 750 million",
+        "USD 1.25 billion",
+        "USD 1.0 billion"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "The Asian Infrastructure Investment Bank (AIIB) signed green deals worth USD 1.25 billion with 7 Indian institutions. The financing agreements are aimed at boosting renewable energy infrastructure in India.",
+      "background": "AIIB is a multilateral development bank focused on improving economic and social outcomes in Asia, with India being one of its largest borrowing members.",
+      "examRelevance": "AIIB signed USD 1.25 billion green financing deals with 7 Indian institutions.",
+      "tags": [
+        "AIIB",
+        "Green Deals",
+        "Renewable Energy",
+        "Economy"
+      ],
+      "source": {
+        "title": "AIIB signs $1.25B green deals with 7 Indian firms",
+        "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/aiib-signs-usd-1-25-billion-financing-agreements-with-7-indian-institutions-for-renewable-energy/articleshow/136522059.cms"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q96",
+      "question": "How many industrial projects worth ₹2,314 crore had their foundation stones laid by Chief Minister N. Chandrababu Naidu in Kuppam?",
+      "options": [
+        "Four",
+        "Three",
+        "Two",
+        "One"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "Andhra Pradesh Chief Minister N. Chandrababu Naidu laid the foundation stone for three industrial projects worth ₹2,314 crore in Kuppam, alongside inaugurating road works and a hockey turf.",
+      "background": "Industrial project foundations in regional hubs like Kuppam are part of Andhra Pradesh's broader strategy to decentralize industrial growth and attract manufacturing investments.",
+      "examRelevance": "Three industrial projects worth ₹2,314 crore initiated in Kuppam",
+      "tags": [
+        "Chandrababu Naidu",
+        "Industrial Projects",
+        "Kuppam"
+      ],
+      "source": {
+        "title": "Andhra Pradesh CM lays stone for three industrial projects worth ₹2,314 crore in Kuppam",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-lays-stone-for-three-industrial-projects-worth-2314-crore-in-kuppam/article71807813.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q97",
+      "question": "What is the name of the Army Chief-reviewed innovation event where 32 shortlisted innovations were examined for potential industry sharing?",
+      "options": [
+        "Inno-Yoddha 2026-27",
+        "Defence Innovation Samman",
+        "Army Tech-Expo 2026",
+        "Bharat Military Hackathon"
+      ],
+      "answerIndex": 0,
+      "category": "Defence",
+      "explanation": "The Army chief reviewed 32 shortlisted innovations at Inno-Yoddha 2026-27, out of which 17 innovations were selected for sharing with industry partners for further development and production.",
+      "background": "Inno-Yoddha acts as a key platform for the Indian Army to harness indigenous technological solutions and promote Atmanirbharta (self-reliance) in defence equipment.",
+      "examRelevance": "Inno-Yoddha 2026-27 = Army innovation review platform for indigenous defence tech.",
+      "tags": [
+        "Inno-Yoddha",
+        "Indian Army",
+        "Defence Innovations",
+        "Atmanirbharta"
+      ],
+      "source": {
+        "title": "Army chief reviews 32 shortlisted innovations at Inno-Yoddha 2026-27",
+        "url": "https://www.thehindu.com/news/national/army-chief-reviews-32-shortlisted-innovations-at-inno-yoddha-2026-27/article71804909.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q98",
+      "question": "Who ceased to be a Trustee at Sir Ratan Tata Trust (SRTT) following reports of alleged anti-trust activities?",
+      "options": [
+        "Ratan Tata",
+        "Noel Tata",
+        "Cyrus Mistry",
+        "Venu Srinivasan"
+      ],
+      "answerIndex": 3,
+      "category": "Appointments",
+      "explanation": "Venu Srinivasan ceased to be a Trustee at Sir Ratan Tata Trust (SRTT). Sources indicated he was unlikely to be reappointed due to alleged anti-trust activities and animosity towards Tata Trusts Chairman Noel Tata.",
+      "background": "Tata Trusts form the core philanthropic heart of the Tata group, owning a significant majority stake in Tata Sons, the holding company of Tata companies.",
+      "examRelevance": "Venu Srinivasan ceased to be Trustee at SRTT",
+      "tags": [
+        "Venu Srinivasan",
+        "SRTT",
+        "Tata Trusts"
+      ],
+      "source": {
+        "title": "Venu Srinivasan ceases to be Trustee at SRTT",
+        "url": "https://www.thehindu.com/business/Industry/venu-srinivasan-ceases-to-be-trustee-at-srtt/article71808308.ece"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q99",
+      "question": "Which pharmaceutical major announced the completion of its acquisition of US-based Organon Co?",
+      "options": [
+        "Lupin",
+        "Sun Pharma",
+        "Cipla",
+        "Dr. Reddy's Laboratories"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Sun Pharmaceutical Industries announced the successful completion of its acquisition of the US-based Organon Co.",
+      "background": "Indian pharmaceutical giants routinely engage in cross-border acquisitions to strengthen their global footprint and diversify their product portfolios.",
+      "examRelevance": "Sun Pharma = Completed acquisition of US-based Organon Co.",
+      "tags": [
+        "Sun Pharma",
+        "Organon Co",
+        "Healthcare",
+        "Acquisition"
+      ],
+      "source": {
+        "title": "Sun Pharma completes acquisition of Organon Co",
+        "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/sun-pharmaceutical-completes-acquisition-of-us-based-organon-co/articleshow/136658976.cms"
+      }
+    },
+    {
+      "id": "weekly-2026-W50-q100",
+      "question": "Which horse claimed victory in the Gaitform Calcutta 2000 Guineas?",
+      "options": [
+        "Saiko",
+        "Saint Sizzle",
+        "Staria",
+        "Black Irish"
+      ],
+      "answerIndex": 0,
+      "category": "Sports",
+      "explanation": "Saiko successfully claimed the title in the Gaitform Calcutta 2000 Guineas horse racing event.",
+      "background": "The Royal Calcutta Turf Club hosts historic classic events like the Calcutta 2000 Guineas, drawing premier thoroughbred horses and jockeys from across the country.",
+      "examRelevance": "Gaitform Calcutta 2000 Guineas winner = Saiko",
+      "tags": [
+        "Horse Racing",
+        "Saiko",
+        "Calcutta 2000 Guineas"
+      ],
+      "source": {
+        "title": "Saiko claims the Gaitform Calcutta 2000 Guineas",
+        "url": "https://www.thehindu.com/sport/races/saiko-claims-the-gaitform-calcutta-2000-guineas/article71807854.ece"
+      }
+    }
+  ]
+}
