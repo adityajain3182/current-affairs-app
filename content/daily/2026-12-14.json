@@ -1,0 +1,756 @@
+{
+  "id": "daily-2026-12-14",
+  "type": "daily",
+  "date": "2026-12-14",
+  "title": "Current Affairs — 14 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-14-q1",
+      "question": "Which company recently inaugurated a ₹250 crore, 500-tonne plant in Hyderabad and announced plans to reach 5,000 tonnes of rare earth magnet capacity by 2029?",
+      "options": [
+        "Midwest Energy",
+        "Olectra Greentech",
+        "Black Box",
+        "Drogo Aerospace"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Midwest Energy has announced plans to scale up its rare earth magnet capacity to 5,000 tonnes by 2029. The company inaugurated its initial 500-tonne plant worth ₹250 crore in Hyderabad and plans to set up two more facilities in Telangana and Maharashtra with a total investment of ₹2,500 crore.",
+      "background": "Rare earth magnets are crucial components in electric vehicles, wind turbines, and advanced electronics, making domestic production and capacity building a key strategic objective for industrial growth in India.",
+      "examRelevance": "Midwest Energy plans 5,000 tonnes rare earth magnet capacity by 2029 with facilities in Telangana and Maharashtra.",
+      "tags": [
+        "Midwest Energy",
+        "Rare earth magnets",
+        "Hyderabad",
+        "Telangana"
+      ],
+      "source": {
+        "title": "Midwest Energy mulls 5,000 tonnes rare earth magnet capacity by 2029",
+        "url": "https://www.thehindu.com/business/Industry/midwest-energy-mulls-5000-tonnes-rare-earth-magnet-capacity-by-2029/article71814278.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q2",
+      "question": "Which state assembly recently passed the Uniform Civil Code (UCC) Bill, which provides a uniform legal framework for marriage, divorce, inheritance, and maintenance while prohibiting polygamy?",
+      "options": [
+        "Andhra Pradesh",
+        "Karnataka",
+        "Rajasthan",
+        "Uttar Pradesh"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Rajasthan Assembly passed the Uniform Civil Code Bill amidst an opposition boycott. The legislation establishes a uniform legal framework covering marriage, divorce, inheritance, maintenance, and live-in relationships, while prohibiting polygamy and mandating the registration of marriages and divorces within 60 days.",
+      "background": "Article 44 of the Directive Principles of State Policy in the Indian Constitution directs the State to secure for the citizens a Uniform Civil Code throughout the territory of India.",
+      "examRelevance": "Rajasthan Assembly passed the Uniform Civil Code Bill mandating marriage and divorce registration within 60 days.",
+      "tags": [
+        "Uniform Civil Code",
+        "Rajasthan Assembly",
+        "UCC Bill"
+      ],
+      "source": {
+        "title": "Rajasthan Assembly passes Uniform Civil Code Bill amid Opposition boycott",
+        "url": "https://www.thehindu.com/news/national/rajasthan/rajasthan-uniform-civil-code-bill-passed-by-state-assembly/article71813421.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q3",
+      "question": "India's retail inflation based on the Consumer Price Index (CPI) hit a 25-month high in November 2026, reaching what percentage?",
+      "options": [
+        "4.8%",
+        "5.5%",
+        "7.1%",
+        "6.2%"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Retail inflation in India continued its upward trajectory, touching a 25-month high of 6.2% in November 2026. While the Consumer Price Index showed broad-based price pressures across categories, wholesale inflation remained in double-digits despite a marginal cooling due to lower oil prices.",
+      "background": "The Reserve Bank of India closely monitors headline retail inflation relative to its mandated target band of 4% with a tolerance range of +/- 2%.",
+      "examRelevance": "India's retail inflation touched a 25-month high of 6.2% in November 2026.",
+      "tags": [
+        "Retail inflation",
+        "CPI",
+        "Economy",
+        "November 2026"
+      ],
+      "source": {
+        "title": "Retail inflation continues rising, hits 25-month high of 6.2% in November 2026",
+        "url": "https://www.thehindu.com/business/Economy/retail-inflation-rises-to-617-in-november/article71813746.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q4",
+      "question": "Which state's High Court judge recently remarked during a bail hearing that a library scam involving the supply of AI-generated substandard books must have been 'the first of its kind in the world'?",
+      "options": [
+        "Karnataka High Court",
+        "Kerala High Court",
+        "Madras High Court",
+        "Telangana High Court"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "Justice N. Ramesh of the Madras High Court made the observation while hearing a bail petition filed by a publisher accused of supplying AI-generated, substandard, and misleading books to public libraries across Tamil Nadu.",
+      "background": "The case highlights emerging forms of fraud involving generative artificial intelligence in government procurement and public service supplies.",
+      "examRelevance": "Madras High Court heard the Tamil Nadu public library scam case involving AI-generated substandard books.",
+      "tags": [
+        "Madras High Court",
+        "Tamil Nadu library scam",
+        "AI-generated books"
+      ],
+      "source": {
+        "title": "Tamil Nadu library scam must have been the first of its kind in the world, remarks Madras High Court judge",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-library-scam-must-have-first-of-its-kind-in-the-world-remarks-madras-high-court-judge/article71814598.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q5",
+      "question": "According to a recent report on Bengaluru's road safety, how many road deaths were recorded in the city in the year 2025, with over-speeding linked to the vast majority of them?",
+      "options": [
+        "540 road deaths",
+        "750 road deaths",
+        "1,200 road deaths",
+        "999 road deaths"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "Bengaluru recorded 999 road deaths in 2025, according to a safety report. Over-speeding was identified as the primary factor, linked to 904 of these fatal accidents, while overall accidents and injuries also saw significant increases.",
+      "background": "Urban road safety and traffic management continue to be major public policy challenges in rapidly expanding metropolitan cities like Bengaluru.",
+      "examRelevance": "Bengaluru recorded 999 road deaths in 2025 with over-speeding linked to 904 fatalities.",
+      "tags": [
+        "Bengaluru",
+        "Road safety",
+        "Accident report",
+        "2025"
+      ],
+      "source": {
+        "title": "Bengaluru records 999 road deaths in 2025, over-speeding linked to 904 fatalities: Report",
+        "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-records-999-road-deaths-in-2025-over-speeding-linked-to-904-fatalities-report/article71814263.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q6",
+      "question": "Which Indian city hosted the first-ever seven-day edition of Comic Con, drawing over 55,000 visitors?",
+      "options": [
+        "Hyderabad",
+        "Kochi",
+        "Chennai",
+        "Bengaluru"
+      ],
+      "answerIndex": 0,
+      "category": "Art & Culture",
+      "explanation": "The first seven-day edition of Hyderabad Comic Con drew over 55,000 visitors. The event featured cosplay, comic book collectibles, gaming tournaments, and various pop-culture activities.",
+      "background": "Comic Con events have grown immensely popular across major Indian cities, celebrating pop culture, graphic novels, and gaming communities.",
+      "examRelevance": "Hyderabad hosted the first-ever seven-day edition of Comic Con with over 55,000 visitors.",
+      "tags": [
+        "Hyderabad Comic Con",
+        "Pop culture",
+        "Cosplay"
+      ],
+      "source": {
+        "title": "Hyderabad Comic Con draws over 55,000 visitors during first seven-day edition",
+        "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-comic-con-draws-over-55000-visitors-during-first-seven-day-edition/article71814403.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q7",
+      "question": "Which organization recently released a report showing that India's logistics sector slipped from the 3rd to the 5th position in customer experience?",
+      "options": [
+        "CII",
+        "ASSOCHAM",
+        "NASSCOM",
+        "FICCI"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "According to NASSCOM, India's logistics sector slipped from the 3rd to the 5th position in customer experience. Senior VP & Chief Strategy Officer Sangeeta Gupta emphasized that the next phase of digital growth must focus on trust, experiences, and consumer outcomes.",
+      "background": "NASSCOM (National Association of Software and Service Companies) is the premier trade association and chamber of commerce of the tech industry in India.",
+      "examRelevance": "India's logistics sector slipped from 3rd to 5th position in customer experience per NASSCOM.",
+      "tags": [
+        "NASSCOM",
+        "Logistics sector",
+        "Customer experience",
+        "Economy"
+      ],
+      "source": {
+        "title": "India’s logistics sector slips from 3rd to 5th position in customer experience: NASSCOM",
+        "url": "https://www.thehindu.com/business/Industry/indias-logistics-sector-slips-from-3rd-to-5th-position-in-customer-experience-nasscom/article71814827.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q8",
+      "question": "Which tech platform's global outage recently caused widespread flight cancellations for carriers like IndiGo at Indian airports such as Chennai?",
+      "options": [
+        "Oracle Cloud",
+        "Amazon Web Services",
+        "Microsoft Azure",
+        "Google Cloud Platform"
+      ],
+      "answerIndex": 2,
+      "category": "Science & Tech",
+      "explanation": "A Microsoft Azure global outage caused widespread disruptions, leading to the cancellation of 38 IndiGo flights at Chennai airport and leaving passengers stranded across the country. Indian Railways subsequently operated special trains to assist stranded travellers.",
+      "background": "Global cloud service outages underscore the critical vulnerability of modern transport and aviation infrastructure to centralized digital systems.",
+      "examRelevance": "Microsoft Azure global outage caused major flight cancellations for IndiGo.",
+      "tags": [
+        "Microsoft Azure",
+        "IndiGo",
+        "Chennai airport",
+        "Tech outage"
+      ],
+      "source": {
+        "title": "Microsoft Azure global outage causes cancellation of 38 IndiGo flights at Chennai airport",
+        "url": "https://www.thehindu.com/news/cities/chennai/microsoft-azure-global-outage-38-indigo-flights-cancelled-at-chennai-airport/article71812721.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q9",
+      "question": "What was India's trade deficit in November 2026, which surged by 335% due to higher imports of oil, gold, and metals?",
+      "options": [
+        "$21.2 billion",
+        "$33.5 billion",
+        "$45.0 billion",
+        "$15.8 billion"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "India's trade deficit expanded significantly by 335% to reach $33.5 billion in November 2026, driven by higher import bills for crude oil, gold, and metal commodities. However, government studies noted concurrent growth in export volumes.",
+      "background": "Trade deficit figures are key macroeconomic indicators tracked by economists and policymakers to assess a country's external balance and currency stability.",
+      "examRelevance": "India's trade deficit jumped 335% to $33.5 billion in November 2026.",
+      "tags": [
+        "Trade deficit",
+        "Economy",
+        "Imports",
+        "November 2026"
+      ],
+      "source": {
+        "title": "India’s trade deficit jumps 335% to $33.5 billion in November 2026 on higher oil, gold and metal imports",
+        "url": "https://www.thehindu.com/business/Economy/india-trade-deficit-jumps-in-november-2026-on-higher-oil-gold-and-metal-imports/article71813757.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q10",
+      "question": "Which authority's elections were directed by the Supreme Court to be completed by the Karnataka State Election Commission in February?",
+      "options": [
+        "Mangaluru City Corporation",
+        "Mysuru City Corporation",
+        "Hubballi-Dharwad Municipal Corporation",
+        "Greater Bengaluru Authority"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The Supreme Court directed the Karnataka State Election Commission (SEC) to complete the elections for the Greater Bengaluru Authority in February. The Election Commission of India had earlier forwarded the revised voter list following a Special Intensive Revision to the SEC.",
+      "background": "Local body elections are vital for grassroots democracy and urban governance structure reforms in major Indian metropolitan regions.",
+      "examRelevance": "Supreme Court ordered Karnataka SEC to complete Greater Bengaluru Authority polls in February.",
+      "tags": [
+        "Greater Bengaluru Authority",
+        "Supreme Court",
+        "Karnataka SEC",
+        "Elections"
+      ],
+      "source": {
+        "title": "Supreme Court tells Karnataka SEC to complete Greater Bengaluru Authority polls in February",
+        "url": "https://www.thehindu.com/news/national/karnataka/supreme-court-tells-karnataka-sec-to-complete-greater-bengaluru-authority-polls-in-february/article71814453.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q11",
+      "question": "Which company recently rolled out its 5,000th electric bus in India?",
+      "options": [
+        "Tata Motors",
+        "Ashok Leyland",
+        "Olectra Greentech",
+        "JBM Auto"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "Olectra Greentech marked a major manufacturing milestone by rolling out its 5,000th electric bus, bolstering the transition towards green public transportation networks in urban India.",
+      "background": "The adoption of electric buses is a central pillar of India's commitment to reducing urban carbon emissions and modernizing public transport fleets.",
+      "examRelevance": "Olectra Greentech rolled out its 5,000th electric bus.",
+      "tags": [
+        "Olectra Greentech",
+        "Electric bus",
+        "Green mobility",
+        "Hyderabad"
+      ],
+      "source": {
+        "title": "Olectra Greentech rolls out 5000th electric bus",
+        "url": "https://www.thehindu.com/news/cities/Hyderabad/olectra-greentech-rolls-out-5000th-electric-bus/article71814749.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q12",
+      "question": "Which country's state-owned energy entity recently announced a one-third cut in its Liquefied Natural Gas (LNG) supplies to Petronet for the year 2027?",
+      "options": [
+        "QatarEnergy",
+        "ADNOC",
+        "Saudi Aramco",
+        "Gazprom"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "QatarEnergy announced that it will cut LNG supplies to Petronet by a third in 2027. This follows previous shortfalls where Petronet lost multiple cargoes during the preceding months.",
+      "background": "Long-term LNG supply contracts are essential for India's growing energy security and transition toward a gas-based economy.",
+      "examRelevance": "QatarEnergy to cut LNG supplies to Petronet by a third in 2027.",
+      "tags": [
+        "QatarEnergy",
+        "Petronet LNG",
+        "LNG supplies",
+        "Energy"
+      ],
+      "source": {
+        "title": "QatarEnergy to cut LNG supplies to Petronet by a third in 2027",
+        "url": "https://www.thehindu.com/business/Industry/qatarenergy-to-cut-lng-supplies-to-petronet-by-a-third-in-2027/article71814231.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q13",
+      "question": "Which government recently passed an order proposing a 500-metre buffer zone around schools to curb the drug menace?",
+      "options": [
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka",
+        "Telangana"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "The Telangana government outlined plans for a 500-metre buffer zone around schools to curb the drug menace. DGP C.V. Anand presented the proposed restrictions, student affidavits, and anti-drug committees at a national-level meeting chaired by Union Home Secretary Govind Mohan.",
+      "background": "State governments across India are deploying strict regulatory frameworks and preventive measures to eradicate narcotics distribution near educational institutions.",
+      "examRelevance": "Telangana plans a 500-metre anti-drug buffer zone around schools.",
+      "tags": [
+        "Telangana",
+        "Anti-drug measure",
+        "Schools buffer zone",
+        "DGP CV Anand"
+      ],
+      "source": {
+        "title": "Telangana plans 500-metre buffer around schools to curb drug menace",
+        "url": "https://www.thehindu.com/news/national/telangana/telangana-plans-500-metre-buffer-around-schools-to-curb-drug-menace/article71813839.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q14",
+      "question": "Which state's Governor recently suspended KPSC member B.V. Geetha pending an inquiry?",
+      "options": [
+        "Kerala",
+        "Andhra Pradesh",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Karnataka Governor suspended Karnataka Public Service Commission (KPSC) member B.V. Geetha pending an inquiry, based on an official communication issued to Chief Secretary Shalini Rajneesh.",
+      "background": "State Public Service Commission members hold constitutional posts and can be suspended or removed under specific statutory provisions and inquiry findings.",
+      "examRelevance": "Karnataka Governor suspended KPSC member B.V. Geetha pending inquiry.",
+      "tags": [
+        "Karnataka",
+        "KPSC",
+        "BV Geetha",
+        "Suspension"
+      ],
+      "source": {
+        "title": "Karnataka Governor suspends KPSC member B.V. Geetha pending inquiry",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-governor-suspends-kpsc-member-bv-geetha-pending-inquiry/article71814787.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q15",
+      "question": "Which infrastructure company recently secured a $500 million order to deliver mission-critical fibre connectivity infrastructure and network services for a hyperscale data centre?",
+      "options": [
+        "Midwest Energy",
+        "Olectra Greentech",
+        "Black Box",
+        "Drogo Aerospace"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "Black Box bagged a $500 million data centre order under which it will supply mission-critical fibre connectivity infrastructure and network services for hyperscale data centre operations.",
+      "background": "The exponential growth of cloud computing, artificial intelligence, and digital data storage has triggered massive investments in global data centre infrastructure.",
+      "examRelevance": "Black Box bagged a $500 million Data Centre infrastructure order.",
+      "tags": [
+        "Black Box",
+        "Data Centre",
+        "Fibre connectivity",
+        "Business"
+      ],
+      "source": {
+        "title": "Black Box bags $500 million Data Centre order",
+        "url": "https://www.thehindu.com/business/Industry/black-box-bags-500-million-data-centre-order/article71813023.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q16",
+      "question": "Which state's HRD Minister Nara Lokesh recently announced that the prestigious Nandi awards will be presented every year?",
+      "options": [
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Telangana",
+        "Kerala"
+      ],
+      "answerIndex": 1,
+      "category": "Awards & Honours",
+      "explanation": "Andhra Pradesh HRD Minister Nara Lokesh announced that Nandi awards will be presented annually. During the event, director S.S. Rajamouli received four Nandi awards, and actor Nandamuri Balakrishna bagged the Best Actor award for the film Legend.",
+      "background": "The Nandi Awards are the highest civilian film awards given by the Government of Andhra Pradesh for excellence in Telugu cinema.",
+      "examRelevance": "AP HRD Minister Nara Lokesh announced annual Nandi awards; Nandamuri Balakrishna won Best Actor for Legend.",
+      "tags": [
+        "Nandi awards",
+        "Andhra Pradesh",
+        "Nara Lokesh",
+        "Tollywood"
+      ],
+      "source": {
+        "title": "Nandi awards will be presented every year, says Andhra Pradesh HRD Minister Nara Lokesh",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/nandi-awards-will-be-presented-every-year-says-andhra-pradesh-hrd-minister-nara-lokesh/article71814166.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q17",
+      "question": "Which entity signed a Memorandum of Understanding (MoU) with the Central Ground Water Board for sustainable groundwater management?",
+      "options": [
+        "Olectra Greentech",
+        "Midwest Energy",
+        "NLCIL",
+        "Petronet LNG"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "NLC India Limited (NLCIL) signed an MoU with the Central Ground Water Board to ensure sustainable groundwater management practices in its operational areas.",
+      "background": "Public sector undertakings in mining and energy sectors increasingly partner with hydrological authorities to implement environmental conservation and water table replenishment projects.",
+      "examRelevance": "NLCIL signed an MoU with the Central Ground Water Board for sustainable groundwater management.",
+      "tags": [
+        "NLCIL",
+        "Central Ground Water Board",
+        "Groundwater management",
+        "Environment"
+      ],
+      "source": {
+        "title": "NLCIL signs MoU with Central Ground Water Board for sustainable groundwater management",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/nlcil-signs-mou-with-central-ground-water-board-for-sustainable-groundwater-management/article71813641.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q18",
+      "question": "Which institution bagged a ₹40 crore skill development project under the Pradhan Mantri Kaushal Vikas Yojana (PMKVY) to train 18,780 candidates across Karnataka?",
+      "options": [
+        "VIT Chennai",
+        "Karnataka State Open University (KSOU)",
+        "Central University of Kerala",
+        "National Sanskrit University"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "Karnataka State Open University (KSOU) bagged a ₹40 crore skill development project under PMKVY. Under this initiative, KSOU will impart skill training to 18,780 candidates across nine job roles in four major sectors in Karnataka.",
+      "background": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY) is the flagship scheme of the Ministry of Skill Development and Entrepreneurship implemented to enable Indian youth to take up industry-relevant skill training.",
+      "examRelevance": "KSOU bagged a ₹40 crore PMKVY skill development project for Karnataka.",
+      "tags": [
+        "KSOU",
+        "PMKVY",
+        "Skill development",
+        "Karnataka"
+      ],
+      "source": {
+        "title": "KSOU bags ₹40 crore skill development project under PMKVY; 18,780 candidates across Karnataka to benefit",
+        "url": "https://www.thehindu.com/news/national/karnataka/ksou-bags-40-crore-skill-development-project-under-pmkvy-18780-candidates-across-karnataka-to-benefit/article71814682.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q19",
+      "question": "Which cryptocurrency's market capitalization recently fell below $1 trillion amid warnings of record losses?",
+      "options": [
+        "Ethereum",
+        "Bitcoin",
+        "Solana",
+        "Ripple"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Bitcoin's market capitalization crashed below the $1 trillion mark as global cryptocurrency markets faced sharp corrections and analysts warned investors of steep valuation drops.",
+      "background": "Cryptocurrency valuations remain highly volatile, tied to macroeconomic liquidity conditions, regulatory developments, and market sentiment.",
+      "examRelevance": "Bitcoin's market cap fell below $1 trillion.",
+      "tags": [
+        "Bitcoin",
+        "Market cap",
+        "Cryptocurrency",
+        "Economy"
+      ],
+      "source": {
+        "title": "Bitcoin's market cap falls below $1 trillion",
+        "url": "https://www.economictimes.indiatimes.com/world/business/bitcoin-market-cap-crashes-below-1-trillion-why-peter-schiff-warns-btc-usd-holders-of-record-losses-in-2026/articleshow/136731975.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q20",
+      "question": "Which country's authorities recently banned women health workers from participating in the ongoing polio vaccination campaign?",
+      "options": [
+        "Afghanistan (Taliban authorities)",
+        "Somalia",
+        "Yemen",
+        "Pakistan"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "Afghanistan's Taliban authorities banned women health workers from administering vaccines in the newly launched polio vaccination campaign across several provinces.",
+      "background": "Afghanistan and Pakistan remain the last two endemic countries for polio globally, where vaccination campaigns frequently face security and administrative hurdles.",
+      "examRelevance": "Afghanistan's Taliban authorities banned women health workers from polio vaccination campaigns.",
+      "tags": [
+        "Afghanistan",
+        "Taliban",
+        "Polio vaccination",
+        "Women workers"
+      ],
+      "source": {
+        "title": "Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign",
+        "url": "https://www.thehindu.com/news/international/afghanistans-taliban-authorities-ban-women-health-workers-from-the-polio-vaccination-campaign/article71814669.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q21",
+      "question": "Which government recently approved a revised design for the Bandipalya flyover at an additional cost of ₹30 crore to ease traffic congestion?",
+      "options": [
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Telangana",
+        "Karnataka"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The Karnataka government approved a revised design for the Bandipalya flyover at an additional cost of ₹30 crore specifically aimed at mitigating urban traffic congestion.",
+      "background": "Infrastructure bottleneck removal projects are routinely prioritized by state administrations to streamline freight and commuter traffic movement.",
+      "examRelevance": "Karnataka approved a revised design for the Bandipalya flyover costing an additional ₹30 crore.",
+      "tags": [
+        "Bandipalya flyover",
+        "Karnataka",
+        "Traffic congestion",
+        "Infrastructure"
+      ],
+      "source": {
+        "title": "Revised design for Bandipalya flyover to ease traffic congestion",
+        "url": "https://www.thehindu.com/news/national/karnataka/revised-design-for-bandipalya-flyover-to-ease-traffic-congestion/article71814393.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q22",
+      "question": "The Karnataka High Court recently directed the Official Liquidator to initiate steps to disburse ₹26 crore to former pilots and employees of which defunct airline?",
+      "options": [
+        "Kingfisher Airlines",
+        "Paramount Airways",
+        "Jet Airways",
+        "Go First"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "The Karnataka High Court directed the Official Liquidator to disburse ₹26 crore to former pilots and employees of the defunct Kingfisher Airlines. Justice C.M. Poonacha passed the interim order following petitions filed by former pilot Capt. Desmond D'Mello and others.",
+      "background": "Kingfisher Airlines ceased operations over a decade ago, and its liquidation proceedings involve complex legal settlements concerning unpaid employee dues and creditor liabilities.",
+      "examRelevance": "Karnataka HC directed disbursement of ₹26 crore to former Kingfisher Airlines employees.",
+      "tags": [
+        "Kingfisher Airlines",
+        "Karnataka High Court",
+        "Official Liquidator",
+        "Employee dues"
+      ],
+      "source": {
+        "title": "Karnataka High Court directs Official Liquidator to initiate steps to disburse ₹26 crore to former pilots and employees of defunct Kingfisher Airlines",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-high-court-directs-official-liquidator-to-initiate-steps-to-disburse-26-crore-to-former-pilots-and-employees-of-defunct-kingfisher-airlines/article71814653.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q23",
+      "question": "Which government recently announced an inquiry into the security lapses surrounding the October 7, 2023 attacks by Hamas?",
+      "options": [
+        "United States",
+        "Egypt",
+        "Jordan",
+        "Israel"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "Israel's new government unanimously approved a state inquiry into the security lapses and intelligence failures that preceded the October 7, 2023 attack by Hamas.",
+      "background": "The October 7 attack marked one of the deadliest escalations in the Israeli-Palestinian conflict, triggering an ongoing regional war in the Gaza Strip.",
+      "examRelevance": "Israel's government launched a formal inquiry into the October 7, 2023 security lapses.",
+      "tags": [
+        "Israel",
+        "Hamas",
+        "October 7 inquiry",
+        "International relations"
+      ],
+      "source": {
+        "title": "Israel’s new government launches inquiry into October 7 security lapses",
+        "url": "https://www.thehindu.com/news/international/israel-cabinet-unanimously-approves-state-inquiry-into-october-7-failures/article71813632.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q24",
+      "question": "The IPL auction saw the BCCI restore the auction fees of players Jansen and Marsh to the purses of which two franchises?",
+      "options": [
+        "Royal Challengers Bengaluru and Chennai Super Kings",
+        "Delhi Capitals and Sunrisers Hyderabad",
+        "Punjab Kings and Lucknow Super Giants",
+        "Mumbai Indians and Kolkata Knight Riders"
+      ],
+      "answerIndex": 2,
+      "category": "Sports",
+      "explanation": "The BCCI restored the fees of Jansen and Marsh to the auction purses of Punjab Kings (PBKS) and Lucknow Super Giants (LSG). Following this, PBKS entered the auction with a purse of ₹25.60 crore and LSG with ₹50.85 crore.",
+      "background": "IPL player auction purses are dynamically adjusted by the BCCI based on squad retention rules, player availability updates, and compensation policies.",
+      "examRelevance": "BCCI restored Jansen and Marsh's fees to PBKS and LSG purses for the IPL auction.",
+      "tags": [
+        "IPL auction",
+        "BCCI",
+        "Punjab Kings",
+        "Lucknow Super Giants"
+      ],
+      "source": {
+        "title": "IPL auction: BCCI restores Jansen and Marsh’s fees to PBKS, LSG purses",
+        "url": "https://www.thehindu.com/sport/cricket/ipl-auction-bcci-restores-jansen-and-marshs-fees-to-pbks-lsg-purses/article71814639.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q25",
+      "question": "Which city's police department recently asked private hospitals to submit death records since November 1, 2026, following reports of Acute Encephalitis Syndrome (AES) and fevers?",
+      "options": [
+        "Jagtial district, Telangana",
+        "Asansol, West Bengal",
+        "Kochi, Kerala",
+        "Ballari, Karnataka"
+      ],
+      "answerIndex": 0,
+      "category": "Miscellaneous",
+      "explanation": "Authorities in the Jagtial district of Telangana directed private hospitals to submit detailed death records and case histories of patients treated for Acute Encephalitis Syndrome (AES), Acute Respiratory Distress Syndrome (ARDS), and fevers since November 1, 2026.",
+      "background": "Surveillance of acute encephalitis and respiratory illness outbreaks is critical for public health administration to prevent localized epidemics.",
+      "examRelevance": "Private hospitals in Jagtial district were directed to submit death records following AES and fever cases.",
+      "tags": [
+        "Jagtial district",
+        "Telangana",
+        "AES",
+        "Public health"
+      ],
+      "source": {
+        "title": "Private hospitals in Jagtial district asked to submit death records since November 1, 2026",
+        "url": "https://www.thehindu.com/news/national/telangana/private-hospitals-in-jagtial-district-asked-to-submit-death-records-since-november-1-2026/article71814488.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q26",
+      "question": "Two Indian sailors went missing and nine were rescued following an incident on a commercial ship off the coast of which country?",
+      "options": [
+        "Saudi Arabia",
+        "Oman",
+        "Iran",
+        "UAE"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "An incident on a commercial ship off the Oman coast left two Indian sailors missing, while nine were rescued by maritime authorities, with three admitted to a hospital in Khasab, Oman.",
+      "background": "Ensuring the safety of Indian seafarers navigating major commercial shipping lanes in the Gulf region remains a key diplomatic and maritime priority.",
+      "examRelevance": "Two Indian sailors went missing and nine were rescued after a commercial ship incident off the Oman coast.",
+      "tags": [
+        "Indian sailors",
+        "Oman coast",
+        "Maritime incident",
+        "Khasab"
+      ],
+      "source": {
+        "title": "2 Indian sailors missing, 9 rescued after ‘incident’ on commercial ship off Oman coast",
+        "url": "https://www.thehindu.com/news/national/2-indian-sailors-missing-9-rescued-after-incident-on-commercial-ship-off-oman-coast/article71814709.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q27",
+      "question": "Which organization's data showed that passenger vehicle (PV) and three-wheeler wholesales posted their strongest November growth, while two-wheelers skidded?",
+      "options": [
+        "FADA",
+        "Society of Indian Automobile Manufacturers",
+        "ACMA",
+        "SIAM"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "According to Rajesh Menon, Director General of SIAM (Society of Indian Automobile Manufacturers), passenger vehicle and three-wheeler wholesales posted their strongest November growth, while two-wheeler sales witnessed a slowdown compared to previous highs.",
+      "background": "SIAM releases monthly automotive industry wholesale data, serving as a primary barometer of domestic consumer demand and manufacturing health in India.",
+      "examRelevance": "SIAM reported strong November growth for passenger and three-wheeler wholesales.",
+      "tags": [
+        "SIAM",
+        "Automobile wholesales",
+        "Passenger vehicles",
+        "Economy"
+      ],
+      "source": {
+        "title": "PV, three-wheeler wholesales post strongest November growth; 2Ws skid",
+        "url": "https://www.thehindu.com/business/Industry/pv-three-wheeler-wholesales-post-strongest-november-growth-2ws-skid/article71814683.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q28",
+      "question": "Which state's assembly witnessed a miners' explosion incident at the Chinakuri coal mine in Asansol, prompting emergency rescue operations?",
+      "options": [
+        "Odisha",
+        "Jharkhand",
+        "Chhattisgarh",
+        "West Bengal"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "An explosion at the Chinakuri coal mine in Asansol, West Bengal, resulted in worker fatalities and trapped numerous miners underground, triggering extensive multi-agency rescue efforts.",
+      "background": "Coal mine safety and disaster management protocols are rigorously regulated by safety directorates, though underground mining hazards remain a persistent risk.",
+      "examRelevance": "Chinakuri coal mine explosion occurred in Asansol, West Bengal.",
+      "tags": [
+        "Chinakuri coal mine",
+        "Asansol",
+        "West Bengal",
+        "Mine blast"
+      ],
+      "source": {
+        "title": "Bengal mine explosion LIVE | Another 10-14 hours needed for rescue teams to reach affected area, says CM Adhikari",
+        "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-live-updates-asansol-chinakuri-coal-workers-trapped-death-toll-rescue-efforts-december-14-2026/article71813436.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q29",
+      "question": "Which prominent institution recently hosted a conference dedicated to addressing the global challenge of antimicrobial resistance (AMR)?",
+      "options": [
+        "Central University of Kerala",
+        "VIT Chennai",
+        "Karnataka State Open University",
+        "National Sanskrit University"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "A conference on antimicrobial resistance (AMR) officially commenced at VIT Chennai, bringing together medical researchers and scientists to discuss strategies against drug-resistant pathogens.",
+      "background": "Antimicrobial resistance is recognized by the World Health Organization as one of the top global public health and development threats facing humanity.",
+      "examRelevance": "VIT Chennai hosted a conference on antimicrobial resistance (AMR).",
+      "tags": [
+        "VIT Chennai",
+        "Antimicrobial resistance",
+        "AMR",
+        "Science & Tech"
+      ],
+      "source": {
+        "title": "Conference on antimicrobial resistance begins at VIT Chennai",
+        "url": "https://www.thehindu.com/news/cities/chennai/conference-on-antimicrobial-resistance-begins-at-vit-chennai/article71814728.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-14-q30",
+      "question": "Which food product distributed by DMart was recently found unsafe over pesticide residue, leading FSSAI to approve prosecution?",
+      "options": [
+        "Toor dal",
+        "Rice flour",
+        "Mustard oil",
+        "Wheat atta"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "DMart rice flour samples were found unsafe due to pesticide residue exceeding permissible limits, prompting the Food Safety and Standards Authority of India (FSSAI) to approve legal prosecution.",
+      "background": "FSSAI enforces strict food safety standards across retail supply chains to ensure consumer health protection and regulatory compliance.",
+      "examRelevance": "FSSAI approved prosecution against DMart after rice flour samples were found unsafe due to pesticide residue.",
+      "tags": [
+        "DMart",
+        "Rice flour",
+        "FSSAI",
+        "Pesticide residue"
+      ],
+      "source": {
+        "title": "DMart rice flour found unsafe over pesticide residue",
+        "url": "https://www.economictimes.indiatimes.com/industry/cons-products/food/dmart-rice-flour-found-unsafe-over-pesticide-residue-fssai-approves-prosecution/articleshow/136733400.cms"
+      }
+    }
+  ]
+}
