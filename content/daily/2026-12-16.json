@@ -1,0 +1,758 @@
+{
+  "id": "daily-2026-12-16",
+  "type": "daily",
+  "date": "2026-12-16",
+  "title": "Current Affairs — 16 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-16-q1",
+      "question": "Which aircraft has the Indian Air Force (IAF) announced it will induct three indigenous units of on December 22?",
+      "options": [
+        "Dhrub Advanced Light Helicopter",
+        "Tejas Mark-1A",
+        "Light Combat Helicopter Prachand",
+        "Hindustan Turbo Trainer-40 (HTT-40)"
+      ],
+      "answerIndex": 3,
+      "category": "Defence",
+      "explanation": "The Indian Air Force is set to induct three indigenous HTT-40 trainer aircraft on December 22. Developed by Hindustan Aeronautics Limited, the Hindustan Turbo Trainer-40 is designed to meet the basic training requirements of newly inducted IAF pilots.",
+      "background": "The HTT-40 is part of India's indigenous defence manufacturing push, aiming to replace older basic training aircraft like the HPT-32 for flight cadets.",
+      "examRelevance": "IAF to induct 3 indigenous HTT-40 trainer aircraft on Dec 22, developed by HAL.",
+      "tags": [
+        "IAF",
+        "HTT-40",
+        "Defence",
+        "HAL"
+      ],
+      "source": {
+        "title": "IAF to induct three indigenous HTT-40 trainer aircraft on December 22",
+        "url": "https://www.thehindu.com/news/national/iaf-to-induct-three-indigenous-htt-40-trainer-aircraft-on-december-22/article71818640.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q2",
+      "question": "Who is set to return as the president of the All India Football Federation (AIFF) unopposed after his opponent withdrew his nomination?",
+      "options": [
+        "Shaji Prabhakaran",
+        "Subrata Dutta",
+        "Kalyan Chaubey",
+        "Praful Patel"
+      ],
+      "answerIndex": 3,
+      "category": "Appointments",
+      "explanation": "Praful Patel is all set to return as the AIFF president after incumbent Kalyan Chaubey withdrew his nomination, paving the way for an unopposed election.",
+      "background": "The AIFF is the governing body of association football in India and manages national teams as well as domestic leagues.",
+      "examRelevance": "Praful Patel = AIFF President, returning unopposed after Kalyan Chaubey withdrew.",
+      "tags": [
+        "AIFF",
+        "Praful Patel",
+        "Appointments",
+        "Football"
+      ],
+      "source": {
+        "title": "Praful Patel all set to return as AIFF president",
+        "url": "https://www.thehindu.com/sport/football/praful-patel-all-set-to-return-as-aiff-president/article71819715.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q3",
+      "question": "Which bank recently appointed Bharat Anand, Anshula Kant, and Shanti Lal Jain as independent directors to its board?",
+      "options": [
+        "ICICI Bank",
+        "Axis Bank",
+        "State Bank of India",
+        "HDFC Bank"
+      ],
+      "answerIndex": 3,
+      "category": "Appointments",
+      "explanation": "HDFC Bank appointed Bharat Anand, Anshula Kant, and Shanti Lal Jain as independent directors to its board. Their appointments were recommended by the bank's Governance, Nomination and Remuneration Committee on December 14.",
+      "background": "HDFC Bank is India's largest private sector bank by assets and frequently updates its board composition in line with regulatory requirements.",
+      "examRelevance": "HDFC Bank appointed Bharat Anand, Anshula Kant, and Shanti Lal Jain as independent directors.",
+      "tags": [
+        "HDFC Bank",
+        "Appointments",
+        "Banking",
+        "Economy & Business"
+      ],
+      "source": {
+        "title": "HDFC Bank appoints three new independent directors to its board",
+        "url": "https://www.thehindu.com/business/hdfc-bank-appoints-three-new-independent-directors-to-its-board/article71819690.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q4",
+      "question": "According to the Periodic Labour Force Survey, what was India's overall unemployment rate among persons aged 15 and above in November 2026?",
+      "options": [
+        "4.7%",
+        "4.9%",
+        "5.1%",
+        "4.2%"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "The overall unemployment rate among persons aged 15 and above declined to 4.7% in November 2026 from 4.9% in October 2026, according to the Periodic Labour Force Survey.",
+      "background": "The Periodic Labour Force Survey (PLFS) is conducted periodically by the National Statistical Office (NSO) to measure employment and unemployment indicators in India.",
+      "examRelevance": "India's unemployment rate among persons aged 15+ fell to 4.7% in November 2026.",
+      "tags": [
+        "Unemployment",
+        "PLFS",
+        "Economy & Business",
+        "Labour"
+      ],
+      "source": {
+        "title": "Unemployment rate declined in November: survey",
+        "url": "https://www.thehindu.com/news/national/unemployment-rate-declined-in-november-survey/article71819281.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q5",
+      "question": "What is the name of the microfinance lender founded by Ananya Birla that raised Rs 631 crore from anchor investors ahead of its IPO?",
+      "options": [
+        "Svatantra Microfin",
+        "Bandhan Microfin",
+        "CreditAccess Grameen",
+        "Arohan Financial Services"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Svatantra Microfin, founded by Ananya Birla, raised Rs 630.87 crore from anchor investors ahead of its public subscription, allotting equity shares at Rs 110 apiece.",
+      "background": "Anchor book allocations for upcoming IPOs attract significant institutional interest from domestic mutual funds as well as global entities like the International Finance Corporation (IFC).",
+      "examRelevance": "Svatantra Microfin raised Rs 631 crore from anchor investors ahead of its IPO.",
+      "tags": [
+        "Svatantra Microfin",
+        "Ananya Birla",
+        "IPO",
+        "Economy & Business"
+      ],
+      "source": {
+        "title": "Svatantra Microfin raises Rs 631 crore from anchor investors; IFC, SBI MF among buyers",
+        "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/svatantra-microfin-raises-rs-631-crore-from-anchor-investors-ifc-sbi-mf-among-buyers/articleshow/136768235.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q6",
+      "question": "Lieutenant Governor Manoj Sinha nominated five persons to the Legislative Assembly of which region, pushing its seat strength to 95?",
+      "options": [
+        "Puducherry",
+        "Delhi",
+        "Ladakh",
+        "Jammu and Kashmir"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "J&K L-G Manoj Sinha filled five nominated seats in the Assembly by issuing three separate notices through the Department of Law, Justice and Parliamentary Affairs, bringing the total seat strength to 95.",
+      "background": "The reorganization of the erstwhile state of Jammu and Kashmir into a Union Territory introduced specific provisions regarding nominated members to the legislative assembly.",
+      "examRelevance": "J&K Assembly strength reached 95 after L-G Manoj Sinha nominated 5 members.",
+      "tags": [
+        "Jammu and Kashmir",
+        "Manoj Sinha",
+        "Polity & Governance",
+        "Legislative Assembly"
+      ],
+      "source": {
+        "title": "J&K L-G Manoj Singa fills 5 nominated seats in Assembly, pushes seat strength to 95",
+        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-l-g-manoj-singa-fills-5-nominated-seats-in-assembly-pushes-seat-strength-to-95/article71819320.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q7",
+      "question": "Which state government recently announced a ₹57,557-crore relief package for drought-hit farmers after recording 19% below-average rainfall?",
+      "options": [
+        "Karnataka",
+        "Telangana",
+        "Maharashtra",
+        "Madhya Pradesh"
+      ],
+      "answerIndex": 2,
+      "category": "Schemes & Projects",
+      "explanation": "The Maharashtra government has declared drought in 316 out of 358 talukas and announced a ₹57,557-crore relief package for drought-hit farmers, following 19% below-average rainfall.",
+      "background": "State governments declare droughts and formulate relief packages under established calamity relief norms when agricultural tracts face severe monsoon deficits.",
+      "examRelevance": "Maharashtra announced a ₹57,557-crore relief package for drought-hit farmers across 316 talukas.",
+      "tags": [
+        "Maharashtra",
+        "Drought Relief",
+        "Schemes & Projects",
+        "Agriculture"
+      ],
+      "source": {
+        "title": "Maharashtra government announces ₹57,557-crore relief package for drought-hit farmers",
+        "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-announces-57557-crore-relief-package-for-drought-hit-farmers/article71818906.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q8",
+      "question": "During the G20 Summit sidelines, Prime Minister Modi chaired the first leaders' summit of the ACITI Partnership. What do the letters ACITI stand for?",
+      "options": [
+        "Australia-China-India Technological Integration",
+        "Asia-Canada International Trade Initiative",
+        "Australia, Canada, India Technology and Innovation Partnership",
+        "Advanced Climate and Information Technology Institution"
+      ],
+      "answerIndex": 2,
+      "category": "International",
+      "explanation": "Prime Minister Modi chaired the first leaders’ summit of the Australia, Canada, India Technology and Innovation (ACITI) Partnership on the sidelines of the G20 Summit, where the nations agreed on an action plan for AI and chip design.",
+      "background": "The ACITI partnership focuses on enhancing plurilateral cooperation among key democratic tech economies in critical fields such as artificial intelligence and semiconductor design.",
+      "examRelevance": "ACITI Partnership = Australia, Canada, India Technology and Innovation Partnership.",
+      "tags": [
+        "ACITI",
+        "G20",
+        "PM Modi",
+        "International",
+        "Technology"
+      ],
+      "source": {
+        "title": "India, Australia, Canada agree on action plan for AI, chip design: PM Modi",
+        "url": "https://www.thehindu.com/news/national/india-australia-canada-agree-on-action-plan-for-ai-chip-design-pm-modi/article71819732.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q9",
+      "question": "The Delhi High Court ordered that a 6-month Wrestling Federation of India (WFI) ban on which athlete will remain suspended till January 20?",
+      "options": [
+        "Antim Panghal",
+        "Vinesh Phogat",
+        "Bajrang Punia",
+        "Sakshi Malik"
+      ],
+      "answerIndex": 1,
+      "category": "Sports",
+      "explanation": "Justice Amit Mahajan of the Delhi High Court observed that the court's October 29 order was very clear: if the two show-cause notices issued to athlete Vinesh Phogat are decided after two weeks, the decision would be kept in abeyance till January 20.",
+      "background": "Disciplinary actions and bans by national sports federations frequently involve legal challenges regarding due process and administrative fairness.",
+      "examRelevance": "Delhi High Court ordered that the 6-month WFI ban on Vinesh Phogat remains suspended till Jan 20.",
+      "tags": [
+        "Vinesh Phogat",
+        "WFI",
+        "Delhi High Court",
+        "Sports"
+      ],
+      "source": {
+        "title": "6-month ban on Vinesh Phogat to remain suspended till Jan 20: Delhi High Court",
+        "url": "https://www.thehindu.com/news/national/six-month-wfi-ban-on-vinesh-phogat-suspended-says-delhi-high-court/article71816994.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q10",
+      "question": "Which sport's league announced a revamped ownership structure giving franchises a 60% stake?",
+      "options": [
+        "Pro Kabaddi League",
+        "Premier Badminton League",
+        "Indian Super League",
+        "Hockey India League"
+      ],
+      "answerIndex": 3,
+      "category": "Sports",
+      "explanation": "The Hockey India League revamped its ownership structure, granting participating franchises a 60% stake in the league's operational framework.",
+      "background": "Franchise-based sports leagues in India restructure equity and governance models to increase long-term financial sustainability and team owner participation.",
+      "examRelevance": "Hockey India League revamped its ownership structure to give franchises a 60% stake.",
+      "tags": [
+        "Hockey India League",
+        "Sports",
+        "Franchises"
+      ],
+      "source": {
+        "title": "Hockey India League: Ownership structure revamped, franchises get 60% stake",
+        "url": "https://www.thehindu.com/sport/hockey-india-leagueownership-structure-revamped-franchises-get-60-stake/article71819348.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q11",
+      "question": "According to reports, which two sports were missing from the initial International Olympic Committee (IOC) list of 38 disciplines for the 2032 Brisbane Olympics?",
+      "options": [
+        "Badminton and Table Tennis",
+        "Hockey and Cricket",
+        "Archery and Shooting",
+        "Wrestling and Weightlifting"
+      ],
+      "answerIndex": 1,
+      "category": "Sports",
+      "explanation": "Hockey and cricket were missing from the initial IOC list of 38 of 47 disciplines announced for the 2032 Brisbane Olympics.",
+      "background": "The International Olympic Committee finalises the Olympic sports program across multiple phases before each host edition.",
+      "examRelevance": "Hockey and cricket were missing from the initial IOC list for the 2032 Brisbane Olympics.",
+      "tags": [
+        "Olympics",
+        "Brisbane 2032",
+        "Hockey",
+        "Cricket",
+        "Sports"
+      ],
+      "source": {
+        "title": "Hockey, cricket missing from initial IOC list for 2032 Brisbane Olympics",
+        "url": "https://www.thehindu.com/sport/hockey-cricket-missing-from-initial-ioc-list-for-2032-brisbane-olympics/article71819587.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q12",
+      "question": "Which institution presented the M.S. Subbulakshmi Award to veena exponent Jayanthi Kumaresh during its 100th music festival?",
+      "options": [
+        "Shanmukhananda Sabha",
+        "Music Academy",
+        "Krishna Gana Sabha",
+        "Narana Gana Sabha"
+      ],
+      "answerIndex": 1,
+      "category": "Art & Culture",
+      "explanation": "The Music Academy inaugurated its 100th music festival, during which the M.S. Subbulakshmi Award instituted by The Hindu was presented to veena exponent Jayanthi Kumaresh.",
+      "background": "The Music Academy in Chennai is a premier institution dedicated to the preservation and promotion of Carnatic music and classical arts.",
+      "examRelevance": "Music Academy inaugurated its 100th music festival; M.S. Subbulakshmi Award given to Jayanthi Kumaresh.",
+      "tags": [
+        "Music Academy",
+        "Jayanthi Kumaresh",
+        "M.S. Subbulakshmi Award",
+        "Art & Culture"
+      ],
+      "source": {
+        "title": "Tamil Nadu CM Vijay inaugurates 100th music festival of Music Academy",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-100th-music-festival-of-music-academy/article71819254.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q13",
+      "question": "According to the Food Safety and Standards Authority of India (FSSAI), prosecution has been sanctioned after excessive pesticide residue was found in the cumin seeds of a company based in which State?",
+      "options": [
+        "Kerala",
+        "Gujarat",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The FSSAI sanctioned prosecution after pesticide residue exceeding permitted levels was detected in the cumin seeds of a Karnataka-based company, raising food safety concerns in packaged spices.",
+      "background": "FSSAI enforces food safety standards across India under the Food Safety and Standards Act, 2006, regulating manufacturers and processors.",
+      "examRelevance": "FSSAI sanctioned prosecution over pesticide residue found in cumin seeds of a Karnataka-based company.",
+      "tags": [
+        "FSSAI",
+        "Karnataka",
+        "Pesticide Residue",
+        "Food Safety"
+      ],
+      "source": {
+        "title": "Pesticide residue found in cumin seeds of Karnataka-based company; FSSAI sanctions prosecution",
+        "url": "https://www.thehindu.com/news/national/karnataka/pesticide-residue-found-in-cumin-seeds-of-karnataka-based-company-fssai-sanctions-prosecution/article71819199.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q14",
+      "question": "According to recent official figures, what was Delhi's recorded sex ratio (females per 1000 males)?",
+      "options": [
+        "929",
+        "921",
+        "933",
+        "915"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "Delhi's sex ratio rose to 929 females per 1,000 males. However, the data also noted that 75% of home births occurred without medical assistance, and the ratio has fluctuated in recent years.",
+      "background": "Demographic indicators such as the sex ratio at birth are closely monitored by public health authorities and government statistical agencies.",
+      "examRelevance": "Delhi's sex ratio rose to 929 females per 1,000 males.",
+      "tags": [
+        "Delhi",
+        "Sex Ratio",
+        "Demographics",
+        "Polity & Governance"
+      ],
+      "source": {
+        "title": "Delhi’s sex ratio rises to 929 female per 1000 male; 75% home births without medical assistance",
+        "url": "https://www.thehindu.com/news/cities/Delhi/delhis-sex-ratio-rises-to-929-female-per-1000-male-75-home-births-without-medical-assistance/article71819269.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q15",
+      "question": "According to a statement by Forest Minister Jayanta Mallabaruah, how many human deaths were caused by encounters with elephants in Assam in the year 2026?",
+      "options": [
+        "112",
+        "72",
+        "54",
+        "89"
+      ],
+      "answerIndex": 3,
+      "category": "Environment",
+      "explanation": "Assam Forest Minister Jayanta Mallabaruah stated that encounters with elephants killed 89 people in Assam in 2026, alongside 1,809 houses being damaged in human-elephant conflicts.",
+      "background": "Human-wildlife conflict remains a critical conservation and management challenge in forested and fringe states like Assam.",
+      "examRelevance": "Elephant encounters killed 89 people in Assam in 2026, per the State Forest Minister.",
+      "tags": [
+        "Assam",
+        "Elephants",
+        "Human-Wildlife Conflict",
+        "Environment"
+      ],
+      "source": {
+        "title": "Encounter with elephants killed 89 people in Assam in 2026",
+        "url": "https://www.thehindu.com/news/national/assam/encounter-with-elephants-killed-89-people-in-assam-in-2026/article71819502.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q16",
+      "question": "Which regulatory body recently proposed uniform dormancy rules for demat and trading accounts to simplify compliance and guard against fraud?",
+      "options": [
+        "SEBI",
+        "IRDAI",
+        "RBI",
+        "PFRDA"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "SEBI proposed uniform dormancy rules for demat and trading accounts aimed at bringing uniformity in classification, simplifying compliance, and safeguarding against misuse.",
+      "background": "The Securities and Exchange Board of India (SEBI) regulates capital markets and intermediaries to protect investor interests and maintain market integrity.",
+      "examRelevance": "SEBI proposed uniform dormancy rules for demat and trading accounts.",
+      "tags": [
+        "SEBI",
+        "Demat Accounts",
+        "Trading Accounts",
+        "Economy & Business"
+      ],
+      "source": {
+        "title": "SEBI proposes uniform dormancy rules for demat and trading accounts",
+        "url": "https://www.thehindu.com/business/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/article71819678.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q17",
+      "question": "What is the specific section under the Bharatiya Nyaya San(h)ita (BNS) invoked by the police regarding culpable homicide not amounting to murder in connection with the Chinakuri mine incident?",
+      "options": [
+        "Section 105",
+        "Section 120",
+        "Section 100",
+        "Section 112"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The police pressed charges under section 105 of the BNS for culpable homicide not amounting to murder, along with sections 125(a) and 125(b), against seven persons following the accident at the Chinakuri mine.",
+      "background": "The Bharatiya Nyaya Sanhita (BNS) replaced the colonial-era Indian Penal Code (IPC) as India's primary criminal code.",
+      "examRelevance": "Section 105 of BNS = culpable homicide not amounting to murder, invoked in the mine accident FIR.",
+      "tags": [
+        "BNS",
+        "Chinakuri Mine",
+        "West Bengal",
+        "Polity & Governance"
+      ],
+      "source": {
+        "title": "Workers, mining unions highlight lack of safety at the Chinakuri mine",
+        "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-workers-union-claims-it-warned-of-grave-danger-days-before-accident/article71817854.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q18",
+      "question": "According to the Supreme Court of India, when is the challenge to delimitation laws scheduled to be heard?",
+      "options": [
+        "January 15, 2027",
+        "February 2, 2027",
+        "January 6, 2027",
+        "December 28, 2026"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Supreme Court of India scheduled the hearing for challenges against delimitation laws to take place on January 6.",
+      "background": "Delimitation involves redrawing the boundaries of parliamentary or assembly constituencies, an issue of significant federal and constitutional importance in India.",
+      "examRelevance": "Supreme Court scheduled the challenge to delimitation laws for hearing on January 6.",
+      "tags": [
+        "Supreme Court",
+        "Delimitation",
+        "Polity & Governance"
+      ],
+      "source": {
+        "title": "SC to hear challenge to delimitation laws on January 6",
+        "url": "https://economictimes.indiatimes.com/news/india/supreme-court-to-hear-challenge-to-delimitation-laws-on-january-6/articleshow/136770389.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q19",
+      "question": "Which entity sent three mine rescue teams to West Bengal to assist with rescue operations following the Asansol coal mine accident?",
+      "options": [
+        "Singareni Collieries Company Limited (SCCL)",
+        "NLC India Limited",
+        "Coal India Limited (CIL)",
+        "NMDC Limited"
+      ],
+      "answerIndex": 0,
+      "category": "Miscellaneous",
+      "explanation": "The Singareni Collieries Company Limited (SCCL) dispatched three specialised mine rescue teams to West Bengal to assist with rescue operations at the Asansol coal mine accident site.",
+      "background": "Specialised mine rescue teams are deployed during mining disasters to handle toxic gases, debris clearance, and subterranean navigation.",
+      "examRelevance": "SCCL sent 3 mine rescue teams to West Bengal for the Asansol mine accident rescue operations.",
+      "tags": [
+        "SCCL",
+        "Asansol",
+        "Mine Accident",
+        "West Bengal"
+      ],
+      "source": {
+        "title": "SCCL sends three mine rescue teams to West Bengal",
+        "url": "https://www.thehindu.com/news/national/telangana/sccl-sends-three-mine-rescue-teams-to-west-bengal/article71819460.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q20",
+      "question": "In which state did the Chief Minister recently announce that a Uniform Civil Code (UCC) is under active consideration by the government?",
+      "options": [
+        "Uttarakhand",
+        "Goa",
+        "Haryana",
+        "Assam"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "Haryana Chief Minister Saini announced in the Assembly that a Uniform Civil Code is under active consideration by the state government, with extensive deliberations planned in the House.",
+      "background": "Article 44 of the Indian Constitution, contained within the Directive Principles of State Policy, states that the State shall endeavour to secure for the citizens a Uniform Civil Code throughout the territory of India.",
+      "examRelevance": "Haryana CM stated that a Uniform Civil Code is under active consideration by the state government.",
+      "tags": [
+        "Haryana",
+        "Uniform Civil Code",
+        "UCC",
+        "Polity & Governance"
+      ],
+      "source": {
+        "title": "Uniform Civil Code under active consideration of Haryana govt: CM in Assembly",
+        "url": "https://www.thehindu.com/news/national/haryana/uniform-civil-code-under-active-consideration-of-haryana-govt-cm-in-assembly/article71819717.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q21",
+      "question": "Who made the statement that the interim trade deal agreed upon with the United States will be beneficial for farmers?",
+      "options": [
+        "Piyush Goyal",
+        "Shivraj Singh Chouhan",
+        "Giriraj Singh",
+        "Narendra Modi"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Union Minister Shivraj Singh Chouhan stated that the trade deal finalized with the United States would be beneficial for farmers, amid concerns raised by certain farmer organisations.",
+      "background": "Bilateral trade agreements involving agriculture often spark extensive national debate concerning market access, domestic protections, and export competitiveness.",
+      "examRelevance": "Shivraj Singh Chouhan stated the India-US trade deal will benefit farmers.",
+      "tags": [
+        "Shivraj Singh Chouhan",
+        "India-US Trade Deal",
+        "Agriculture",
+        "Economy & Business"
+      ],
+      "source": {
+        "title": "Deal with U.S. to be beneficial for farmers, says Shivraj Singh Chouhan",
+        "url": "https://www.thehindu.com/news/national/deal-with-us-to-be-beneficial-for-farmers-says-shivraj-singh-chouhan/article71819405.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q22",
+      "question": "What is the emergency helpline number discussed in international city administration news for water, transportation, and community services?",
+      "options": [
+        "112",
+        "311",
+        "12345",
+        "911"
+      ],
+      "answerIndex": 2,
+      "category": "Miscellaneous",
+      "explanation": "Under the initiative 'Dial 12345: the city will take your call', residents can log inconveniences regarding water, transportation services, housing, and community matters into the municipal system.",
+      "background": "Municipal helpline systems streamline civic grievance redressal and improve urban governance responsiveness.",
+      "examRelevance": "Dial 12345 is used by residents to log municipal and civic grievances.",
+      "tags": [
+        "Helpline",
+        "Dial 12345",
+        "Civic Services",
+        "Miscellaneous"
+      ],
+      "source": {
+        "title": "Dial 12345: the city will take your call",
+        "url": "https://www.thehindu.com/news/international/dial-12345-the-city-will-take-your-call/article71819693.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q23",
+      "question": "According to the India Justice Report, how many human rights complaints were flagged as pending amid vacancies across 12 State commissions?",
+      "options": [
+        "24,510",
+        "56,002",
+        "42,180",
+        "71,439"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The India Justice Report flagged 56,002 human rights complaints pending amid staff vacancies and declining institutional oversight across 12 State commissions.",
+      "background": "State Human Rights Commissions (SHRCs) investigate violations of human rights and are vital cogs in India's human rights protection architecture.",
+      "examRelevance": "India Justice Report flagged 56,002 pending human rights complaints across 12 State commissions.",
+      "tags": [
+        "India Justice Report",
+        "Human Rights",
+        "Polity & Governance"
+      ],
+      "source": {
+        "title": "India Justice Report flags 56,002 human rights complaints pending amid vacancies across 12 State commissions",
+        "url": "https://www.thehindu.com/news/national/india-justice-report-flags-56002-human-rights-complaints-pending-amid-vacancies-across-12-state-commissions/article71819444.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q24",
+      "question": "Who is the Chief Minister of Chhattisgarh who ordered a high-level probe into the vandalism inside the State Assembly?",
+      "options": [
+        "Raman Singh",
+        "Bhupesh Baghel",
+        "T.S. Singh Deo",
+        "Vishnu Deo Sai"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Chhattisgarh Chief Minister Vishnu Deo Sai ordered a probe into the vandalism inside the Assembly following protests by a tribal group over reservation and land rights.",
+      "background": "Legislative assemblies maintain strict internal security protocols, and breaches or vandalism inside the premises trigger formal administrative inquiries.",
+      "examRelevance": "Vishnu Deo Sai = Chief Minister of Chhattisgarh.",
+      "tags": [
+        "Vishnu Deo Sai",
+        "Chhattisgarh",
+        "Assembly Vandalism",
+        "Polity & Governance"
+      ],
+      "source": {
+        "title": "Chhattisgarh government blames Congress over vandalism inside Assembly",
+        "url": "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-government-blames-congress-over-vandalism-inside-assembly/article71819739.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q25",
+      "question": "According to Tamil Nadu's Health Minister, what percentage of registered deaths had a medically-certified cause of death in the State in the year 2025?",
+      "options": [
+        "65%",
+        "25%",
+        "85%",
+        "40%"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Tamil Nadu achieved 100% registration of deaths; however, in 2025, only about 40% had a medically-certified cause of death, prompting an initiative to expand the recording of cause of death in a phased manner.",
+      "background": "Medical Certification of Cause of Death (MCCD) is essential for public health planning, epidemiological studies, and accurate mortality statistics.",
+      "examRelevance": "Tamil Nadu had 100% death registration in 2025, but only 40% had a medically-certified cause of death.",
+      "tags": [
+        "Tamil Nadu",
+        "Death Registration",
+        "Health",
+        "Polity & Governance"
+      ],
+      "source": {
+        "title": "Initiative to record cause of every death in T.N. to be expanded in a phased manner",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/initiative-to-record-cause-of-every-death-in-tn-to-be-expanded-in-a-phased-manner/article71818366.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q26",
+      "question": "Which city's Police Commissioner recently conducted a surprise inspection by riding pillion to review security arrangements and nightlife enforcement challenges?",
+      "options": [
+        "Hyderabad",
+        "Bengaluru",
+        "Chennai",
+        "Kochi"
+      ],
+      "answerIndex": 1,
+      "category": "Miscellaneous",
+      "explanation": "The Bengaluru City Chief Police Commissioner conducted a surprise inspection by riding pillion to assess on-the-ground issues, enforcement challenges, night patrolling, and closing hours for shops and pubs.",
+      "background": "Senior police officials conduct surprise ground inspections to evaluate frontline policing effectiveness and security protocols in sensitive areas.",
+      "examRelevance": "Bengaluru City Police Commissioner conducted a surprise night patrolling inspection by riding pillion.",
+      "tags": [
+        "Bengaluru",
+        "Police",
+        "Surprise Inspection",
+        "Miscellaneous"
+      ],
+      "source": {
+        "title": "Bengaluru City Chief Police Commissioner conducts surprise inspection by riding pillion to assess on the ground issues, enforcement challenges and night patrolling",
+        "url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-city-police-commissioner-conducts-surprise-inspection-by-riding-pillion-to-assess-on-the-ground-issues-enforcement-challenges-and-night-patrolling/article71817691.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q27",
+      "question": "What is the name of the film directed by Cristian Mungiu reviewed at the IFFK 2026 that deals with the tussle between conservatism and progressive values?",
+      "options": [
+        "Balu",
+        "Dementia",
+        "Ottanjaavalmaram",
+        "Fjord"
+      ],
+      "answerIndex": 3,
+      "category": "Art & Culture",
+      "explanation": "Cristian Mungiu’s film 'Fjord', screened at IFFK 2026, was reviewed as being dressed up as a balanced take while clearly taking a side in the tussle between conservatism and progressive values.",
+      "background": "The International Film Festival of Kerala (IFFK) showcases prominent global and domestic cinematic works, fostering cultural dialogue.",
+      "examRelevance": "Cristian Mungiu directed the film 'Fjord' featured at IFFK 2026.",
+      "tags": [
+        "IFFK 2026",
+        "Fjord",
+        "Cristian Mungiu",
+        "Art & Culture"
+      ],
+      "source": {
+        "title": "IFFK 2026 | ‘Fjord’ movie review: Cristian Mungiu’s film is dressed up as a balanced take, but clearly takes a side",
+        "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-fjord-movie-review-cristian-mungius-film-is-dressed-up-as-a-balanced-take-but-clearly-takes-a-side/article71814711.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q28",
+      "question": "Which municipal corporation was Mukka Shravani set to be sworn in as Mayor on December 16?",
+      "options": [
+        "Kurnool Municipal Corporation",
+        "Vijayawada Municipal Corporation",
+        "Tirupati Municipal Corporation",
+        "Greater Visakhapatnam Municipal Corporation (GVMC)"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Mukka Shravani was scheduled to be sworn in as the Mayor of the Greater Visakhapatnam Municipal Corporation (GVMC) on December 16.",
+      "background": "Municipal mayors head urban local bodies in India, overseeing municipal administration, civic planning, and urban development initiatives.",
+      "examRelevance": "Mukka Shravani = Mayor of GVMC (Greater Visakhapatnam Municipal Corporation).",
+      "tags": [
+        "GVMC",
+        "Mukka Shravani",
+        "Mayor",
+        "Polity & Governance"
+      ],
+      "source": {
+        "title": "Mukka Shravani to be sworn in as GVMC Mayor on December 16",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/mukka-shravani-to-be-sworn-in-as-gvmc-mayor-on-december-16/article71819097.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q29",
+      "question": "Which sector's disruptions and cloud service provider outages were cited in economic reports as spurring demand for cyber cover?",
+      "options": [
+        "Pharmaceutical supply chain",
+        "Automotive manufacturing",
+        "Cloud service disruptions / Cyber insurance sector",
+        "Banking and Finance"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "Disruptions at cloud service providers following cloud bursts and technical outages spurred corporate demand for specialized cyber cover and cyber insurance policies.",
+      "background": "As businesses migrate their infrastructure to digital and cloud platforms, cyber insurance has become an essential risk-mitigation tool against operational downtime and data breaches.",
+      "examRelevance": "Disruptions at cloud service providers spurred increased demand for cyber insurance covers.",
+      "tags": [
+        "Cyber Cover",
+        "Cloud Service Providers",
+        "Insurance",
+        "Economy & Business"
+      ],
+      "source": {
+        "title": "Cloud bursts spur cyber cover demand",
+        "url": "https://economictimes.indiatimes.com/industry/banking/finance/insure/disruptions-at-cloud-service-providers-spur-cyber-cover-demand/articleshow/136769111.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-16-q30",
+      "question": "According to the Economic Times reports, which global brokerage firms lowered their S&P 500 year-end targets citing AI risks and Federal Reserve policy uncertainty?",
+      "options": [
+        "UBS and Credit Suisse",
+        "Citigroup and Bank of America",
+        "Goldman Sachs and Morgan Stanley",
+        "J.P. Morgan and Jefferies"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "J.P. Morgan and Jefferies cut their S&P 500 targets, turning more cautious on Wall Street's outlook due to concerns over Federal Reserve policy, market valuations, and AI investment sustainability.",
+      "background": "Wall Street brokerages frequently review equity index forecasts in response to macroeconomic monetary tightening and technology sector valuations.",
+      "examRelevance": "J.P. Morgan and Jefferies cut S&P 500 targets due to AI risks and Fed uncertainty.",
+      "tags": [
+        "J.P. Morgan",
+        "Jefferies",
+        "S&P 500",
+        "Economy & Business"
+      ],
+      "source": {
+        "title": "JP Morgan, Jefferies cut S P 500 targets as AI risks and Fed uncertainty cloud outlook",
+        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms"
+      }
+    }
+  ]
+}
