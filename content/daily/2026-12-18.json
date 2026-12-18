@@ -1,0 +1,762 @@
+{
+  "id": "daily-2026-12-18",
+  "type": "daily",
+  "date": "2026-12-18",
+  "title": "Current Affairs — 18 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-18-q1",
+      "question": "Which river and stream are reported to be polluted by the continuous flow of ash slurry from the YTPS project in Telangana?",
+      "options": [
+        "Thungapahad stream and Krishna river",
+        "Musi stream and Godavari river",
+        "Manair stream and Krishna river",
+        "Kinnerasani stream and Tungabhadra river"
+      ],
+      "answerIndex": 0,
+      "category": "Environment",
+      "explanation": "Ash slurry from Telangana’s YTPS continues to flow into the Thungapahad stream and Krishna river, directly violating the environmental clearance conditions granted for the YTPS project.",
+      "background": "Industrial pollution from thermal power plants remains a critical environmental challenge in river basins, frequently triggering regulatory scrutiny and local protests.",
+      "examRelevance": "YTPS ash slurry pollution affects the Thungapahad stream and Krishna river in Telangana.",
+      "tags": [
+        "YTPS",
+        "Krishna river",
+        "Telangana",
+        "pollution"
+      ],
+      "source": {
+        "title": "Ash slurry from Telangana’s YTPS continues to flow into Krishna river",
+        "url": "https://www.thehindu.com/news/national/telangana/ash-slurry-from-ytps-continues-to-flow-into-krishna-river/article71827959.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q2",
+      "question": "Which Additional Solicitor General (ASG) has been recommended by the Supreme Court Collegium for appointment as a top court judge?",
+      "options": [
+        "Tushar Mehta",
+        "K.M. Nataraj",
+        "Balbir Singh",
+        "N. Venkataramani"
+      ],
+      "answerIndex": 1,
+      "category": "Appointments",
+      "explanation": "The Supreme Court Collegium has recommended Additional Solicitor General K.M. Nataraj for appointment as a judge of the Supreme Court. He has been serving as an ASG since January 2019.",
+      "background": "Appointments to the Supreme Court are made by the President of India on the recommendation of the Supreme Court Collegium headed by the Chief Justice of India.",
+      "examRelevance": "K.M. Nataraj = ASG recommended for Supreme Court judgeship by Collegium",
+      "tags": [
+        "Supreme Court",
+        "K.M. Nataraj",
+        "Collegium",
+        "appointments"
+      ],
+      "source": {
+        "title": "Supreme Court Collegium recommends ASG K.M. Nataraj as top court judge",
+        "url": "https://www.thehindu.com/news/national/supreme-court-collegium-recommends-asg-km-nataraj-as-top-court-judge/article71830068.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q3",
+      "question": "Keralam’s first pumped storage project, for which the survey has been completed, is located at which place?",
+      "options": [
+        "Kakkayam",
+        "Idukki",
+        "Silent Valley",
+        "Mullaperiyar"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "The survey for Keralam’s first pumped storage project at Kakkayam has been completed, with the Kerala State Electricity Board (KSEB) moving ahead with the Detailed Project Report (DPR). A Bengaluru-based consultancy was entrusted with the report.",
+      "background": "Pumped storage hydroelectric projects act as giant water batteries, helping manage peak load demands in state power grids through energy storage.",
+      "examRelevance": "Keralam's first pumped storage project = Kakkayam",
+      "tags": [
+        "Kakkayam",
+        "Kerala",
+        "pumped storage",
+        "KSEB"
+      ],
+      "source": {
+        "title": "Survey completed for Keralam’s first pumped storage project at Kakkayam; KSEB moves ahead with DPR",
+        "url": "https://www.thehindu.com/news/national/kerala/survey-completed-for-keralams-first-pumped-storage-project-at-kakkayam-kseb-moves-ahead-with-dpr/article71830063.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q4",
+      "question": "How many United Nations peacekeepers from Nepal were killed in an attack in southern Syria involving the UNDOF?",
+      "options": [
+        "Four",
+        "Eight",
+        "Two",
+        "Six"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "Four Nepalese personnel serving with the United Nations Disengagement Observer Force (UNDOF) were killed and 11 others injured in an attack in southern Syria on December 16, 2026.",
+      "background": "UNDOF was established in May 1974 by the UN Security Council following the agreed disengagement of the Israeli and Syrian forces on the Golan Heights.",
+      "examRelevance": "Four Nepalese UNDOF peacekeepers killed in southern Syria attack on December 16, 2026",
+      "tags": [
+        "UNDOF",
+        "Syria",
+        "Nepal",
+        "UN peacekeepers"
+      ],
+      "source": {
+        "title": "India condemns attack on UN peacekeepers in Syria that killed four Nepalese personnel",
+        "url": "https://www.thehindu.com/news/national/india-condemns-attack-on-un-peacekeepers-in-syria-that-killed-four-nepalese-personnel/article71829947.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q5",
+      "question": "Which streaming platform secured the U.S. broadcast rights to the 2030 and 2034 men’s FIFA World Cups?",
+      "options": [
+        "Apple TV+",
+        "Netflix",
+        "Amazon Prime Video",
+        "Paramount+"
+      ],
+      "answerIndex": 1,
+      "category": "Sports",
+      "explanation": "FIFA announced that Netflix won the U.S. broadcast rights for the 2030 and 2034 men’s World Cups with a winning bid valued between $3.75 billion and $4 billion.",
+      "background": "Streaming services are aggressively expanding into live sports broadcasting, capturing major global football tournaments traditionally held by legacy television networks.",
+      "examRelevance": "Netflix = U.S. broadcast rights winner for 2030 and 2034 FIFA men's World Cups",
+      "tags": [
+        "FIFA",
+        "Netflix",
+        "World Cup",
+        "broadcasting rights"
+      ],
+      "source": {
+        "title": "FIFA announces Netflix wins U.S. broadcast rights to the 2030 and 2034 men’s World Cups",
+        "url": "https://www.thehindu.com/sport/football/fifa-announces-netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups/article71829894.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q6",
+      "question": "What is the benchmark interest rate set by the Bank of Japan following its third rate hike of the year, reaching a 30-year high?",
+      "options": [
+        "0.75%",
+        "2.0%",
+        "1.0%",
+        "1.5%"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "The Bank of Japan raised its benchmark interest rate by 25 basis points to 1.5%, marking a 30-year high, driven by persistent inflation and a weak yen as the central bank withdraws monetary support.",
+      "background": "Japan maintained ultra-loose monetary policies with negative or near-zero interest rates for decades before beginning its recent tightening cycle to combat domestic price pressures.",
+      "examRelevance": "Bank of Japan rate hike = 1.5% (30-year high)",
+      "tags": [
+        "Bank of Japan",
+        "interest rates",
+        "inflation",
+        "economy"
+      ],
+      "source": {
+        "title": "BOJ raises rates to 30-year high, third hike this year: Why Japan is struggling to control inflation",
+        "url": "https://www.livemint.com/economy/boj-raises-rates-to-30-year-high-third-hike-this-year-why-japan-is-struggling-to-control-inflation-11797565505221.html"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q7",
+      "question": "With which countries did India sign three landmark trade agreements between December 12 and 16, as highlighted by Prime Minister Narendra Modi?",
+      "options": [
+        "UAE, Oman, and New Zealand",
+        "United Kingdom, Australia, and Japan",
+        "South Korea, Singapore, and Chile",
+        "European Union, Canada, and the U.S."
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "Prime Minister Narendra Modi noted that three landmark trade agreements were signed between December 12 and 16, connecting India with the 27-member European Union, Canada, and the U.S.",
+      "background": "Bilateral and multilateral trade pacts are vital instruments for expanding market access, boosting exports, and strengthening economic diplomacy.",
+      "examRelevance": "India signed trade agreements with EU, Canada, and the U.S. in December",
+      "tags": [
+        "trade deals",
+        "EU",
+        "Canada",
+        "USA",
+        "economy"
+      ],
+      "source": {
+        "title": "Three trade deals will propel economy to new heights, says PM Modi",
+        "url": "https://www.thehindu.com/news/national/three-trade-deals-will-propel-economy-to-new-heights-says-pm-modi/article71829675.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q8",
+      "question": "What is the updated death toll following the methane explosion at the Chinakuri No. 3 coal mine in Asansol, West Bengal?",
+      "options": [
+        "42",
+        "36",
+        "50",
+        "28"
+      ],
+      "answerIndex": 0,
+      "category": "Miscellaneous",
+      "explanation": "The death toll in the West Bengal coal mine explosion at Asansol rose to 42 after rescue teams recovered six more bodies during ongoing search operations.",
+      "background": "Mine safety and methane gas accumulation in underground coal mines remain critical hazards requiring strict adherence to safety audits and protocols.",
+      "examRelevance": "Asansol coal mine explosion death toll = 42",
+      "tags": [
+        "West Bengal",
+        "Asansol",
+        "coal mine",
+        "blast",
+        "accident"
+      ],
+      "source": {
+        "title": "West Bengal mine explosion LIVE updates: Death toll rises to 42, PM Modi holds meeting with top officials",
+        "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q9",
+      "question": "What is the magnitude of the earthquake that struck the Union Territory of Ladakh, with an epicentre located at latitude 36.043 degrees North?",
+      "options": [
+        "4.3",
+        "3.8",
+        "6.1",
+        "5.2"
+      ],
+      "answerIndex": 0,
+      "category": "Science & Tech",
+      "explanation": "An earthquake of magnitude 4.3 hit Ladakh, recorded at a depth of 119 kilometres with its epicentre at latitude 36.043 degrees North and longitude 73.774 degrees East.",
+      "background": "The Himalayan and trans-Himalayan regions, including Ladakh, lie in seismically active zones prone to tectonic movements and frequent tremors.",
+      "examRelevance": "Ladakh earthquake magnitude = 4.3 at 119 km depth",
+      "tags": [
+        "Ladakh",
+        "earthquake",
+        "seismology"
+      ],
+      "source": {
+        "title": "4.3 magnitude earthquake hits Ladakh",
+        "url": "https://www.thehindu.com/news/national/ladakh/earthquake-hits-union-territory-of-ladakh/article71829846.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q10",
+      "question": "Which U.S. Congress legislative measure regarding Jeffrey Epstein's records officially became law after Congress overrode a presidential veto?",
+      "options": [
+        "Epstein Records Bill",
+        "Federal Justice Disclosure Act",
+        "Victims' Access to Records Bill",
+        "Child Protection and Transparency Act"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "The Epstein Records Bill became law after a united U.S. Congress swiftly overrode the President's veto, following overwhelming bipartisan support in both the Senate and the House.",
+      "background": "The legislation facilitates access for Congress, state attorneys general, and victims to materials previously withheld by the Justice Department.",
+      "examRelevance": "Epstein Records Bill enacted into law after congressional veto override",
+      "tags": [
+        "USA",
+        "Epstein records",
+        "law",
+        "Congress"
+      ],
+      "source": {
+        "title": "Epstein records Bill becomes law as united U.S. Congress swiftly overrides Trump's veto",
+        "url": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q11",
+      "question": "Which city hosted the G20 summit where the Doral Declaration was announced without consensus after Brazil refused to endorse it?",
+      "options": [
+        "Chicago",
+        "New York",
+        "Washington D.C.",
+        "Miami"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "The G20 summit held in Miami announced the Doral Declaration without consensus because Brazil refused to endorse the document, which prioritises energy and market forces while skipping areas like peace and climate change.",
+      "background": "G20 communiques and declarations require unanimous consensus among member nations, making abstentions or rejections notable diplomatic developments.",
+      "examRelevance": "Doral Declaration announced at G20 Miami summit without Brazil's endorsement",
+      "tags": [
+        "G20",
+        "Miami",
+        "Doral Declaration",
+        "Brazil"
+      ],
+      "source": {
+        "title": "What is Doral Declaration announced at G-20 Miami summit? | Explained",
+        "url": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q12",
+      "question": "What is the new building plan approval processing time promised under the upgraded 'Nambike Nakshe 2.0' system in Bengaluru?",
+      "options": [
+        "Within one day",
+        "Within 30 minutes",
+        "Within 24 hours",
+        "Within two hours"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "Under the upgraded Nambike Nakshe 2.0 system announced by Bengaluru's civic authorities, building plan approvals are to be processed within two hours across all five city corporations.",
+      "background": "Digital governance and single-window clearance mechanisms are increasingly adopted by municipal bodies to streamline urban development approvals.",
+      "examRelevance": "Nambike Nakshe 2.0 = Bengaluru building plan approvals within 2 hours",
+      "tags": [
+        "Bengaluru",
+        "Nambike Nakshe 2.0",
+        "building approvals",
+        "urban governance"
+      ],
+      "source": {
+        "title": "Nambike Nakshe 2.0: Building plan approvals in Bengaluru to be processed within two hours",
+        "url": "https://www.thehindu.com/news/cities/bangalore/nambike-nakshe-20-building-plan-approvals-in-bengaluru-to-be-processed-within-two-hours/article71827235.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q13",
+      "question": "The Union Law Ministry revised the ratio of Fast Track Courts (FTCs) trying rape and POCSO cases to one court per how many pending cases?",
+      "options": [
+        "600 pending cases",
+        "100 pending cases",
+        "1000 pending cases",
+        "500 pending cases"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The Union Law Ministry revised the Fast Track Court ratio from one court per 100 pending cases to one court per 600 pending cases, which led to the abolition of 32 FTCs in Keralam.",
+      "background": "Fast Track Courts were established nationwide under specific deadlines to expedite trials in heinous crimes and reduce judicial backlogs.",
+      "examRelevance": "FTC ratio revised to 1 court per 600 pending cases by Union Law Ministry",
+      "tags": [
+        "Fast Track Courts",
+        "Law Ministry",
+        "Kerala",
+        "POCSO"
+      ],
+      "source": {
+        "title": "Centre abolishes 32 Fast Track Courts trying rape and POCSO cases in Keralam",
+        "url": "https://www.thehindu.com/news/national/kerala/centre-abolishes-32-fast-track-courts-trying-rape-and-pocso-cases-in-keralam/article71827099.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q14",
+      "question": "Which country's Congress voted to pass a bill banning vehicles from China and other adversary countries for at least 15 years?",
+      "options": [
+        "Canada",
+        "United States",
+        "United Kingdom",
+        "Australia"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "The U.S. Congress gave final approval to a bill banning vehicles from China and other adversary countries for at least 15 years, providing a major boost to domestic automakers.",
+      "background": "Legislative measures restricting technology and vehicles from geopolitical adversaries are increasingly used to protect national security and domestic industrial bases.",
+      "examRelevance": "U.S. Congress bans vehicles from China and adversary countries for at least 15 years",
+      "tags": [
+        "USA",
+        "China",
+        "vehicles",
+        "Congress",
+        "trade ban"
+      ],
+      "source": {
+        "title": "Congress votes to ban Chinese vehicles for at least 15 years, in a boon for U.S. automakers",
+        "url": "https://www.thehindu.com/sci-tech/technology/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-in-a-boon-for-us-automakers/article71829688.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q15",
+      "question": "Where was the 6th round of the China-Pakistan Dialogue on Maritime Cooperation held?",
+      "options": [
+        "Islamabad",
+        "Gwadar",
+        "Beijing",
+        "Karachi"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "Officials from Pakistan and China met for the 6th round of the China-Pakistan Dialogue on Maritime Cooperation in Islamabad, where they agreed to deepen bilateral maritime cooperation.",
+      "background": "Maritime cooperation frameworks between Beijing and Islamabad form a strategic component of the broader China-Pakistan Economic Corridor (CPEC) initiatives.",
+      "examRelevance": "6th China-Pakistan Dialogue on Maritime Cooperation held in Islamabad",
+      "tags": [
+        "China",
+        "Pakistan",
+        "maritime cooperation",
+        "Islamabad"
+      ],
+      "source": {
+        "title": "Pakistan, China agree to deepen bilateral maritime cooperation",
+        "url": "https://www.thehindu.com/news/international/pakistan-china-agree-to-deepen-bilateral-maritime-cooperation/article71829800.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q16",
+      "question": "What is the total engagement value secured by Essar Group’s data centre arm Black Box for its data centre programme in Texas after an additional order from a U.S. hyperscaler?",
+      "options": [
+        "US$300 million (Rs 3,000 crore)",
+        "US$500 million (Rs 5,000 crore)",
+        "US$270 million (Rs 2,700 crore)",
+        "US$140 million (Rs 1,400 crore)"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "Black Box secured an additional order worth US$140 million (Rs 1,400 crore) from a U.S. Tier-1 hyperscaler for its Texas data centre programme, more than doubling its total engagement value to US$270 million (Rs 2,700 crore).",
+      "background": "Essar Group's Black Box provides digital infrastructure solutions globally, capitalizing on the massive demand for data center build-outs driven by cloud and AI workloads.",
+      "examRelevance": "Black Box total engagement value for Texas data centre = US$270 million (Rs 2,700 crore)",
+      "tags": [
+        "Black Box",
+        "Essar Group",
+        "data centre",
+        "Texas"
+      ],
+      "source": {
+        "title": "Black Box shares jump 11% on additional Rs 1,400 crore order from US hyperscaler; total engagement reaches Rs 2,700 crore",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/black-box-shares-jump-11-on-additional-rs-1400-crore-order-from-us-hyperscaler-total-engagement-reaches-rs-2700-crore/articleshow/136840714.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q17",
+      "question": "Which film won acclaim at the 31st IFFK in the Malayalam Cinema Today category for following forest officer Jeevan and his wife Kaveri?",
+      "options": [
+        "Kakkayam",
+        "Leftover",
+        "Porur",
+        "La Bola Negra"
+      ],
+      "answerIndex": 1,
+      "category": "Art & Culture",
+      "explanation": "Salim Ahamed’s social drama titled 'Leftover', screened at the 31st IFFK in the Malayalam Cinema Today category, follows forest officer Jeevan and his wife Kaveri as they search for the truth about their son's identity.",
+      "background": "The International Film Festival of Kerala (IFFK) showcases prominent regional, national, and international cinema dealing with contemporary social and cultural themes.",
+      "examRelevance": "Malayalam film 'Leftover' directed by Salim Ahamed screened at 31st IFFK",
+      "tags": [
+        "IFFK",
+        "Leftover",
+        "Malayalam cinema",
+        "Salim Ahamed"
+      ],
+      "source": {
+        "title": "IFFK 2026 | ‘Leftover’ movie review: Salim Ahamed’s social drama is a harrowing critique of systemic imbalances",
+        "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-leftover-movie-review-social-drama-systemic-imbalances/article71818436.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q18",
+      "question": "Union Coal Minister G. Kishan Reddy announced that the Union government will conduct a safety audit of all coal mines following a major tragedy in which state?",
+      "options": [
+        "Jharkhand",
+        "Chhattisgarh",
+        "Odisha",
+        "West Bengal"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "Following the fatal coal mine explosion in West Bengal, Union Coal Minister G. Kishan Reddy announced that the Union government will conduct a safety audit of all coal mines across the country.",
+      "background": "Mining safety regulations in India are overseen by the Directorate General of Mines Safety (DGMS) under the Ministry of Labour and Employment, alongside administrative reviews by the Ministry of Coal.",
+      "examRelevance": "Union government to conduct safety audits across all coal mines announced by Coal Minister G. Kishan Reddy",
+      "tags": [
+        "coal mines",
+        "G. Kishan Reddy",
+        "safety audit",
+        "West Bengal"
+      ],
+      "source": {
+        "title": "Union government to conduct safety audit of all coal mines says Coal Minister G. Kishan Reddy",
+        "url": "https://www.thehindu.com/news/national/west-bengal/union-government-to-conduct-safety-audit-of-all-coal-mines-says-coal-minister-g-kishan-reddy/article71828212.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q19",
+      "question": "Which constitutional body was asked by the Supreme Court to consider a menstrual leave policy for law students facing attendance shortages?",
+      "options": [
+        "Law Commission of India",
+        "Bar Council of India",
+        "National Human Rights Commission",
+        "University Grants Commission"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The Supreme Court asked the Bar Council of India (BCI) to consider formulating a menstrual leave policy for law students while hearing a student's plea regarding attendance requirements.",
+      "background": "Educational institutions and professional regulatory bodies are increasingly examining gender-sensitive policies, including menstrual leave, to ensure equitable academic environments.",
+      "examRelevance": "Supreme Court directs Bar Council of India to consider menstrual leave policy",
+      "tags": [
+        "Supreme Court",
+        "Bar Council of India",
+        "menstrual leave",
+        "law students"
+      ],
+      "source": {
+        "title": "Supreme Court asks Bar Council of India to consider menstrual leave policy for law students",
+        "url": "https://www.thehindu.com/news/national/supreme-content/supreme-court-asks-bar-council-of-india-to-consider-menstrual-leave-policy-for-law-students/article71828079.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q20",
+      "question": "What is the name of the three-day Amaravati Festival of cinema, culture, and literature held in Vijayawada?",
+      "options": [
+        "Amaravati Sangamam",
+        "Avakai",
+        "Krishna LitFest",
+        "Andhra Utsav"
+      ],
+      "answerIndex": 1,
+      "category": "Art & Culture",
+      "explanation": "Avakai, the three-day Amaravati Festival of cinema, culture, and literature in Vijayawada, brings together filmmakers, authors, musicians, and performers.",
+      "background": "Regional cultural festivals celebrate local heritage, arts, and literature, fostering creative discourse and community engagement in Andhra Pradesh.",
+      "examRelevance": "Avakai = 3-day Amaravati Festival of cinema, culture, and literature in Vijayawada",
+      "tags": [
+        "Avakai",
+        "Vijayawada",
+        "festival",
+        "art and culture"
+      ],
+      "source": {
+        "title": "Avakai Festival in Vijayawada: Cinema, literature and culture take centre stage",
+        "url": "https://www.thehindu.com/society/history-and-culture/avakai-festival-in-vijayawada-cinema-literature-and-culture-take-centre-stage/article71821379.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q21",
+      "question": "Which state's Food Safety and Drug Administration carried out a major crackdown on counterfeit medicines covering nine districts including Agra and Lucknow?",
+      "options": [
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Bihar",
+        "Uttar Pradesh"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The Uttar Pradesh Food Safety and Drug Administration busted supply networks and carried out a massive crackdown on counterfeit medicines across nine districts, including Agra, Lucknow, and Varanasi.",
+      "background": "The proliferation of spurious drugs poses severe public health risks, prompting targeted state-level enforcement operations and raids on illegal manufacturing and distribution hubs.",
+      "examRelevance": "Uttar Pradesh Food Safety and Drug Administration cracks down on counterfeit medicines in 9 districts",
+      "tags": [
+        "Uttar Pradesh",
+        "counterfeit medicines",
+        "drug administration",
+        "public health"
+      ],
+      "source": {
+        "title": "U.P. carry out crackdown on counterfeit medicines, busts supply networks",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-carry-out-crackdown-on-counterfeit-medicines-busts-supply-networks/article71827998.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q22",
+      "question": "Amit Shah is scheduled to visit Ayodhya's Ram Temple on December 23 to inaugurate which structure erected in the courtyard outside the temple’s boundary wall?",
+      "options": [
+        "Vedic Research Library",
+        "Martyrs’ Memorial",
+        "Heritage Museum",
+        "Pilgrim Welcome Centre"
+      ],
+      "answerIndex": 1,
+      "category": "Art & Culture",
+      "explanation": "Amit Shah will visit Ayodhya’s Ram Temple on December 23 to inaugurate the Martyrs’ Memorial, which commemorates the sacrifices made by sages, kings, and karsevaks over the past 500 years.",
+      "background": "The Ram Temple complex in Ayodhya incorporates multiple memorial and infrastructural elements highlighting historical narratives and cultural milestones.",
+      "examRelevance": "Amit Shah to inaugurate Martyrs' Memorial at Ayodhya's Ram Temple on Dec 23",
+      "tags": [
+        "Ayodhya",
+        "Ram Temple",
+        "Amit Shah",
+        "Martyrs' Memorial"
+      ],
+      "source": {
+        "title": "Amit Shah to visit Ayodhya’s Ram Temple on December 23, inaugurate martyrs’ memorial",
+        "url": "https://www.thehindu.com/news/national/amit-shah-to-visit-ayodhyas-ram-temple-on-december-23-inaugurate-martyrs-memorial/article71827801.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q23",
+      "question": "Which supreme judicial body refused to stay the survey order in the Shahi Jama Masjid-Harihar temple dispute in Sambhal?",
+      "options": [
+        "Supreme Court",
+        "Uttarakhand High Court",
+        "Allahabad High Court",
+        "Delhi High Court"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The Supreme Court refused to stay the survey order in the Shahi Jama Masjid-Harihar temple dispute in Sambhal, directing that the Advocate Commissioner's report be dealt with by the trial court under the CPC.",
+      "background": "Places of worship disputes involve complex statutory frameworks under the Places of Worship Act and civil procedure rules governing commissioner surveys.",
+      "examRelevance": "Supreme Court declines to stay survey order in Sambhal mosque row",
+      "tags": [
+        "Sambhal",
+        "Supreme Court",
+        "mosque dispute",
+        "survey"
+      ],
+      "source": {
+        "title": "Sambhal mosque row: Supreme Court refuses to stay survey order in Shahi Jama Masjid-Harihar temple dispute",
+        "url": "https://www.thehindu.com/news/national/uttarakhand/sambhal-mosque-row-supreme-court-refuses-to-stay-survey-order-in-shahi-jama-masjid-harihar-temple-dispute-article71830015.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q24",
+      "question": "Greater Bengaluru Development Minister Krishna Byre Gowda announced a new enforcement drive starting January 1, 2027, targeting which unauthorized networks?",
+      "options": [
+        "Unlicensed street vending carts",
+        "Unauthorized hoarding structures",
+        "Illegal rooftop mobile towers",
+        "Illegal OFCs (Optical Fibre Cables)"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "Greater Bengaluru Development Minister Krishna Byre Gowda announced an enforcement drive to snap illegal Optical Fibre Cables (OFCs) starting January 1, 2027, to tackle urban clutter.",
+      "background": "Unregulated overhead cabling in major Indian cities poses safety hazards and aesthetic challenges, prompting repeated municipal clampdowns.",
+      "examRelevance": "Bengaluru enforcement drive to snap illegal OFCs starts January 1, 2027",
+      "tags": [
+        "Bengaluru",
+        "OFCs",
+        "Krishna Byre Gowda",
+        "civic administration"
+      ],
+      "source": {
+        "title": "Bengaluru’s illegal OFCs: Wired for connection, tangled in chaos",
+        "url": "https://www.thehindu.com/news/national/karnataka/wired-for-connection-but-tangled-in-chaos/article71826881.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q25",
+      "question": "Which panel flagged the slow progress and lack of electricity in over 800 Eklavya Model Residential Schools in Meghalaya?",
+      "options": [
+        "Parliamentary Committee on Welfare of OBCs",
+        "National Commission for Scheduled Castes (NCSC)",
+        "National Commission for Scheduled Tribes (NCST)",
+        "National Human Rights Commission (NHRC)"
+      ],
+      "answerIndex": 2,
+      "category": "Schemes & Projects",
+      "explanation": "The National Commission for Scheduled Tribes (NCST) member Jatothu Hussain flagged the slow progress of residential schools in Meghalaya, noting only four of 38 sanctioned Eklavya schools were completed in eight years.",
+      "background": "Eklavya Model Residential Schools (EMRS) are established across India to provide quality upper primary and secondary education to tribal children in remote areas.",
+      "examRelevance": "NCST flags slow progress of Eklavya schools in Meghalaya",
+      "tags": [
+        "NCST",
+        "Eklavya schools",
+        "Meghalaya",
+        "tribal welfare"
+      ],
+      "source": {
+        "title": "Tribal panel flags slow progress, lack of electricity in over 800 Eklavya schools in Meghalaya",
+        "url": "https://www.thehindu.com/news/national/meghalaya/tribal-panel-flags-slow-progress-lack-of-electricity-in-over-800-eklavya-schools-in-meghalaya/article71829877.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q26",
+      "question": "The National Stock Exchange (NSE) shares touched a fresh record high on the BSE, extending their winning streak to how many consecutive sessions?",
+      "options": [
+        "Fifth consecutive session",
+        "Seventh consecutive session",
+        "Ninth consecutive session",
+        "Eleventh consecutive session"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "Shares of the National Stock Exchange (NSE) rose 5% to a record high of ₹2,749 on the BSE, extending their winning streak to a ninth consecutive session and pushing market capitalisation to ₹6.67 lakh crore.",
+      "background": "The NSE is India's leading stock exchange, and unlisted or listed equity rallies reflect robust institutional and retail investor participation in capital markets.",
+      "examRelevance": "NSE shares hit record ₹2,749, extending rally to 9 consecutive sessions",
+      "tags": [
+        "NSE",
+        "stock market",
+        "BSE",
+        "economy"
+      ],
+      "source": {
+        "title": "NSE shares jump 5%, hit fresh record high: Is there more steam left in the rally?",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-shares-jump-5-hit-fresh-record-high-is-there-more-steam-left-in-the-rally/articleshow/136840899.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q27",
+      "question": "The Supreme Court dismissed Pawan Khera’s plea against criminal proceedings over remarks on PM Modi, directing the trial to be decided within what timeframe?",
+      "options": [
+        "Eight months",
+        "One year",
+        "Three months",
+        "Six months"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "A Supreme Court Bench of Justices P.S. Narasimha and Alok Aradhe dismissed Pawan Khera’s plea against criminal proceedings and directed the jurisdictional court to complete the trial within eight months.",
+      "background": "Criminal defamation and remarks cases involving political figures are subject to strict judicial timelines and review by apex court benches.",
+      "examRelevance": "Supreme Court dismisses Pawan Khera's plea, sets 8-month trial completion timeline",
+      "tags": [
+        "Supreme Court",
+        "Pawan Khera",
+        "criminal proceedings",
+        "trial"
+      ],
+      "source": {
+        "title": "Supreme Court dismisses Pawan Khera’s plea against criminal proceedings over remarks on PM Modi",
+        "url": "https://www.thehindu.com/news/national/supreme-court-dismisses-pawan-kheras-plea-against-criminal-proceedings-over-remarks-on-pm-modi/article71829966.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q28",
+      "question": "Which central government portal reported receiving more than 93 lakh applications with approximately 63 lakh installations facilitated by December 17?",
+      "options": [
+        "PM Ujjwala Yojana",
+        "PM Swanidhi Portal",
+        "PM Surya Ghar",
+        "PM Kisan Samman Nidhi"
+      ],
+      "answerIndex": 2,
+      "category": "Schemes & Projects",
+      "explanation": "The PM Surya Ghar portal halted fresh applications after receiving more than 93 lakh applications and facilitating approximately 63 lakh solar rooftop installations as of December 17.",
+      "background": "PM Surya Ghar: Muft Bijli Yojana aims to provide free electricity through rooftop solar installations to households across India, backed by substantial central subsidies.",
+      "examRelevance": "PM Surya Ghar portal crosses 93 lakh applications and 63 lakh installations",
+      "tags": [
+        "PM Surya Ghar",
+        "solar energy",
+        "schemes",
+        "renewable energy"
+      ],
+      "source": {
+        "title": "PM Surya Ghar halts fresh applications on its portal",
+        "url": "https://www.thehindu.com/business/Industry/pm-surya-ghar-halts-fresh-applications-on-its-portal/article71830127.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q29",
+      "question": "What is the name of the film reviewed at IFFK 2026 that serves as a queer drama bound together by the poetry of Federico Garcia Lorca and the Spanish Civil War?",
+      "options": [
+        "La Bola Negra",
+        "Amaravati Blues",
+        "Kozhikode Nights",
+        "Leftover"
+      ],
+      "answerIndex": 0,
+      "category": "Art & Culture",
+      "explanation": "The film 'La Bola Negra' screened at IFFK 2026 is a powerful queer drama that glides across three time periods, using the Spanish Civil War and the poetry of Federico Garcia Lorca as its binding threads.",
+      "background": "International film festivals feature diverse cinematic expressions exploring historical trauma, social identities, and poetic storytelling.",
+      "examRelevance": "Queer drama 'La Bola Negra' at IFFK 2026 features Federico Garcia Lorca's poetry",
+      "tags": [
+        "IFFK",
+        "La Bola Negra",
+        "cinema",
+        "Federico Garcia Lorca"
+      ],
+      "source": {
+        "title": "IFFK 2026 | ‘La Bola Negra’ movie review: Powerful queer drama that pulses with life, poetry and the voices of the silenced across generations",
+        "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-la-bola-negra-movie-review-powerful-queer-drama-that-pulses-with-life-poetry-and-the-voices-of-the-silenced-across-generations/article71827341.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-18-q30",
+      "question": "Which country's air force recently received three more delayed F-16V fighter jets from the United States?",
+      "options": [
+        "South Korea",
+        "Philippines",
+        "Ukraine",
+        "Taiwan"
+      ],
+      "answerIndex": 3,
+      "category": "Defence",
+      "explanation": "Taiwan's air force announced that it has received three more delayed F-16V fighter jets from the United States, with another three expected soon.",
+      "background": "Arms sales and defense procurement agreements between the United States and Taiwan are critical elements of regional security dynamics in the Indo-Pacific.",
+      "examRelevance": "Taiwan receives three more F-16V fighter jets from the U.S.",
+      "tags": [
+        "Taiwan",
+        "USA",
+        "F-16V",
+        "fighter jets",
+        "defence"
+      ],
+      "source": {
+        "title": "Taiwan receives three more delayed U.S. fighter jets",
+        "url": "https://www.thehindu.com/news/international/taiwan-receives-three-more-delayed-us-fighter-jets/article71830042.ece"
+      }
+    }
+  ]
+}
