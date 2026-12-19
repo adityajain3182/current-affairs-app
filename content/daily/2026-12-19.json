@@ -1,0 +1,759 @@
+{
+  "id": "daily-2026-12-19",
+  "type": "daily",
+  "date": "2026-12-19",
+  "title": "Current Affairs — 19 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-19-q1",
+      "question": "Which city is hosting the Telangana Open Data & AI Summit scheduled for January 28?",
+      "options": [
+        "Warangal",
+        "Hyderabad",
+        "Karimnagar",
+        "Nizamabad"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "The Telangana Open Data & AI Summit is scheduled to be held in Hyderabad on January 28, bringing together technology experts and policymakers to discuss data and artificial intelligence developments.",
+      "background": "Telangana has been actively promoting technology initiatives and positioning Hyderabad as a major hub for artificial intelligence and data-driven governance.",
+      "examRelevance": "Telangana Open Data & AI Summit held in Hyderabad on Jan 28.",
+      "tags": [
+        "Telangana",
+        "AI Summit",
+        "Hyderabad",
+        "Open Data"
+      ],
+      "source": {
+        "title": "Telangana Open Data & AI Summit in Hyderabad on Jan 28",
+        "url": "https://www.thehindu.com/news/national/telangana/telangana-open-data-ai-summit-in-hyderabad-on-jan-28/article71832142.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q2",
+      "question": "At which toll plaza on the Urban Extension Road was Delhi's barrier-free multi-lane free flow (MLFF) toll collection system recently operationalised?",
+      "options": [
+        "Ghazipur toll plaza",
+        "Dhaula Kuan toll plaza",
+        "Jhinjholi toll plaza",
+        "Badarpur toll plaza"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "Delhi's barrier-free multi-lane free flow (MLFF) toll collection system was operationalised at the Jhinjholi toll plaza on the Urban Extension Road, marking the third toll point in the city to be covered by the technology.",
+      "background": "The MLFF system aims to reduce congestion at highway entry and exit points by eliminating physical barriers and enabling seamless electronic toll collection.",
+      "examRelevance": "Delhi operationalised barrier-free MLFF tolling at Jhinjholi toll plaza.",
+      "tags": [
+        "Delhi",
+        "MLFF Toll",
+        "Jhinjholi",
+        "Urban Extension Road"
+      ],
+      "source": {
+        "title": "Delhi's cashless toll network gathers pace",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/roadways/delhi-operationalises-barrier-free-tolling-at-jhinjholi-e-notices-decline-at-ghazipur/articleshow/136870507.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q3",
+      "question": "How many applications were received by the department for the Andhra Pradesh DSC-2026 recruitment examinations?",
+      "options": [
+        "Around 2.50 lakh",
+        "Around 75 thousand",
+        "Around 3.00 lakh",
+        "Around 1.25 lakh"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The department received approximately 1.25 lakh applications for the Andhra Pradesh DSC-2026 recruitment examinations during the application period from November 11 to 30, 2026, with hall tickets released for exams starting December 26.",
+      "background": "Teacher recruitment exams like the District Selection Committee (DSC) tests are major state-level employment drives in Andhra Pradesh.",
+      "examRelevance": "Andhra Pradesh DSC-2026 received 1.25 lakh applications; exams begin December 26.",
+      "tags": [
+        "Andhra Pradesh",
+        "DSC-2026",
+        "Recruitment",
+        "Hall Tickets"
+      ],
+      "source": {
+        "title": "Andhra Pradesh DSC-2026 hall tickets released for download; exams from December 26",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-dsc-2026-hall-tickets-released-for-download-exams-from-december-26/article71833996.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q4",
+      "question": "Who serves as the President of the Indian Society for Mathematical Modelling and Computer Simulation (ISMMACS)?",
+      "options": [
+        "B. V. Rathish Kumar",
+        "K. Sivan",
+        "A. S. Kiran Kumar",
+        "S. Somanath"
+      ],
+      "answerIndex": 0,
+      "category": "Science & Tech",
+      "explanation": "B. V. Rathish Kumar, serving as the President of ISMMACS and an ISRO scientist, observed that emerging fields such as reduced-order modelling and AI are fundamentally rooted in mathematics.",
+      "background": "The integration of advanced mathematics and computational science is critical for modern space missions and aerospace engineering.",
+      "examRelevance": "B. V. Rathish Kumar is the President of ISMMACS.",
+      "tags": [
+        "ISRO",
+        "ISMMACS",
+        "B. V. Rathish Kumar",
+        "Applied Mathematics"
+      ],
+      "source": {
+        "title": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q5",
+      "question": "What was the approximate peak international spot price reached by gold per ounce during the extraordinary volatility of precious metals in early 2026?",
+      "options": [
+        "Around $3,595",
+        "Around $2,595",
+        "Around $5,595",
+        "Around $4,595"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "International spot gold climbed to an all-time high near $5,595 an ounce in late January 2026, while silver crossed the $100 mark to reach a record high of approximately $121.65 an ounce.",
+      "background": "Precious metals witnessed sharp volatility in 2026 driven by changing monetary policy expectations, a strengthening US dollar, and aggressive profit-taking following early record highs.",
+      "examRelevance": "International spot gold hit a record $5,595/ounce in late January 2026.",
+      "tags": [
+        "Gold",
+        "Silver",
+        "Commodities",
+        "Economy 2026"
+      ],
+      "source": {
+        "title": "Gold and Silver in 2026: From record highs to sharp corrections, What lies ahead in 2027?",
+        "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q6",
+      "question": "The United States recently approved how much in arms sales to Israel after more than three years of ongoing war?",
+      "options": [
+        "$15 billion",
+        "$3 billion",
+        "$10 billion",
+        "$6 billion"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "The United States approved $6 billion in arms sales to Israel, amidst ongoing conflict and military operations in Gaza following a previously brokered ceasefire.",
+      "background": "U.S. military aid and arms sales to Israel remain a focal point of international diplomacy and regional geopolitical discussions.",
+      "examRelevance": "U.S. approved $6 billion in arms sales to Israel.",
+      "tags": [
+        "United States",
+        "Israel",
+        "Arms Sales",
+        "Gaza"
+      ],
+      "source": {
+        "title": "U.S. approves $6 billion in arms sales to Israel",
+        "url": "https://www.thehindu.com/news/international/us-approves-6-billion-in-arms-sales-to-israel/article71834187.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q7",
+      "question": "Which battery-swapping company for electric two- and three-wheelers filed its DRHP with SEBI for a Rs 1,650 crore IPO?",
+      "options": [
+        "Crayon Motors",
+        "Battery Smart",
+        "Bounce Infinity",
+        "Sun Mobility"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Tiger Global-backed Battery Smart filed its draft red herring prospectus (DRHP) with SEBI for an initial public offering to raise up to Rs 1,650 crore, comprising a fresh issue of Rs 1,500 crore and an OFS of Rs 150 crore.",
+      "background": "The company was founded by promoters Pulkit Khurana and Siddharth Sikka, and operates in the rapidly expanding EV battery-swapping ecosystem in India.",
+      "examRelevance": "Battery Smart filed DRHP with SEBI for a Rs 1,650 crore IPO.",
+      "tags": [
+        "Battery Smart",
+        "IPO",
+        "SEBI",
+        "Tiger Global"
+      ],
+      "source": {
+        "title": "IPO Ahead! Tiger Global-backed Battery Smart files DRHP with Sebi for Rs 1,650 crore offering",
+        "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-ahead-tiger-global-backed-battery-smart-files-drhp-with-sebi-for-rs-1650-crore-offering/articleshow/136869979.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q8",
+      "question": "The Karnataka State Dalit Sangharsha Samiti organized a programme in Kalaburagi on December 25 to mark the 99th year of which historic event led by Dr. B.R. Ambedkar?",
+      "options": [
+        "Founding of the Independent Labour Party",
+        "Burning of the Manusmriti",
+        "Mahad Satyagraha",
+        "Kalaram Temple Entry Movement"
+      ],
+      "answerIndex": 1,
+      "category": "Art & Culture",
+      "explanation": "The Karnataka State Dalit Sangharsha Samiti organised a programme in Kalaburagi on December 25 to mark the 99th year of Dr. B.R. Ambedkar’s historic public burning of the Manusmriti.",
+      "background": "The burning of the ancient text in 1927 was a major landmark in the Dalit liberation movement led by Dr. B.R. Ambedkar, symbolizing resistance against caste discrimination.",
+      "examRelevance": "99th year of Manusmriti burning marked in Kalaburagi on Dec 25.",
+      "tags": [
+        "Dr. B.R. Ambedkar",
+        "Manusmriti",
+        "Kalaburagi",
+        "Karnataka"
+      ],
+      "source": {
+        "title": "Manusmriti burning: Programme to mark 99th year of historic event in Kalaburagi on December 25",
+        "url": "https://www.thehindu.com/news/national/karnataka/programme-to-mark-99th-year-of-manusmriti-burning-in-kalaburagi-on-december-25/article71831437.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q9",
+      "question": "What is the name of the grievance committee reviewing candidate complaints regarding marks calculation and exam centre irregularities for CLAT 2027?",
+      "options": [
+        "Justice M.R. Shah Committee",
+        "Justice A.K. Patnaik Committee",
+        "Justice L. Nageswara Rao Committee",
+        "Justice R.V. Raveendran Committee"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "A grievance committee headed by former Supreme Court judge Justice M.R. Shah is reviewing candidate complaints regarding answer key errors, marks calculation, and exam centre irregularities for CLAT 2027.",
+      "background": "CLAT (Common Law Admission Test) is the premier national-level entrance exam for admissions to India's National Law Universities.",
+      "examRelevance": "Justice M.R. Shah heads the CLAT 2027 grievance committee.",
+      "tags": [
+        "CLAT 2027",
+        "Justice M.R. Shah",
+        "Grievance Committee",
+        "Law Entrance"
+      ],
+      "source": {
+        "title": "CLAT 2027 candidates demand re-test after allegations of answer key errors",
+        "url": "https://www.thehindu.com/news/national/clat-2027-candidates-demand-re-test-after-allegations-of-answer-key-errors/article71832574.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q10",
+      "question": "How many Aadhaar numbers of deceased persons were deactivated by the Unique Identification Authority of India (UIDAI) to prevent identity fraud?",
+      "options": [
+        "Over 5 crore",
+        "Over 1 crore",
+        "Over 3 crore",
+        "Over 2 crore"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "UIDAI deactivated over 3 crore Aadhaar numbers of deceased persons, ensuring these numbers will never be reassigned to prevent potential identity fraud and unauthorized access to welfare benefits.",
+      "background": "Deactivation of deceased individuals' Aadhaar numbers is part of UIDAI's ongoing database hygiene and security enhancement measures.",
+      "examRelevance": "UIDAI deactivated over 3 crore Aadhaar numbers of deceased persons.",
+      "tags": [
+        "UIDAI",
+        "Aadhaar",
+        "Identity Fraud",
+        "Governance"
+      ],
+      "source": {
+        "title": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased persons",
+        "url": "https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q11",
+      "question": "Luigi Mangione was sentenced to how many years in prison for killing UnitedHealthcare CEO Brian Thompson?",
+      "options": [
+        "35 years",
+        "20 years",
+        "30 years",
+        "25 years"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "Luigi Mangione was sentenced to 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson, after the judge dismissed charges that would have made him eligible for the death penalty.",
+      "background": "The high-profile murder case drew intense global media attention and triggered debates around corporate leadership security and criminal sentencing in the United States.",
+      "examRelevance": "Luigi Mangione sentenced to 35 years in prison for killing Brian Thompson.",
+      "tags": [
+        "Luigi Mangione",
+        "UnitedHealthcare",
+        "Brian Thompson",
+        "US Court"
+      ],
+      "source": {
+        "title": "NY judge sentences Mangione to 35 years in prison in health exec killing",
+        "url": "https://www.thehindu.com/news/international/ny-judge-sentences-mangione-to-35-years-in-prison-in-health-exec-killing/article71832960.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q12",
+      "question": "Under a proposed free trade agreement (FTA), India will allow how many European Union bank branches over four years?",
+      "options": [
+        "20",
+        "25",
+        "15",
+        "10"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "India agreed to allow 15 EU bank branches over four years under an FTA, in return for allowing Indian payment firms to enter Europe, leveraging India's strength in UPI.",
+      "background": "Bilateral trade pacts between India and the European Union are designed to enhance financial integration and expand market access for banking and payment systems.",
+      "examRelevance": "India to allow 15 EU bank branches over four years under FTA.",
+      "tags": [
+        "FTA",
+        "EU Banks",
+        "UPI",
+        "Economy"
+      ],
+      "source": {
+        "title": "India to allow 15 EU bank branches over four years under FTA",
+        "url": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q13",
+      "question": "According to a study on human-wildlife conflict in Wayanad, what percentage of the district has been affected by human-elephant conflicts?",
+      "options": [
+        "5.2%",
+        "12.5%",
+        "9.9%",
+        "7.4%"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "A study found that human-elephant conflicts have affected 9.9% of Wayanad, with risks concentrated mainly in eastern Wayanad, while other animal conflicts varied across different regions of the district.",
+      "background": "Human-wildlife conflict is a growing ecological and administrative challenge in forested districts like Wayanad in Kerala.",
+      "examRelevance": "Human-elephant conflicts affected 9.9% of Wayanad according to a study.",
+      "tags": [
+        "Wayanad",
+        "Kerala",
+        "Human-Wildlife Conflict",
+        "Environment"
+      ],
+      "source": {
+        "title": "Human-elephant conflicts have affected 9.9% of Wayanad, says study",
+        "url": "https://www.thehindu.com/news/national/kerala/human-elephant-conflicts-have-affected-99-of-wayanad-says-study/article71831789.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q14",
+      "question": "Which assembly's ethics panel recently issued a 7-day notice to Prashant Kishor over alleged uncharitable remarks against NDA MLAs?",
+      "options": [
+        "Jharkhand Legislative Assembly",
+        "Uttar Pradesh Legislative Assembly",
+        "Delhi Legislative Assembly",
+        "Bihar Legislative Assembly"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The Bihar Assembly ethics panel issued a 7-day notice to Prashant Kishor, asking him to submit his response over a complaint regarding uncharitable remarks made against NDA legislators.",
+      "background": "Legislative ethics committees possess the authority to investigate complaints regarding unbecoming conduct by political figures and public commentators.",
+      "examRelevance": "Bihar Assembly ethics panel issued notice to Prashant Kishor.",
+      "tags": [
+        "Bihar Assembly",
+        "Prashant Kishor",
+        "Ethics Panel",
+        "NDA"
+      ],
+      "source": {
+        "title": "Bihar Assembly ethics panel issues 7-day notice to Prashant Kishor over remarks against NDA MLAs",
+        "url": "https://www.thehindu.com/news/national/bihar/bihar-assembly-ethics-panel-issues-7-day-notice-to-prashant-kishor-over-remarks-against-nda-mlas/article71832975.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q15",
+      "question": "What is the name of the film screened in the International Competition category at IFFK 2026 directed by Leo Thaddeus?",
+      "options": [
+        "Chevittorma",
+        "Planter's End",
+        "Varkichan",
+        "Theresia"
+      ],
+      "answerIndex": 0,
+      "category": "Art & Culture",
+      "explanation": "Directed by Leo Thaddeus, 'Chevittorma' was screened in the International Competition category at IFFK 2026, featuring actor Dileesh Pothan as an aging planter named Varkichan.",
+      "background": "The International Film Festival of Kerala (IFFK) is a prominent cinematic event held annually, showcasing critically acclaimed international and regional cinema.",
+      "examRelevance": "Leo Thaddeus directed 'Chevittorma' screened at IFFK 2026.",
+      "tags": [
+        "IFFK 2026",
+        "Leo Thaddeus",
+        "Chevittorma",
+        "Malayalam Cinema"
+      ],
+      "source": {
+        "title": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
+        "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-director-leo-thaddeus-dileesh-pothan/article71810440.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q16",
+      "question": "Türkiye's Defense Minister recently stated that his country wants to dispose of which Russian-made air defense system, which previously led to US sanctions?",
+      "options": [
+        "Tor-M1",
+        "S-400",
+        "Pantsir-S1",
+        "S-300"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Türkiye's Defence Minister stated that the country wants to dispose of its Russian S-400 missile systems, the procurement of which previously led to Turkey's removal from the U.S. F-35 program in 2019 and subsequent sanctions.",
+      "background": "The acquisition of the S-400 system by NATO-member Türkiye created significant friction in bilateral relations with the United States.",
+      "examRelevance": "Türkiye wants to dispose of Russian S-400 systems.",
+      "tags": [
+        "Türkiye",
+        "S-400",
+        "Russia",
+        "Defence"
+      ],
+      "source": {
+        "title": "Turkiye wants to dispose of Russian S-400s, says Defence Minister",
+        "url": "https://www.thehindu.com/news/international/turkiye-wants-to-dispose-of-russian-s-400s-says-defence-minister/article71834002.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q17",
+      "question": "How much crystal meth was seized in the Indian Ocean in a joint operation involving the Indian Navy's P-8I aircraft?",
+      "options": [
+        "180 kg",
+        "360 kg",
+        "500 kg",
+        "240 kg"
+      ],
+      "answerIndex": 1,
+      "category": "Defence",
+      "explanation": "A joint anti-narcotics operation involving the Indian Navy's P-8I aircraft resulted in the interception of a dhow carrying 360 kg of crystal meth in the Indian Ocean, alongside the arrest of foreign nationals.",
+      "background": "Maritime security cooperation between India and regional partners like Mauritius has been reinforced to counter illicit drug trafficking across the Indian Ocean Region.",
+      "examRelevance": "360 kg crystal meth seized in Indian Ocean by Navy's P-8I aircraft.",
+      "tags": [
+        "Indian Navy",
+        "P-8I",
+        "Drug Bust",
+        "Indian Ocean"
+      ],
+      "source": {
+        "title": "360 kg crystal meth seized in Indian Ocean",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/india-mauritius-catch-4-pakistanis-5-iranians-with-drugs-worth-rs-500-crore-indian-navys-p-8i-aircraft-intercepts-dhow-carrying-360-kg-of-crystal-meth/articleshow/136868441.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q18",
+      "question": "Following the declaration of Maharashtra being free of armed Maoism, Chief Minister Devendra Fadnavis set his sights on establishing a special task force of how many personnel to tackle drug trafficking?",
+      "options": [
+        "512 officers and personnel",
+        "420 officers and personnel",
+        "214 officers and personnel",
+        "346 officers and personnel"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "After declaring Maharashtra free of armed Maoism, Chief Minister Fadnavis set up a special task force comprising 346 officers and personnel to make the state drug-free, with participating officials receiving 30% additional pay.",
+      "background": "State-level specialized task forces are increasingly deployed to dismantle organized drug syndicates and trafficking networks.",
+      "examRelevance": "Maharashtra formed a 346-member special task force for a drug-free State.",
+      "tags": [
+        "Maharashtra",
+        "Anti-Narcotics",
+        "Devendra Fadnavis",
+        "Task Force"
+      ],
+      "source": {
+        "title": "After declaring Maharashtra ‘free of armed Maoism’, CM Fadnavis sets sights on drug-free State",
+        "url": "https://www.thehindu.com/news/national/maharashtra/after-declaring-maharashtra-free-of-armed-maoism-cm-fadnavis-sets-sights-on-drug-free-state/article71832562.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q19",
+      "question": "Sonal Shah recently launched the website of the welfare association and distributed financial assistance to children with disabilities from the families of which security force?",
+      "options": [
+        "Central Reserve Police Force (CRPF)",
+        "Central Industrial Security Force (CISF)",
+        "Border Security Force (BSF)",
+        "Indo-Tibetan Border Police (ITBP)"
+      ],
+      "answerIndex": 1,
+      "category": "Appointments",
+      "explanation": "Sonal Shah launched the Central Industrial Security Force (CISF) welfare association's website and distributed financial assistance and assistive devices to children with disabilities from CISF families.",
+      "background": "Central armed police forces maintain dedicated welfare associations to support families and personnel with special needs.",
+      "examRelevance": "Sonal Shah launched CISF welfare association's website.",
+      "tags": [
+        "CISF",
+        "Sonal Shah",
+        "Welfare Association",
+        "Disabilities Support"
+      ],
+      "source": {
+        "title": "Sonal Shah launches CISF welfare association’s website, distributes financial assistance to children with disabilities",
+        "url": "https://www.thehindu.com/news/national/sonal-shah-launches-cisf-welfare-associations-website-distributes-financial-assistance-to-children-with-disabilities/article71832567.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q20",
+      "question": "Which legislative assembly recently passed the Clinical Establishments Bill covering all recognised systems of medicine including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani?",
+      "options": [
+        "Tamil Nadu Legislative Assembly",
+        "Kerala Legislative Assembly",
+        "Maharashtra Legislative Assembly",
+        "Karnataka Legislative Assembly"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Maharashtra Assembly passed the Clinical Establishments Bill, which applies broadly across all recognised medical systems including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani.",
+      "background": "Clinical establishment legislation aims to regulate healthcare providers, standardize medical service quality, and ensure transparency across public and private hospitals.",
+      "examRelevance": "Maharashtra Assembly passed the Clinical Establishments Bill.",
+      "tags": [
+        "Maharashtra",
+        "Clinical Establishments Bill",
+        "Healthcare",
+        "Legislation"
+      ],
+      "source": {
+        "title": "Clinical Establishments Bill passed in Maharashtra Assembly",
+        "url": "https://www.thehindu.com/news/national/maharashtra/clinical-establishments-bill-passed-in-maharashtra-assembly/article71832727.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q21",
+      "question": "Which AI researcher and engineer publicly resigned from Google citing concerns that AI development is moving too fast?",
+      "options": [
+        "Timnit Gebru",
+        "Neel Nanda",
+        "Ilya Sutskever",
+        "Dario Amodei"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "Google engineer Neel Nanda publicly resigned from his position, stating on social media that AI development is moving too fast and that there is an urgent need to slow development and speed up safety measures.",
+      "background": "Public resignations by prominent AI researchers highlight ongoing internal debates within major tech firms regarding safety standards and existential risks in artificial intelligence.",
+      "examRelevance": "Google engineer Neel Nanda resigned publicly citing AI safety concerns.",
+      "tags": [
+        "Google",
+        "Neel Nanda",
+        "AI Safety",
+        "Resignation"
+      ],
+      "source": {
+        "title": "Second Google engineer resigns publicly amid AI concerns",
+        "url": "https://www.thehindu.com/news/sci-tech/technology/second-google-engineer-resigns-publicly-amid-ai-concerns/article71833962.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q22",
+      "question": "Film producer Ravindhar Chandrasekaran was among three individuals arrested in connection with an Rs 8.84-crore cyber fraud case involving which institution?",
+      "options": [
+        "Puducherry Dental College",
+        "JIPMER Puducherry",
+        "Puducherry Engineering College",
+        "Puducherry Medical University"
+      ],
+      "answerIndex": 0,
+      "category": "Miscellaneous",
+      "explanation": "Film producer Ravindhar Chandrasekaran was arrested in connection with an Rs 8.84-crore Puducherry Dental College cyber fraud after allegedly arranging bank accounts for the cybercrime syndicate in exchange for a commission.",
+      "background": "Cyber fraud investigations often trace complex financial trails involving mule accounts and intermediaries who facilitate money laundering.",
+      "examRelevance": "Film producer Ravindhar arrested in Rs 8.84-crore Puducherry Dental College cyber fraud.",
+      "tags": [
+        "Cyber Fraud",
+        "Ravindhar Chandrasekaran",
+        "Puducherry Dental College",
+        "Arrest"
+      ],
+      "source": {
+        "title": "Film producer Ravindhar among three arrested in ₹8.84-crore Puducherry Dental College cyber fraud",
+        "url": "https://www.thehindu.com/news/cities/puducherry/film-producer-ravindran-among-three-arrested-in-884-crore-puducherry-dental-college-cyber-fraud/article71829864.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q23",
+      "question": "Which pharmaceutical company acquired a 70% stake in a U.S. health supplements firm at a $165 million enterprise value?",
+      "options": [
+        "Cipla",
+        "Dr. Reddy's Laboratories",
+        "Aurobindo Pharma",
+        "Sun Pharma"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "Aurobindo Pharma made a $165 million U.S. health bet by purchasing a 70% stake in a United States supplements firm.",
+      "background": "Indian pharmaceutical majors routinely acquire international specialty and supplement brands to broaden their global footprint and diversify revenue streams.",
+      "examRelevance": "Aurobindo Pharma bought a 70% stake in a U.S. supplements firm at $165 million value.",
+      "tags": [
+        "Aurobindo Pharma",
+        "U.S. Acquisition",
+        "Health Supplements",
+        "Business"
+      ],
+      "source": {
+        "title": "Aurobindo Pharma makes $165 million US health bet",
+        "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/healthcare/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-at-165-million-enterprise-value/articleshow/136869294.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q24",
+      "question": "Which endangered wild animal was recently spotted close to the fenced Line of Control (LoC) near Silikot village in Baramulla's Uri?",
+      "options": [
+        "Himalayan Musk Deer",
+        "Kashmir Markhor",
+        "Snow Leopard",
+        "Tibetan Antelope"
+      ],
+      "answerIndex": 1,
+      "category": "Environment",
+      "explanation": "An endangered Kashmir markhor was spotted close to the fenced Line of Control near Silikot village in Baramulla's Uri, highlighting the impact of border fencing on its divided wildlife habitat.",
+      "background": "The Kashmir markhor is a rare wild goat species native to the mountain regions of Central and South Asia, holding endangered status on the IUCN Red List.",
+      "examRelevance": "Endangered Kashmir markhor spotted near LoC in Baramulla's Uri.",
+      "tags": [
+        "Kashmir Markhor",
+        "Uri",
+        "Baramulla",
+        "Wildlife Conservation"
+      ],
+      "source": {
+        "title": "Spotting of endangered Kashmir markhor close to fenced LoC puts spotlight on its divided habitat",
+        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/spotting-of-endangered-kashmir-markhor-close-to-fenced-loc-puts-spotlight-on-its-divided-habitat/article71831867.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q25",
+      "question": "According to Karnataka's Health Minister, the prevalence of anaemia among anganwadi children in the State declined to what percentage?",
+      "options": [
+        "41.0%",
+        "28.4%",
+        "31.2%",
+        "35.6%"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "Karnataka's Health Minister announced that the prevalence of anaemia among anganwadi children in the State has declined to 35.6% following targeted nutritional interventions.",
+      "background": "Combating childhood anaemia through supplementary nutrition and health monitoring is a core objective of public health programs across Indian states.",
+      "examRelevance": "Prevalence of anaemia among anganwadi children in Karnataka declined to 35.6%.",
+      "tags": [
+        "Karnataka",
+        "Anaemia",
+        "Anganwadi",
+        "Public Health"
+      ],
+      "source": {
+        "title": "Prevalence of anaemia among anganwadi children declines to 35.6% in Karnataka, says Health Minister",
+        "url": "https://www.thehindu.com/news/national/karnataka/prevalence-of-anaemiaamong-anganwadi-children-declines-to-356-in-karnataka-says-health-minister/article71831852.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q26",
+      "question": "Which company expanded its Claude AI safeguards and delayed its next major pretraining run by at least six weeks?",
+      "options": [
+        "Google DeepMind",
+        "Anthropic",
+        "OpenAI",
+        "Meta AI"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "Anthropic expanded its Claude AI safeguards and delayed its next major pretraining run by at least six weeks, while also testing a 14-day waiting period before deploying new models to build successors.",
+      "background": "AI safety firms are increasingly implementing rigorous pretraining safeguards and evaluation phases to mitigate risks associated with advanced large language models.",
+      "examRelevance": "Anthropic expanded Claude safeguards and delayed pretraining by six weeks.",
+      "tags": [
+        "Anthropic",
+        "Claude AI",
+        "AI Safeguards",
+        "Technology"
+      ],
+      "source": {
+        "title": "Anthropic expands Claude safeguards, to block pretraining research",
+        "url": "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q27",
+      "question": "Which municipal corporation recently banned the use of drinking water for construction, vehicle washing, and gardening amid water shortage concerns?",
+      "options": [
+        "Bruhat Bengaluru Mahanagara Palike (BBMP)",
+        "Delhi Municipal Corporation",
+        "Brihanmumbai Municipal Corporation (BMC)",
+        "Chennai Corporation"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Brihanmumbai Municipal Corporation (BMC) banned the use of drinking water for construction work, vehicle washing, and gardening amid growing water shortage concerns, warning of strict action against violators.",
+      "background": "Urban civic bodies frequently implement water conservation restrictions during periods of deficient rainfall or depleting reservoir storage levels.",
+      "examRelevance": "BMC banned drinking water use for construction, vehicle washing, and gardening.",
+      "tags": [
+        "BMC",
+        "Mumbai",
+        "Water Shortage",
+        "Civic Body"
+      ],
+      "source": {
+        "title": "BMC bans use of drinking water for construction, vehicle washing and gardening amid water shortage concerns",
+        "url": "https://www.thehindu.com/news/cities/mumbai/bmc-bans-use-of-drinking-water-for-construction-vehicle-washing-and-gardening-amid-water-shortage-concerns/article71832542.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q28",
+      "question": "Nagaland's Minister Kenye stated that the State expects the Centre's response on which registry by mid-January?",
+      "options": [
+        "Nagaland Tribal Registry (NTR)",
+        "National Register of Citizens (NRC)",
+        "Register of Indigenous Inhabitants of Nagaland (RIIN)",
+        "State Population Register (SPR)"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "Nagaland expects the Centre's response on the Register of Indigenous Inhabitants of Nagaland (RIIN) by mid-January, alongside pressing for increased parliamentary representation for the State.",
+      "background": "RIIN is proposed as an official master list of indigenous inhabitants of Nagaland to regulate inner-line permits and protect indigenous rights.",
+      "examRelevance": "Nagaland expects Centre's response on RIIN by mid-January.",
+      "tags": [
+        "Nagaland",
+        "RIIN",
+        "Indigenous Inhabitants",
+        "Governance"
+      ],
+      "source": {
+        "title": "Nagaland expects Centre’s response on RIIN by mid-January: Minister Kenye",
+        "url": "https://www.thehindu.com/news/national/nagaland/nagaland-expects-centres-response-on-riin-by-mid-january-minister-kenye/article71833949.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q29",
+      "question": "What is the name of the Phule, Ambedkar Centre for Philosophical and English Training located in Tellapur, Sangareddy district, Telangana?",
+      "options": [
+        "TELPET",
+        "SAPET",
+        "TACPET",
+        "PACKPET"
+      ],
+      "answerIndex": 3,
+      "category": "Art & Culture",
+      "explanation": "The Phule, Ambedkar Centre for Philosophical and English Training, popularly known as PACKPET at Tellapur in Sangareddy district, combines higher education with social transformation.",
+      "background": "Institutions inspired by social reformers like Jyotirao Phule and Dr. B.R. Ambedkar focus on empowering marginalized youth through philosophical training and linguistic skill development.",
+      "examRelevance": "PACKPET is located at Tellapur in Sangareddy district, Telangana.",
+      "tags": [
+        "PACKPET",
+        "Telangana",
+        "Ambedkar",
+        "Phule"
+      ],
+      "source": {
+        "title": "Ambedkar Phule ideas not confined to portraits and books in Telangana’s PACKPET",
+        "url": "https://www.thehindu.com/news/national/telangana/ambedkar-phule-ideas-not-confined-to-portraits-and-books-here/article71832207.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-19-q30",
+      "question": "According to the Energy Minister of Andhra Pradesh, for how many consecutive years has the state government kept its promise of no power tariff hike?",
+      "options": [
+        "Fourth year",
+        "Fifth year",
+        "Second year",
+        "Third year"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "The Andhra Pradesh government kept its promise of no power tariff hike for the fourth consecutive year, with the state absorbing revenue gaps of ₹13,589 crore in 2024-25 and ₹12,632 crore in 2025-26.",
+      "background": "State governments frequently absorb financial shortfalls in power distribution companies to shield domestic and agricultural consumers from electricity price hikes.",
+      "examRelevance": "Andhra Pradesh kept power tariffs unchanged for the fourth consecutive year.",
+      "tags": [
+        "Andhra Pradesh",
+        "Power Tariff",
+        "Energy Ministry",
+        "Economy"
+      ],
+      "source": {
+        "title": "‘A.P. govt. keeps promise of no power tariff hike for fourth year: Energy Minister",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-govt-keeps-promise-of-no-power-tariff-hike-for-fourth-year-energy-minister/article71833950.ece"
+      }
+    }
+  ]
+}
