@@ -1,0 +1,759 @@
+{
+  "id": "daily-2026-12-20",
+  "type": "daily",
+  "date": "2026-12-20",
+  "title": "Current Affairs — 20 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-20-q1",
+      "question": "The Travancore Devaswom Board (TDB) urged pilgrims not to head to Sabarimala without reservations as spot booking was closed for the conclusion of which ritual?",
+      "options": [
+        "Mandala pooja",
+        "Makaravilakku",
+        "Karthika Masa Shiva Deeksha",
+        "Vaikunta Ekadasi"
+      ],
+      "answerIndex": 0,
+      "category": "Art & Culture",
+      "explanation": "The Travancore Devaswom Board (TDB) sought help from media channels and influencers to persuade pilgrims not to head to Sabarimala without assured bookings because spot booking was closed for December 26 and 27 for the conclusion of the Mandala pooja.",
+      "background": "Sabarimala is one of the most prominent hill temple shrines in Kerala, attracting millions of devotees annually, especially during the peak pilgrimage season spanning Mandala pooja and Makaravilakku.",
+      "examRelevance": "Spot booking for Sabarimala was closed on December 26-27 for the conclusion of Mandala pooja.",
+      "tags": [
+        "Sabarimala",
+        "Travancore Devaswom Board",
+        "Kerala",
+        "Mandala pooja"
+      ],
+      "source": {
+        "title": "TDB scrambles to clear massive traffic jams and queues at Sabarimala",
+        "url": "https://www.thehindu.com/news/national/kerala/tdb-scrambles-to-clear-massive-traffic-jams-and-queues-at-sabarimala/article71837522.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q2",
+      "question": "The 'Paramapadhavaasal' was opened and processional deities were led through on the occasion of ‘Vaikunta Ekadasi’ at which famous temple?",
+      "options": [
+        "Srisailam temple",
+        "Tirupati Balaji temple",
+        "Guruvayur temple",
+        "Srirangam temple"
+      ],
+      "answerIndex": 3,
+      "category": "Art & Culture",
+      "explanation": "Devotees thronged the Srirangam temple on the occasion of 'Vaikunta Ekadasi', where the 'Paramapadhavaasal' was opened in the early hours and the processional deity Sri Namperumal was taken through the holy gateway.",
+      "background": "Vaikunta Ekadasi is a sacred day dedicated to Lord Vishnu, observed significantly in Vaishnavite temples, with the opening of the northern gate (Paramapadhavaasal) being its central ritual.",
+      "examRelevance": "Paramapadhavaasal opening is a key ritual during Vaikunta Ekadasi at the Srirangam temple.",
+      "tags": [
+        "Srirangam temple",
+        "Vaikunta Ekadasi",
+        "Tamil Nadu",
+        "Sri Namperumal"
+      ],
+      "source": {
+        "title": "Devotees throng Srirangam temple on the occasion of ‘Vaikunta Ekadasi’",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/devotees-throng-srirangam-temple-on-the-occasion-of-vaikunta-ekadasi/article71837540.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q3",
+      "question": "Which coal mine in West Bengal's Paschim Bardhaman district was the site of a tragic methane gas explosion that claimed dozens of lives in December 2026?",
+      "options": [
+        "Raniganj underground mine",
+        "Jharia coalfield",
+        "Sonepur Bazari mine",
+        "Chinakuri No. 3 mine"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "A massive explosion occurred at the Chinakuri Number 3 mine in Asansol, Paschim Bardhaman district of West Bengal, trapping miners and resulting in a significant death toll after days of grueling rescue operations.",
+      "background": "Mining accidents in the Asansol-Raniganj belt have historically raised critical concerns regarding safety protocols, ventilation limitations, and the enforcement of industrial safety standards.",
+      "examRelevance": "Chinakuri No. 3 coal mine in Asansol, West Bengal, witnessed a fatal explosion in December 2026.",
+      "tags": [
+        "Chinakuri mine",
+        "Asansol",
+        "West Bengal",
+        "coal mine blast"
+      ],
+      "source": {
+        "title": "At Asansol’s Chinakuri mine, cheap coal, cheaper lives",
+        "url": "https://www.thehindu.com/news/national/west-bengal/at-asansols-chinakuri-mine-cheap-coal-cheaper-lives/article71830863.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q4",
+      "question": "According to a report released by the Ministry of Road Transport and Highways (MoRTH), which city recorded the highest number of road accident deaths in India, holding the top slot?",
+      "options": [
+        "Bengaluru",
+        "Delhi",
+        "Chennai",
+        "Mumbai"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "According to the Ministry of Road Transport and Highways report, Delhi holds the top slot for road accident deaths in India, while Chennai ranks third with 503 deaths, and Bengaluru is just shy of the pinnacle.",
+      "background": "Road safety and urban traffic fatality statistics are systematically published by the Ministry of Road Transport and Highways to formulate targeted national highway and urban transit safety frameworks.",
+      "examRelevance": "Delhi holds the top slot for road accident deaths in India, with Chennai ranking third according to MoRTH data.",
+      "tags": [
+        "Road accidents",
+        "MoRTH",
+        "Delhi",
+        "Chennai"
+      ],
+      "source": {
+        "title": "India’s ignominious top three: Chennai ranked third in road accident deaths; Delhi holds the top slot; Bengaluru just shy of the pinnacle",
+        "url": "https://www.thehindu.com/news/cities/chennai/chennai-records-third-highest-number-of-road-accidents-in-india/article71835499.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q5",
+      "question": "What is the scheduled venue and dates for the 5-day air show 'Aero India 2027'?",
+      "options": [
+        "Lohegaon Air Force Station, Pune, March 1–5",
+        "Air Force Station Hakimpet, Hyderabad, January 20–24",
+        "Hindan Air Force Station, Ghaziabad, February 10–14",
+        "Air Force Station Yelahanka, Bengaluru, February 8–12"
+      ],
+      "answerIndex": 3,
+      "category": "Defence",
+      "explanation": "The Karnataka government reviewed preparations for Aero India 2027, confirming that the 5-day air show will be held at the Air Force Station Yelahanka in Bengaluru between February 8 and 12.",
+      "background": "Aero India is a biennial air show and aviation trade exhibition held in Bengaluru, serving as a major platform for aerospace and defence manufacturing cooperation.",
+      "examRelevance": "Aero India 2027 will be held at Air Force Station Yelahanka, Bengaluru, from February 8 to 12, 2027.",
+      "tags": [
+        "Aero India 2027",
+        "Bengaluru",
+        "Yelahanka",
+        "Defence"
+      ],
+      "source": {
+        "title": "Karnataka government reviews preparation for Aero India 2027 in Bengaluru",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-reviews-preparation-for-aero-india-2027-in-bengaluru/article71837445.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q6",
+      "question": "Who was the standout performer among Indian women at the Tata Steel World 25K marathon, finishing 10th overall and first among Indian women on her debut?",
+      "options": [
+        "Shrabana Chatterjee",
+        "Sayali Satghare",
+        "Bhavika Ahire",
+        "Ankita Dhyani"
+      ],
+      "answerIndex": 3,
+      "category": "Sports",
+      "explanation": "Olympian Ankita Dhyani was the standout performer among Indian women at the Tata Steel World 25K marathon, finishing 10th overall and first among Indian women with a timing of 1:26:49 on her debut appearance.",
+      "background": "The Tata Steel World 25K is a prominent annual long-distance running event held in India that attracts elite international and national athletes.",
+      "examRelevance": "Ankita Dhyani finished first among Indian women at the Tata Steel World 25K marathon with a time of 1:26:49.",
+      "tags": [
+        "Ankita Dhyani",
+        "Tata Steel World 25K",
+        "Marathon",
+        "Sports"
+      ],
+      "source": {
+        "title": "Tata Steel World 25K marathon: Geay, Alemayehu win titles; Loodhi, Dhyani lead Indian challenge",
+        "url": "https://www.thehindu.com/sport/athletics/tata-steel-world-25k-marathon-on-december-20-2026/article71837414.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q7",
+      "question": "Which medium pacer led India's bowling attack to crush South Africa and seal the One-Day International series, claiming 4 wickets for 43 runs?",
+      "options": [
+        "Ankita Dhyani",
+        "Sayali Satghare",
+        "Harmanpreet Kaur",
+        "Bhavika Ahire"
+      ],
+      "answerIndex": 1,
+      "category": "Sports",
+      "explanation": "India's victory against South Africa to seal the ODI series was set up by medium pacer Sayali Satghare, who claimed 4/43, including three crucial wickets inside the powerplay.",
+      "background": "Bilateral women's cricket series serve as vital preparation windows for international tournaments and help build squad depth in pace and spin bowling departments.",
+      "examRelevance": "Sayali Satghare took 4/43 against South Africa to help India seal the Women's ODI series.",
+      "tags": [
+        "Sayali Satghare",
+        "Women's Cricket",
+        "India vs South Africa",
+        "Sports"
+      ],
+      "source": {
+        "title": "Harmanpreet’s purple patch continues as India crush South Africa, seal series",
+        "url": "https://www.thehindu.com/sport/cricket/india-south-africa-womens-one-day-cricket-match-december-19-2026/article71835166.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q8",
+      "question": "According to trade commissioner Erik Odar, which bilateral trade agreement is expected to open fresh opportunities, improve market access, and encourage local investment for Swedish firms?",
+      "options": [
+        "India-UK FTA",
+        "India-Nordic Free Trade Agreement",
+        "India-US Bilateral Trade Pact",
+        "India-EU FTA"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Swedish Trade Commissioner Erik Odar stated that the India-EU Free Trade Agreement (FTA) will open fresh opportunities for Swedish firms by improving market access, strengthening supply chains, and encouraging local investment.",
+      "background": "Free Trade Agreements negotiated between India and European blocs aim to reduce trade barriers, boost bilateral investments, and foster technological collaboration.",
+      "examRelevance": "The India-EU FTA will enhance market access and supply chain integration for Swedish companies in India.",
+      "tags": [
+        "India-EU FTA",
+        "Sweden",
+        "Erik Odar",
+        "Foreign Trade"
+      ],
+      "source": {
+        "title": "India-EU FTA to open fresh opportunities for Swedish firms: Trade envoy",
+        "url": "https://www.thehindu.com/news/national/india-eu-fta-to-open-fresh-opportunities-for-swedish-firms-trade-envoy/article71837500.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q9",
+      "question": "According to a CII report, free trade agreements (FTAs) and partner country trade deals could add how much to India's export kitty and create millions of jobs?",
+      "options": [
+        "$162 billion",
+        "$100 billion",
+        "$250 billion",
+        "$75 billion"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "A report by the Confederation of Indian Industry (CII) highlights that exports to FTA partner countries could grow by $162 billion and add nearly 90 million jobs to India's economy.",
+      "background": "Export-led growth strategies rely heavily on preferential trade agreements that lower tariffs and integrate domestic manufacturing into global value chains.",
+      "examRelevance": "Trade deals and FTAs could add $162 billion to India's exports and generate 90 million jobs, per CII.",
+      "tags": [
+        "CII",
+        "Exports",
+        "FTA",
+        "Economy"
+      ],
+      "source": {
+        "title": "Trade deals could add $162 bn to India’s export kitty",
+        "url": "https://www.economictimes.indiatimes.com/news/economy/foreign-trade/exports-to-fta-partner-countries-could-grow-by-162-billion-add-90-million-jobs-cii/articleshow/136890280.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q10",
+      "question": "Which civic body recently unveiled 24 sanitation vehicles worth ₹4.25 crore, urging households to cut plastic use and segregate waste?",
+      "options": [
+        "Greater Visakhapatnam Municipal Corporation (GVMC)",
+        "Hyderabad Metropolitan Development Authority (HMDA)",
+        "Bruhat Bengaluru Mahanagara Palike (BBMP)",
+        "Greater Chennai Corporation (GCC)"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "GVMC Commissioner Ketan Garg unveiled 24 sanitation vehicles worth ₹4.25 crore in Visakhapatnam, while urging households to cut plastic use, segregate waste at source, and install rooftop solar panels.",
+      "background": "Urban local bodies across India frequently upgrade sanitation fleets and promote sustainable waste management practices under urban cleanliness and smart city initiatives.",
+      "examRelevance": "GVMC unveiled 24 sanitation vehicles worth ₹4.25 crore in Visakhapatnam.",
+      "tags": [
+        "Visakhapatnam",
+        "GVMC",
+        "Sanitation",
+        "Ketan Garg"
+      ],
+      "source": {
+        "title": "Visakhapatnam civic body unveils 24 sanitation vehicles worth ₹4.25 crore",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/visakhapatnam-civic-body-unveils-24-sanitation-vehicles-worth-425-crore/article71835514.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q11",
+      "question": "According to the draft voter list released for West Bengal, which district has the highest number of electors among all districts in the state?",
+      "options": [
+        "Hooghly",
+        "Nadia",
+        "South 24 Parganas",
+        "Purba Bardhaman"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "West Bengal's draft voter list puts the total electorate at 6.85 crore, with South 24 Parganas recording the most electors among all districts in the State.",
+      "background": "Voter list revisions and electoral rolls are updated periodically by the Election Commission of India to ensure transparent democratic participation ahead of polls.",
+      "examRelevance": "West Bengal's draft voter list sets the electorate at 6.85 crore, with South 24 Parganas having the highest electors.",
+      "tags": [
+        "West Bengal",
+        "Voter list",
+        "South 24 Parganas",
+        "Elections"
+      ],
+      "source": {
+        "title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+        "url": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q12",
+      "question": "Which company's rocket launch test program features a unique 'double catch' mechanism using mechanical arms on a launch tower at Starbase in Texas?",
+      "options": [
+        "SpaceX",
+        "Blue Origin",
+        "Virgin Galactic",
+        "Rocket Lab"
+      ],
+      "answerIndex": 0,
+      "category": "Science & Tech",
+      "explanation": "Elon Musk's company SpaceX aims for a double catch on its Starship rocket launch, following its historic first-ever catch of a rocket upper stage using mechanical arms at Starbase in south Texas.",
+      "background": "Reusable rocket technology pioneered by SpaceX significantly reduces launch costs by capturing and reusing major rocket components after flight testing.",
+      "examRelevance": "SpaceX's Starship program features mechanical arms at Starbase, Texas, designed to catch rocket stages.",
+      "tags": [
+        "SpaceX",
+        "Starship",
+        "Elon Musk",
+        "Starbase"
+      ],
+      "source": {
+        "title": "SpaceX aims again for double catch on Starship rocket launch",
+        "url": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q13",
+      "question": "Which international organization reported 7 Nipah virus cases and 5 deaths in Telangana, rating the public health risk as low?",
+      "options": [
+        "Centers for Disease Control and Prevention (CDC)",
+        "World Health Organization (WHO)",
+        "Indian Council of Medical Research (ICMR)",
+        "Food and Agriculture Organization (FAO)"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "The World Health Organization (WHO) reported 7 Nipah cases and 5 deaths in Telangana, rating the overall public health risk as low.",
+      "background": "Nipah virus is a zoonotic pathogen capable of causing severe disease in both animals and humans, prompting strict epidemiological surveillance by global and national health bodies.",
+      "examRelevance": "WHO reported 7 Nipah cases and 5 deaths in Telangana, assessing the public health risk as low.",
+      "tags": [
+        "WHO",
+        "Nipah virus",
+        "Telangana",
+        "Public Health"
+      ],
+      "source": {
+        "title": "WHO reports 7 Nipah cases, 5 deaths in Telangana",
+        "url": "https://www.economictimes.indiatimes.com/news/india/who-reports-7-nipah-cases-5-deaths-in-telangana-rates-public-health-risk-low/articleshow/136888803.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q14",
+      "question": "Which Indian cricket team captain stated that the team has zeroed in on a core group of 20 players for the ODIs leading up to the ICC World Cup 2027 in South Africa?",
+      "options": [
+        "Rohit Sharma",
+        "Hardik Pandya",
+        "Virat Kohli",
+        "Shubman Gill"
+      ],
+      "answerIndex": 3,
+      "category": "Sports",
+      "explanation": "Indian ODI captain Shubman Gill announced that the team has identified a core group of 20 players who will play ODIs until the start of the 2027 World Cup in South Africa.",
+      "background": "Long-term strategic planning for ICC World Cups involves narrowing down squad rotations during bilateral series to stabilize team combinations.",
+      "examRelevance": "Shubman Gill leads India's planning with a core group of 20 players for the 2027 ODI World Cup in South Africa.",
+      "tags": [
+        "Shubman Gill",
+        "ICC World Cup 2027",
+        "Cricket",
+        "BCCI"
+      ],
+      "source": {
+        "title": "We have zeroed in core group of 20 who will be playing ODIs till start of World Cup, says Shubman Gill",
+        "url": "https://www.thehindu.com/sport/cricket/captain-shubman-gill-icc-world-cup-2027-india-preparation/article71837470.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q15",
+      "question": "Which prominent public sector undertaking (PSU) was among the companies turning ex-record date for corporate actions during the Christmas week of December 2026?",
+      "options": [
+        "ONGC",
+        "Coal India",
+        "NTPC",
+        "GAIL"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "GAIL was among three stocks turning ex-record date during the holiday-shortened Christmas week for corporate actions such as dividends, bonus issues, and stock splits.",
+      "background": "Ex-record dates determine shareholder eligibility for corporate benefits like dividends and bonus shares, serving as key milestones for equity investors.",
+      "examRelevance": "GAIL is among the companies whose stocks turned ex-record date during the December 2026 corporate action week.",
+      "tags": [
+        "GAIL",
+        "Stock Market",
+        "Dividends",
+        "Economy"
+      ],
+      "source": {
+        "title": "Dividends, stock split bonus issue: GAIL among 3 stocks turning ex-record date this Christmas week. Do you own any?",
+        "url": "https://www.economictimes.indiatimes.com/markets/stocks/news/dividends-stock-split-bonus-issue-gail-among-3-stocks-turning-ex-record-date-this-christmas-week-do-you-own-any/articleshow/136889652.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q16",
+      "question": "Which former Australian Test cricketer quit the Indian Premier League (IPL) despite being retained by Lucknow Super Giants, subsequently signing with PSL franchise Hyderabad Kingsmen?",
+      "options": [
+        "Mitchell Marsh",
+        "Glenn Maxwell",
+        "Marcus Stoinis",
+        "David Warner"
+      ],
+      "answerIndex": 0,
+      "category": "Sports",
+      "explanation": "Mitchell Marsh quit the IPL despite being retained by Lucknow Super Giants and was shortly after unveiled by Pakistan Super League (PSL) franchise Hyderabad Kingsmen on a lucrative three-year deal.",
+      "background": "Player movements between major franchise Twenty20 leagues highlight the complex contractual landscapes and career choices modern professional cricketers navigate.",
+      "examRelevance": "Mitchell Marsh quit the IPL after being retained by LSG and joined PSL franchise Hyderabad Kingsmen.",
+      "tags": [
+        "Mitchell Marsh",
+        "IPL",
+        "PSL",
+        "Cricket"
+      ],
+      "source": {
+        "title": "Mitchell Marsh within his rights to quit IPL, lifetime ban ‘over the top’: ACA chief",
+        "url": "https://www.thehindu.com/sport/cricket/mitchell-marsh-within-his-rights-to-quit-ipl-lifetime-ban-over-the-top-aca-chief/article71837449.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q17",
+      "question": "Following comments by U.S. leaders regarding potential military action, which nation's President vowed 'hell on Earth' if attacked?",
+      "options": [
+        "Cuba",
+        "Venezuela",
+        "Iran",
+        "North Korea"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "Cuban President Miguel Diaz-Canel vowed 'hell on Earth' if attacked, following speculation and comments from Washington regarding potential U.S. military action against the island nation.",
+      "background": "Geopolitical tensions between the United States and Cuba have persisted for decades, with occasional escalations triggered by diplomatic statements and policy shifts.",
+      "examRelevance": "Cuban President Miguel Diaz-Canel warned of severe consequences if Cuba faced U.S. military action.",
+      "tags": [
+        "Cuba",
+        "Miguel Diaz-Canel",
+        "USA",
+        "International Relations"
+      ],
+      "source": {
+        "title": "Cuban President vows ‘hell on Earth’ if attacked, after Trump comments",
+        "url": "https://www.thehindu.com/news/international/cuban-president-vows-hell-on-earth-if-attacked-after-trump-comments/article71837338.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q18",
+      "question": "In which body of water were two Indian seafarers reported safe after a tanker came under drone attack?",
+      "options": [
+        "Persian Gulf",
+        "Black Sea",
+        "Red Sea",
+        "Strait of Hormuz"
+      ],
+      "answerIndex": 1,
+      "category": "Defence",
+      "explanation": "Two Indian seafarers were confirmed safe after a commercial tanker came under a drone attack in the Black Sea, with Indian diplomatic missions facilitating their safe return.",
+      "background": "Maritime security threats in conflict zones such as the Black Sea continue to endanger commercial shipping crews, requiring active consular intervention for stranded seafarers.",
+      "examRelevance": "Two Indian seafarers were rescued and secured after a drone attack on a tanker in the Black Sea.",
+      "tags": [
+        "Black Sea",
+        "Indian Seafarers",
+        "Drone Attack",
+        "Maritime Security"
+      ],
+      "source": {
+        "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
+        "url": "https://www.thehindu.com/news/national/two-indian-seafarers-safe-after-tanker-comes-under-drone-attack-in-black-sea/article71837434.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q19",
+      "question": "On the occasion of Vijay Diwas, the town of Avadi named a park after which martyred Indian soldier whose ancestral place is Paruthipattu?",
+      "options": [
+        "Colonel B. Santosh Babu",
+        "Major Mukund Varadarajan",
+        "Major Sandeep Unnikrishnan",
+        "Captain Vikram Batra"
+      ],
+      "answerIndex": 1,
+      "category": "Awards & Honours",
+      "explanation": "On Vijay Diwas, Avadi named a local park after the martyred Indian soldier Major Mukund Varadarajan, whose ancestral place is Paruthipattu.",
+      "background": "Major Mukund Varadarajan was an Ashok Chakra awardee (posthumous) from the Rajput Regiment who made the supreme sacrifice while battling terrorists in Jammu and Kashmir.",
+      "examRelevance": "Avadi named a park after martyred Ashok Chakra recipient Major Mukund Varadarajan on Vijay Diwas.",
+      "tags": [
+        "Major Mukund Varadarajan",
+        "Vijay Diwas",
+        "Avadi",
+        "Paruthipattu"
+      ],
+      "source": {
+        "title": "On Vijay Diwas, Avadi names park after martyr",
+        "url": "https://www.thehindu.com/news/cities/chennai/on-vijay-diwas-avadi-names-park-after-martyr/article71834825.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q20",
+      "question": "The Border Security Force (BSF) intercepted and killed an armed intruder carrying weapons and drugs along the International Border in which district of Punjab?",
+      "options": [
+        "Gurdaspur",
+        "Tarn Taran",
+        "Ferozepur",
+        "Amritsar"
+      ],
+      "answerIndex": 2,
+      "category": "Defence",
+      "explanation": "The BSF rejected Pakistan's claim regarding an alleged civilian killing, stating that an armed intruder carrying weapons and drugs was shot along the international border in Punjab's Ferozepur district.",
+      "background": "The BSF guards the sensitive international border along India's western frontier, frequently thwarting infiltration and narcotics smuggling bids.",
+      "examRelevance": "BSF neutralised an armed drug smuggler and intruder along the international border in Punjab's Ferozepur district.",
+      "tags": [
+        "BSF",
+        "Ferozepur",
+        "Punjab",
+        "Border Security"
+      ],
+      "source": {
+        "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+        "url": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q21",
+      "question": "Which state's draft voter list recorded an electorate of 6.85 crore with South 24 Parganas having the highest number of electors?",
+      "options": [
+        "Odisha",
+        "Bihar",
+        "Jharkhand",
+        "West Bengal"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "West Bengal's draft voter list placed the total electorate at 6.85 crore, with South 24 Parganas registering the highest number of electors among all districts in the state.",
+      "background": "Comprehensive electoral roll revisions are conducted prior to state assembly or national general elections to ensure clean and accurate voter databases.",
+      "examRelevance": "West Bengal's draft electoral rolls put the state's total electorate at 6.85 crore.",
+      "tags": [
+        "West Bengal",
+        "Electorate",
+        "Voter List",
+        "Polity"
+      ],
+      "source": {
+        "title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+        "url": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q22",
+      "question": "According to reports by international media in December 2026, political tensions flared in Bangladesh amid speculation over the planned return of which former leader?",
+      "options": [
+        "Khaleda Zia",
+        "Tarique Rahman",
+        "Sheikh Hasina",
+        "Muhammad Yunus"
+      ],
+      "answerIndex": 2,
+      "category": "International",
+      "explanation": "Fresh clashes erupted in Bangladesh leaving several dead and injured amid political tensions surrounding the planned return of former leader Sheikh Hasina.",
+      "background": "Political realignments and leadership transitions in South Asian nations have significant regional security implications for India and its neighbours.",
+      "examRelevance": "Clashes broke out in Bangladesh amid political developments surrounding Sheikh Hasina's planned return.",
+      "tags": [
+        "Bangladesh",
+        "Sheikh Hasina",
+        "Political Tensions",
+        "International"
+      ],
+      "source": {
+        "title": "7 killed, over 80 injured in fresh clashes in Bangladesh amid Hasina’s planned return",
+        "url": "https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q23",
+      "question": "Who is the captain and wicketkeeper-batter leading India's batting lineup in the U19 Women's Asia Cup final against Sri Lanka?",
+      "options": [
+        "Sayali Satghare",
+        "Ankita Dhyani",
+        "Bhavika Ahire",
+        "Harmanpreet Kaur"
+      ],
+      "answerIndex": 2,
+      "category": "Sports",
+      "explanation": "India's batting lineup in the U19 Women's Asia Cup final against Sri Lanka is anchored by their captain and wicketkeeper-batter Bhavika Ahire.",
+      "background": "Age-group cricket tournaments like the U19 Women's Asia Cup provide a crucial developmental pathway for emerging female cricketers to transition to international representation.",
+      "examRelevance": "Bhavika Ahire captains the Indian U19 women's cricket team as wicketkeeper-batter.",
+      "tags": [
+        "Bhavika Ahire",
+        "U19 Women's Asia Cup",
+        "Cricket",
+        "Sports"
+      ],
+      "source": {
+        "title": "Batting might meets spin threat as India face Sri Lanka in U19 Women's Asia Cup final",
+        "url": "https://www.thehindu.com/sport/cricket/batting-might-meets-spin-threat-as-india-face-sri-lanka-in-u19-womens-asia-cup-final/article71836347.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q24",
+      "question": "What is the name of the seven-day series of rituals beginning at the Srisailam temple to conclude the Karthika Masa Shiva Deeksha?",
+      "options": [
+        "Mandala pooja celebrations",
+        "Paramapadhavaasal festival",
+        "Karthika Masa Shiva Deeksha rituals",
+        "Vaikunta Ekadasi rituals"
+      ],
+      "answerIndex": 2,
+      "category": "Art & Culture",
+      "explanation": "The seven-day rituals to conclude the Karthika Masa Shiva Deeksha began at the Srisailam temple, with services held twice daily at camps along the path to Patalaganga.",
+      "background": "Srisailam, located in Andhra Pradesh, is one of the twelve sacred Jyotirlinga shrines of Lord Shiva, drawing massive gatherings of ascetics and devotees during Karthika Masa.",
+      "examRelevance": "Seven-day rituals concluding Karthika Masa Shiva Deeksha were held at Srisailam temple.",
+      "tags": [
+        "Srisailam temple",
+        "Karthika Masa Shiva Deeksha",
+        "Andhra Pradesh",
+        "Rituals"
+      ],
+      "source": {
+        "title": "Seven-day rituals to conclude Karthika Masa Shiva Deeksha begin at Srisailam temple",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/seven-day-rituals-to-conclude-karthika-masa-shiva-deeksha-begin-at-srisailam-temple/article71837543.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q25",
+      "question": "A massive fire resulting in fatalities due to suffocation erupted at a sofa and furniture warehouse located in a textile park in which city of Gujarat?",
+      "options": [
+        "Ahmedabad",
+        "Vadodara",
+        "Surat",
+        "Rajkot"
+      ],
+      "answerIndex": 2,
+      "category": "Miscellaneous",
+      "explanation": "A major fire broke out at a furniture and sofa warehouse located in the Ichhapore locality textile park in Surat, Gujarat, resulting in multiple fatalities due to suffocation.",
+      "background": "Industrial safety and warehouse fire compliance are vital regulatory areas overseen by municipal fire departments across urban manufacturing hubs.",
+      "examRelevance": "A fatal warehouse fire broke out in the Ichhapore locality of Surat, Gujarat.",
+      "tags": [
+        "Surat",
+        "Gujarat",
+        "Fire accident",
+        "Ichhapore"
+      ],
+      "source": {
+        "title": "Nine killed after fire erupts at furniture warehouse in Surat",
+        "url": "https://www.thehindu.com/news/national/gujarat/several-killed-blaze-furniture-warehouse-in-surat-at-gujarat-on-december-20-2026/article71837496.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q26",
+      "question": "Which former Union Minister called upon Odisha Chief Minister Mohan Charan Majhi to convene a special session to frame PESA rules for the state?",
+      "options": [
+        "Bhartruhari Mahtab",
+        "Naveen Patnaik",
+        "Dharmendra Pradhan",
+        "Srikant Jena"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Former Union Minister Srikant Jena urged Odisha Chief Minister Mohan Charan Majhi to convene a special session of the assembly to frame Panchayat (Extension to Scheduled Areas) PESA rules for Odisha.",
+      "background": "The PESA Act empowers gram sabhas in scheduled tribal areas with self-governance rights over natural resources and local administrative matters.",
+      "examRelevance": "Srikant Jena urged Odisha CM Mohan Charan Majhi to frame PESA rules for Odisha.",
+      "tags": [
+        "Srikant Jena",
+        "PESA rules",
+        "Odisha",
+        "Tribal Rights"
+      ],
+      "source": {
+        "title": "Former Union Minister Srikant Jena calls for convening a special session to frame PESA rules for Odisha",
+        "url": "https://www.thehindu.com/news/national/odisha/former-union-minister-srikant-jena-calls-for-convening-a-special-session-to-frame-pesa-rules-for-odisha/article71835469.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q27",
+      "question": "Which prominent cricket legend described young Indian batter Vaibhav Sooryavanshi as 'a talent that comes once in centuries'?",
+      "options": [
+        "Sachin Tendulkar",
+        "Ricky Ponting",
+        "Sunil Gavaskar",
+        "Wasim Akram"
+      ],
+      "answerIndex": 3,
+      "category": "Sports",
+      "explanation": "Former Pakistan fast bowler Wasim Akram praised young Indian cricket prodigy Vaibhav Sooryavanshi, calling him a talent that comes once in centuries.",
+      "background": "Praise from legendary international fast bowlers highlights the rapid rise and exceptional skill set of young prodigies in domestic and age-group cricket circuits.",
+      "examRelevance": "Wasim Akram lauded Indian cricketer Vaibhav Sooryavanshi as a once-in-centuries talent.",
+      "tags": [
+        "Wasim Akram",
+        "Vaibhav Sooryavanshi",
+        "Cricket",
+        "Sports"
+      ],
+      "source": {
+        "title": "Sooryavanshi a talent that comes once in centuries, says Wasim Akram",
+        "url": "https://www.thehindu.com/sport/cricket/sooryavanshi-a-talent-that-comes-once-in-centuries-says-wasim-akram/article71836349.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q28",
+      "question": "In which state did the Nandyal Collector suspend a Midthur tahsildar over land mutation irregularities following a public perception assessment?",
+      "options": [
+        "Karnataka",
+        "Andhra Pradesh",
+        "Telangana",
+        "Tamil Nadu"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The Nandyal Collector suspended the Midthur tahsildar in Andhra Pradesh over land mutation irregularities after Midthur was identified as the state's worst-performing mandal in revenue service public perception assessments.",
+      "background": "District administrative collectors monitor revenue department accountability to root out corruption and improve delivery of land record services to citizens.",
+      "examRelevance": "Nandyal Collector suspended the Midthur tahsildar in Andhra Pradesh over land mutation irregularities.",
+      "tags": [
+        "Nandyal",
+        "Andhra Pradesh",
+        "Tahsildar",
+        "Governance"
+      ],
+      "source": {
+        "title": "Nandyal Collector suspends Midthur tahsildar over land mutation irregularities",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-collector-suspends-midthur-tahsildar-over-land-mutation-irregularities/article71837492.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q29",
+      "question": "Which state board announced interim protection for waqf land parcels in Secunderabad following proposed acquisition and resumption concerns?",
+      "options": [
+        "Andhra Pradesh State Waqf Board",
+        "Karnataka State Board of Auqaf",
+        "Telangana State Waqf Board",
+        "Tamil Nadu Wakf Board"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Telangana State Waqf Board submitted that interim protection was given to waqf land parcels in Secunderabad to preserve their religious character against proposed acquisition.",
+      "background": "Waqf boards are statutory bodies tasked with administering and protecting registered waqf properties endowed for religious and charitable purposes under Islamic law.",
+      "examRelevance": "Telangana State Waqf Board granted interim protection to waqf land parcels in Secunderabad.",
+      "tags": [
+        "Telangana Waqf Board",
+        "Secunderabad",
+        "Waqf land",
+        "Governance"
+      ],
+      "source": {
+        "title": "Interim protection given to waqf land parcels in Secunderabad: Waqf Board",
+        "url": "https://www.thehindu.com/news/national/telangana/interim-protection-given-to-waqf-land-parcels-in-secunderabad-state-waqf-board/article71834970.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-20-q30",
+      "question": "Which state's Lokayukta initiated a probe into alleged irregularities in the khata transfer of 34 acres of government gomala land in Hulikunte village?",
+      "options": [
+        "Maharashtra",
+        "Kerala",
+        "Karnataka",
+        "Goa"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Karnataka Lokayukta launched an investigation into alleged irregularities in the khata transfer of 34 acres of government gomala land in Hulikunte village.",
+      "background": "Lokayukta institutions function as state-level anti-corruption ombudsmen to investigate grievances and malpractices in public administration and land revenue transactions.",
+      "examRelevance": "Karnataka Lokayukta is investigating khata transfer irregularities concerning 34 acres of gomala land.",
+      "tags": [
+        "Karnataka Lokayukta",
+        "Khata transfer",
+        "Gomala land",
+        "Anti-corruption"
+      ],
+      "source": {
+        "title": "Karnataka Lokayukta probes alleged irregularities in khata transfer of 34 acres",
+        "url": "https://www.thehindu.com/news/cities/bangalore/karnataka-lokayukta-probes-alleged-irregularities-in-khata-transfer-of-34-acres/article71835737.ece"
+      }
+    }
+  ]
+}
