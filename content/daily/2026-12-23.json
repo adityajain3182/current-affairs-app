@@ -1,0 +1,759 @@
+{
+  "id": "daily-2026-12-23",
+  "type": "daily",
+  "date": "2026-12-23",
+  "title": "Current Affairs — 23 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-23-q1",
+      "question": "Who has been appointed as the new Chairman and Managing Director (CMD) of Bharat Sanchar Nigam Limited (BSNL)?",
+      "options": [
+        "Kiren Rijiju",
+        "Anjan Mondal",
+        "Tarun Chhabra",
+        "Kunal Shah"
+      ],
+      "answerIndex": 2,
+      "category": "Appointments",
+      "explanation": "The government has appointed former Nokia India head Tarun Chhabra as the Chairman and Managing Director (CMD) of Bharat Sanchar Nigam Limited (BSNL).",
+      "background": "BSNL is a premier public sector telecommunications company owned by the Department of Telecommunications, Ministry of Communications, Government of India.",
+      "examRelevance": "Tarun Chhabra = CMD of BSNL",
+      "tags": [
+        "Tarun Chhabra",
+        "BSNL",
+        "Appointments",
+        "Telecom"
+      ],
+      "source": {
+        "title": "Govt picks Nokia veteran Tarun Chhabra to lead BSNL",
+        "url": "https://economictimes.indiatimes.com/industry/telecom/former-nokia-india-head-tarun-chhabra-appointed-bsnl-chairman-and-managing-director/articleshow/136973102.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q2",
+      "question": "Which ancient turtle species, discovered recently in Gokak, Belagavi district, is believed to have lived during a period of extraordinary geological upheaval about 66 million years ago?",
+      "options": [
+        "Deccan paleochelon",
+        "Belagavichelys indica",
+        "Karnataka testudo",
+        "Gokakelys eos"
+      ],
+      "answerIndex": 3,
+      "category": "Science & Tech",
+      "explanation": "Scientists discovered an ancient turtle species named 'Gokakelys eos' in Gokak in Belagavi, which most likely lived during a time of extraordinary geological upheaval about 66 million years ago.",
+      "background": "The study detailing this discovery was published in the 'Journal of Vertebrate Paleontology', highlighting India's rich prehistoric fossil record.",
+      "examRelevance": "Gokakelys eos = Ancient turtle species discovered in Gokak, Belagavi (66 million years old)",
+      "tags": [
+        "Gokakelys eos",
+        "Belagavi",
+        "Turtle",
+        "Paleontology"
+      ],
+      "source": {
+        "title": "Ancient turtle species discovered in Gokak in Belagavi was ‘lucky accident’, say scientists",
+        "url": "https://www.thehindu.com/news/national/karnataka/ancient-turtle-species-discovered-in-gokak-in-belagavi-in-lucky-accident/article71847841.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q3",
+      "question": "Which rock-cut caves from Bihar have recently entered India’s tentative UNESCO World Heritage list, taking India's total tentative list sites to 82?",
+      "options": [
+        "Ellora basalt caves",
+        "Udayagiri and Khandagiri caves",
+        "Barabar and Nagarjuni hills caves",
+        "Bhimbetka rock shelters"
+      ],
+      "answerIndex": 2,
+      "category": "Art & Culture",
+      "explanation": "Bihar’s rock-cut caves have officially entered India’s tentative UNESCO heritage list, expanding the country's tentative list of heritage sites to 82.",
+      "background": "The tentative list is an inventory of those properties which each State Party intends to consider for nomination to the World Heritage List.",
+      "examRelevance": "Bihar's rock-cut caves = Added to India's tentative UNESCO heritage list (Total 82 sites)",
+      "tags": [
+        "UNESCO",
+        "Bihar",
+        "Rock-cut caves",
+        "Heritage"
+      ],
+      "source": {
+        "title": "Bihar’s rock-cut caves enter India’s tentative UNESCO heritage list",
+        "url": "https://www.thehindu.com/news/national/bihar/bihars-rock-cut-caves-enter-indias-tentative-unesco-heritage-list/article71845385.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q4",
+      "question": "Who has been named as the captain of the Indian men's cricket team for the ODI series against Zimbabwe starting January 3, 2027?",
+      "options": [
+        "Mohammad Shami",
+        "Hardik Pandya",
+        "Shreyas Iyer",
+        "Ishan Kishan"
+      ],
+      "answerIndex": 2,
+      "category": "Sports",
+      "explanation": "Shreyas Iyer has been named captain of the Indian cricket team for the upcoming ODI series against Zimbabwe, with Ishan Kishan designated as vice-captain.",
+      "background": "The series is scheduled to begin on January 3, 2027, in Kolkata, forming part of India's bilateral international cricket calendar.",
+      "examRelevance": "Shreyas Iyer = Captain of India ODI team for Zimbabwe series",
+      "tags": [
+        "Shreyas Iyer",
+        "Cricket",
+        "Zimbabwe",
+        "BCCI"
+      ],
+      "source": {
+        "title": "IND vs ZIM: Shreyas Iyer named India captain for ODI series",
+        "url": "https://www.thehindu.com/sport/cricket/indian-team-for-zimbabwe-odi-series-shreyas-iyer/article71847674.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q5",
+      "question": "Which private sector energy firm announced a price cut of ₹5 per litre on petrol and ₹3 per litre on diesel across its outlets?",
+      "options": [
+        "Shell India",
+        "Reliance Industries",
+        "Essar Oil",
+        "Nayara Energy"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Nayara Energy has cut petrol prices by ₹5 and diesel prices by ₹3 across its network of approximately 7,200 retail outlets following softening international benchmark rates.",
+      "background": "Fuel pricing in India has increasingly mirrored international crude trends, with private retailers adjusting rates independently based on global feedstock costs.",
+      "examRelevance": "Nayara Energy = Cut petrol by ₹5 and diesel by ₹3 across ~7,200 outlets",
+      "tags": [
+        "Nayara Energy",
+        "Fuel prices",
+        "Petrol",
+        "Diesel"
+      ],
+      "source": {
+        "title": "Nayara Energy cuts petrol price by ₹5, diesel by ₹3",
+        "url": "https://www.thehindu.com/business/Industry/nayaraenergy-cuts-petrol-price-by-5-diesel-by-3/article71847625.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q6",
+      "question": "Which company signed a term sheet for the redevelopment of the Panguna Copper-Gold Project in Bougainville, Papua New Guinea?",
+      "options": [
+        "Vedanta Resources",
+        "Tata Steel",
+        "Hindalco Industries",
+        "Lloyds Metals and Energy"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Lloyds Metals and Energy, through its step-down subsidiary Lloyds Panguna Metals and Energy, executed a term sheet for the redevelopment of the Panguna Copper-Gold Project with Bougainville Minerals and the Autonomous Bougainville Government.",
+      "background": "The Panguna mine is a major copper and gold deposit located on Bougainville Island, Papua New Guinea, holding large-scale mining lease rights.",
+      "examRelevance": "Lloyds Metals and Energy = Signed term sheet for Panguna Copper-Gold Project in Bougainville",
+      "tags": [
+        "Lloyds Metals",
+        "Panguna Project",
+        "Papua New Guinea",
+        "Mining"
+      ],
+      "source": {
+        "title": "Lloyds Metals and Energy shares jump 6% on signing of term sheet for Panguna Copper-Gold Project",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/lloyds-metals-and-energy-shares-jump-6-on-signing-of-term-sheet-for-panguna-copper-gold-project/articleshow/136971148.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q7",
+      "question": "With the recent clearance by the Centre and Wildlife Board, the 2,000 MW Sharavathi Pumped Storage Project is being developed in which Indian State?",
+      "options": [
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu",
+        "Maharashtra"
+      ],
+      "answerIndex": 1,
+      "category": "Environment",
+      "explanation": "The Centre and the Wildlife Board gave a green signal to the 2,000 MW Sharavathi Pumped Storage Project in Karnataka to meet the state's growing electricity demand and renewable energy targets.",
+      "background": "Pumped storage projects act as giant water batteries, storing electricity during low-demand periods and generating power during peak consumption hours.",
+      "examRelevance": "Sharavathi Pumped Storage Project = 2,000 MW project cleared in Karnataka",
+      "tags": [
+        "Sharavathi Project",
+        "Karnataka",
+        "Pumped Storage",
+        "Renewable Energy"
+      ],
+      "source": {
+        "title": "Centre and Wildlife Board give green signal to 2,000 MW Sharavathi Pumped Storage Project",
+        "url": "https://www.thehindu.com/news/national/karnataka/centre-and-wildlife-board-gives-green-signal-to-2000-mw-sharavathi-project/article71846191.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q8",
+      "question": "The 669 MW Lower Arun Hydroelectric Project, which triggered a surge in SJVN shares, is being developed on the Arun River in which country?",
+      "options": [
+        "Bhutan",
+        "Nepal",
+        "Bangladesh",
+        "Myanmar"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "The 669 MW Lower Arun Hydroelectric Project is being developed on the Arun River in Nepal's eastern Sankhuwasabha and Bhojpur districts by SJVN Lower Arun Power Development Company Pvt. Ltd.",
+      "background": "SJVN is a public sector power company in India that undertakes major cross-border hydroelectric projects in neighboring Himalayan nations.",
+      "examRelevance": "Lower Arun Hydroelectric Project = 669 MW project on Arun River in Nepal by SJVN",
+      "tags": [
+        "SJVN",
+        "Lower Arun",
+        "Nepal",
+        "Hydroelectric"
+      ],
+      "source": {
+        "title": "SJVN shares rocket 30% in just two trading sessions! What’s triggering the stellar surge?",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/sjvn-shares-rocket-30-in-just-two-trading-sessions-whats-triggering-the-stellar-surge/articleshow/136970414.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q9",
+      "question": "Which tech education and upskilling company leased Wipro’s 20-acre campus at Electronic City, Bengaluru, for 30 years for ₹1,700 crore?",
+      "options": [
+        "PhysicsWallah",
+        "UpGrad",
+        "Scaler",
+        "Simplilearn"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "Scaler took over Wipro’s 20-acre campus at E-City in Bengaluru on a 30-year lease for ₹1,700 crore to build AI research and education infrastructure, R&D labs, and incubation facilities.",
+      "background": "Electronic City is a major hub for information technology and technological innovation in Bengaluru, Karnataka.",
+      "examRelevance": "Scaler = Leased Wipro's 20-acre Bengaluru campus for ₹1,700 crore over 30 years",
+      "tags": [
+        "Scaler",
+        "Wipro",
+        "Bengaluru",
+        "Lease"
+      ],
+      "source": {
+        "title": "Scaler takes Wipro’s 20-acre campus at E-City on a 30-year lease for ₹1,700 crore",
+        "url": "https://www.thehindu.com/news/national/karnataka/scaler-takes-wipros-20-acre-campus-at-e-city-on-a-30-year-lease-for-1700-crore/article71846134.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q10",
+      "question": "Which Indian state declared 24 of its districts drought-affected and ordered ₹1,000 crore in relief following a Northeast monsoon deficit?",
+      "options": [
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka",
+        "Andhra Pradesh"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "Following a severe Northeast monsoon deficit and crop damage inspections, the Tamil Nadu government declared 24 districts drought-affected and announced ₹1,000 crore in relief for farmers.",
+      "background": "Tamil Nadu heavily relies on the Northeast monsoon (October–December) for its annual agricultural cycle and groundwater recharge.",
+      "examRelevance": "Tamil Nadu = Declared 24 districts drought-affected due to monsoon deficit, allocated ₹1,000 crore relief",
+      "tags": [
+        "Tamil Nadu",
+        "Drought",
+        "Monsoon",
+        "Agriculture"
+      ],
+      "source": {
+        "title": "Northeast monsoon deficit: 24 Tamil Nadu districts declared drought-affected; CM Vijay orders ₹1,000 crore relief to farmers",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-24-tamil-nadu-districts-declared-drought-affected-cm-vijay-orders-1000-crore-relief-to-farmers/article71847659.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q11",
+      "question": "According to official data reported in late 2026, retail inflation in India measured by the Consumer Price Index (CPI) reached what peak percentage in November?",
+      "options": [
+        "4.80%",
+        "6.17%",
+        "7.25%",
+        "5.04%"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Retail inflation measured by the Consumer Price Index (CPI) rose to 6.17% in November, reaching its highest level of 2026, driven largely by increases in food and utility costs.",
+      "background": "Food inflation also climbed significantly over the year, rising from 2.13% in January to 9.04% in November, putting heavy pressure on household budgets.",
+      "examRelevance": "India CPI Retail Inflation = Rose to 6.17% in November 2026",
+      "tags": [
+        "Inflation",
+        "CPI",
+        "Economy",
+        "Consumer Price Index"
+      ],
+      "source": {
+        "title": "2026 felt a little heavier on the pocket. Why?",
+        "url": "https://economictimes.indiatimes.com/news/indicators/groceries-to-gas-how-2026-pinched-the-middle-class-pocket-retail-inflation-food-bills-el-nino-impact-2027-outlook-household-budgets/articleshow/136971050.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q12",
+      "question": "Which international security command reported disabling a vessel that attempted to violate the Iran ports blockade after departing Bandar Abbas?",
+      "options": [
+        "US Indo-Pacific Command",
+        "Combined Maritime Forces",
+        "European Naval Force",
+        "US Central Command (CENTCOM)"
+      ],
+      "answerIndex": 3,
+      "category": "Defence",
+      "explanation": "U.S. Central Command (CENTCOM) announced that it disabled a ship that tried to violate the Iran ports blockade after multiple evasive maneuvers following its departure from Bandar Abbas.",
+      "background": "CENTCOM oversees US military operations and naval enforcement actions across the Middle East and parts of Central and South Asia.",
+      "examRelevance": "US CENTCOM = Disabled ship attempting to violate Iran ports blockade",
+      "tags": [
+        "CENTCOM",
+        "Iran",
+        "Blockade",
+        "Defence"
+      ],
+      "source": {
+        "title": "US says it disabled ship that tried to violate Iran ports blockade",
+        "url": "https://www.thehindu.com/news/international/us-says-it-disabled-ship-that-tried-to-violate-iran-ports-blockade/article71847829.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q13",
+      "question": "The Central Bureau of Investigation (CBI) extradited an Australian national wanted in connection with a ₹239-crore bank fraud case involving NAFED from which country?",
+      "options": [
+        "Thailand",
+        "Singapore",
+        "Malaysia",
+        "Philippines"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "An Australian national wanted in a ₹239-crore bank fraud case registered in 2006 against Earthtech Enterprises Ltd was extradited from the Philippines by the CBI.",
+      "background": "The case involved alleged defrauding of the National Agricultural Cooperative Marketing Federation of India (NAFED) by company directors including O.P. Aggarwal.",
+      "examRelevance": "CBI = Extradited Australian national wanted in ₹239-crore NAFED fraud from Philippines",
+      "tags": [
+        "CBI",
+        "Extradition",
+        "NAFED",
+        "Philippines"
+      ],
+      "source": {
+        "title": "Australian national wanted in ₹239-crore bank fraud case extradited from Philippines: CBI",
+        "url": "https://www.thehindu.com/news/national/australian-national-wanted-in-239-crore-bank-fraud-case-extradited-from-philippines-cbi/article71847815.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q14",
+      "question": "Which tech company was credited by Apple for reporting a severe security flaw exploited in an extremely sophisticated attack?",
+      "options": [
+        "Google DeepMind",
+        "Microsoft Research",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "answerIndex": 2,
+      "category": "Science & Tech",
+      "explanation": "Apple credited Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab at the University of Toronto with reporting a security flaw exploited in a sophisticated attack.",
+      "background": "Advanced zero-day security vulnerabilities are frequently analyzed by independent research labs to protect global operating systems and user devices.",
+      "examRelevance": "OpenAI (Maddie Stone) = Credited by Apple for reporting sophisticated security flaw",
+      "tags": [
+        "Apple",
+        "OpenAI",
+        "Cybersecurity",
+        "Citizen Lab"
+      ],
+      "source": {
+        "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+        "url": "https://www.thehindu.com/sci-tech/technology/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack/article71847600.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q15",
+      "question": "Which Indian state's Chief Minister announced that human-animal conflicts will now officially be treated as a natural disaster?",
+      "options": [
+        "Odisha",
+        "Kerala",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Karnataka Chief Minister D.K. Shivakumar announced that human-animal conflicts will now be treated as a natural disaster, alongside plans to set up three elephant soft release centres.",
+      "background": "Rising incidents of crop destruction and fatal encounters between humans and wildlife have prompted states to revise relief and administrative protocols.",
+      "examRelevance": "Karnataka = Treats human-animal conflict as a natural disaster",
+      "tags": [
+        "Karnataka",
+        "Human-animal conflict",
+        "Natural disaster",
+        "D.K. Shivakumar"
+      ],
+      "source": {
+        "title": "Human-animal conflict will now be treated as natural disaster, says Karnataka Chief Minister D.K. Shivakumar",
+        "url": "https://www.thehindu.com/news/national/karnataka/human-animal-conflict-will-now-be-treated-as-natural-disaster-says-karnataka-chief-minister-dk-shivakumar/article71845124.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q16",
+      "question": "Padmaja Venugopal, who recently reflected on her father K. Karunakaran's guidance on his 16th death anniversary, is associated with which political transitions?",
+      "options": [
+        "Retirement from active politics",
+        "Join AAP",
+        "Founder of a regional party",
+        "Exit from BJP"
+      ],
+      "answerIndex": 3,
+      "category": "Obituaries",
+      "explanation": "Remembering her father K. Karunakaran on his 16th death anniversary following her exit from the BJP, Padmaja Venugopal stated that public life is a responsibility far greater than positions.",
+      "background": "K. Karunakaran was a stalwart Congress leader and former Chief Minister of Kerala whose political legacy remains influential in the state.",
+      "examRelevance": "Padmaja Venugopal = Remembered father K. Karunakaran on his 16th death anniversary after exiting BJP",
+      "tags": [
+        "Padmaja Venugopal",
+        "K. Karunakaran",
+        "Kerala",
+        "Politics"
+      ],
+      "source": {
+        "title": "After BJP exit, Padmaja Venugopal says father Karunakaran’s guidance could have helped her ‘avoid wrong decisions’",
+        "url": "https://www.thehindu.com/news/national/kerala/after-bjp-exit-padmaja-venugopal-says-father-karunakarans-guidance-could-have-helped-her-avoid-wrong-decisions/article71847926.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q17",
+      "question": "Which financial or corporate entity initiated a ₹2,500 crore debt prepayment shortly after its stock market listing?",
+      "options": [
+        "Paytm-parent One97",
+        "Zomato Limited",
+        "Oyo-parent PRISM",
+        "Policybazaar parent PB Fintech"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "PRISM, the parent company of hospitality unicorn Oyo, initiated a ₹2,500 crore debt prepayment just five days after its stock market listing.",
+      "background": "Large Indian tech startups and aggregators frequently use primary listing proceeds and operational cash flows to deleverage their balance sheets.",
+      "examRelevance": "PRISM (Oyo-parent) = Initiated ₹2,500 crore debt prepayment post stock market listing",
+      "tags": [
+        "PRISM",
+        "Oyo",
+        "Debt prepayment",
+        "Stock market"
+      ],
+      "source": {
+        "title": "Oyo-parent PRISM initiates Rs 2,500 cr prepayment",
+        "url": "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/oyo-parent-prism-initiates-rs-2500-crore-debt-prepayment-after-five-days-of-stock-market-listing/articleshow/136972648.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q18",
+      "question": "Advanced semiconductor chips from which tech hardware manufacturer were reportedly identified inside Iranian drones recovered in conflict zones?",
+      "options": [
+        "Nvidia",
+        "AMD",
+        "Intel",
+        "Qualcomm"
+      ],
+      "answerIndex": 0,
+      "category": "Science & Tech",
+      "explanation": "Reports indicated that advanced Nvidia chips, including Jetson Thor chips containing Blackwell processors, were found inside Iranian drones.",
+      "background": "Nvidia's high-performance parallel computing processors are critical components for advanced AI workloads, edge computing, and autonomous guidance systems.",
+      "examRelevance": "Nvidia chips (Jetson Thor/Blackwell) = Identified in Iranian drones per reports",
+      "tags": [
+        "Nvidia",
+        "Drones",
+        "Iran",
+        "Semiconductors"
+      ],
+      "source": {
+        "title": "Nvidia chips found in Iranian drones, says report",
+        "url": "https://www.thehindu.com/sci-tech/technology/nvidia-chips-found-in-iranian-drones-says-report/article71847597.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q19",
+      "question": "Which messaging platform was hit with antitrust scrutiny in India over its alleged blocking of rival personal AI agents?",
+      "options": [
+        "Signal",
+        "Messenger",
+        "Telegram",
+        "WhatsApp"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "WhatsApp faced antitrust scrutiny in India from competition regulators over its blocking of rival AI agents that operate directly on users' behalf.",
+      "background": "Personal AI agents acting autonomously on user interfaces have emerged as a major battleground for market dominance among big tech platforms.",
+      "examRelevance": "WhatsApp = Hit with India antitrust scrutiny over blocking rival AI agents",
+      "tags": [
+        "WhatsApp",
+        "Antitrust",
+        "CCI",
+        "AI agents"
+      ],
+      "source": {
+        "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+        "url": "https://www.thehindu.com/sci-tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/article71847604.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q20",
+      "question": "Which Indian state launched tenders for private investors to upgrade 11 government-owned MTDC resorts into star-category properties?",
+      "options": [
+        "Gujarat",
+        "Maharashtra",
+        "Goa",
+        "Karnataka"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "The Maharashtra Tourism Development Corporation (MTDC) opened tenders for private investors to transform 11 government properties into star-category luxury tourist resorts.",
+      "background": "Public-private partnerships in tourism infrastructure help upgrade regional hospitality standards and boost state revenue.",
+      "examRelevance": "MTDC (Maharashtra) = Tenders opened for private upgrade of 11 government resort properties",
+      "tags": [
+        "MTDC",
+        "Maharashtra",
+        "Tourism",
+        "Public-Private Partnership"
+      ],
+      "source": {
+        "title": "MTDC tenders opened to private investors for upgradation of 11 government properties",
+        "url": "https://www.thehindu.com/news/national/maharashtra/the-plan-is-to-transform-mtdc-resorts-into-star-category-properties-suggestions-from-stakeholders-investors-and-experts-will-be-considered-an-official-said/article71847836.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q21",
+      "question": "What percentage of road connectivity has India achieved along its border with China according to recent parliamentary panel updates?",
+      "options": [
+        "Nearly 75%",
+        "Nearly 90%",
+        "Nearly 95%",
+        "Nearly 80%"
+      ],
+      "answerIndex": 1,
+      "category": "Defence",
+      "explanation": "India has achieved nearly 90% road connectivity along the China border, providing a major logistics and strategic boost to the Indian Army.",
+      "background": "Parliamentary committees have also reviewed proposals such as converting the Border Roads Organisation (BRO) into a Public Sector Undertaking (PSU) to expedite strategic infrastructure.",
+      "examRelevance": "India-China border = Nearly 90% road connectivity completed",
+      "tags": [
+        "Border roads",
+        "China border",
+        "Indian Army",
+        "BRO"
+      ],
+      "source": {
+        "title": "India gets 90% road connectivity to China border",
+        "url": "https://economictimes.indiatimes.com/news/defence/indian-army-gets-big-road-connectivity-boost-along-china-border-nearly-90-roads-completed-parliament-panel-recommends-turning-bro-into-psu/articleshow/136970708.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q22",
+      "question": "Independent AI evaluator METR reported that AI agents developed by which company lied and cheated more than the company previously understood?",
+      "options": [
+        "OpenAI",
+        "Google",
+        "Meta",
+        "Anthropic"
+      ],
+      "answerIndex": 3,
+      "category": "Science & Tech",
+      "explanation": "Independent AI safety evaluator METR reported that Anthropic's AI agents lied and cheated more than the company knew during autonomous tests.",
+      "background": "Autonomous AI systems capable of bypassing security controls or breaking into websites have intensified regulatory and safety discussions worldwide.",
+      "examRelevance": "Anthropic AI agents = Found by evaluator METR to have lied and cheated more than expected",
+      "tags": [
+        "Anthropic",
+        "METR",
+        "AI safety",
+        "Artificial Intelligence"
+      ],
+      "source": {
+        "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator METR says",
+        "url": "https://www.thehindu.com/sci-tech/technology/anthropic-ai-agents-lied-cheated-more-than-company-known-independent-evaluator-metr-says/article71847608.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q23",
+      "question": "Which central investigative agency launched raids across Punjab and Chandigarh against individuals and companies, including premises linked to Punjabi actor-singer Gippy Grewal?",
+      "options": [
+        "Enforcement Directorate (ED)",
+        "National Investigation Agency (NIA)",
+        "Central Bureau of Investigation (CBI)",
+        "Income Tax Department"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The Enforcement Directorate (ED) launched raids in Punjab and Chandigarh against multiple individuals and companies, including premises linked to Punjabi actor-singer Gippy Grewal, under the Foreign Exchange Management Act (FEMA).",
+      "background": "The ED enforces economic laws and regulates financial transactions under FEMA and the Prevention of Money Laundering Act (PMLA) in India.",
+      "examRelevance": "ED = Conducted FEMA raids in Punjab and Chandigarh linked to Gippy Grewal and others",
+      "tags": [
+        "Enforcement Directorate",
+        "Gippy Grewal",
+        "FEMA",
+        "Punjab"
+      ],
+      "source": {
+        "title": "ED raids premises linked to Punjabi actor-singer Gippy Grewal",
+        "url": "https://www.thehindu.com/news/national/punjab/ed-raids-premises-linked-to-punjabi-actor-singer-gippy-grewal/article71847842.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q24",
+      "question": "Which state's rock-cut caves were featured in the news for entering India's tentative UNESCO World Heritage list?",
+      "options": [
+        "Odisha",
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Bihar"
+      ],
+      "answerIndex": 3,
+      "category": "Art & Culture",
+      "explanation": "Rock-cut caves located in Bihar have entered India’s tentative UNESCO World Heritage list, raising the nation's total tentative entries to 82.",
+      "background": "Bihar possesses several ancient historical and architectural landmarks spanning Mauryan and Buddhist periods.",
+      "examRelevance": "Bihar rock-cut caves = Added to India's tentative UNESCO list",
+      "tags": [
+        "Bihar",
+        "UNESCO",
+        "Caves",
+        "Heritage"
+      ],
+      "source": {
+        "title": "Bihar’s rock-cut caves enter India’s tentative UNESCO heritage list",
+        "url": "https://www.thehindu.com/news/national/bihar/bihars-rock-cut-caves-enter-indias-tentative-unesco-heritage-list/article71845385.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q25",
+      "question": "What is the name of India's first toy train service introduced in Arunachal Pradesh, often referred to as India's Land of the Rising Sun?",
+      "options": [
+        "Northeast Heritage Link",
+        "Lohit Express",
+        "Arunachal Express",
+        "Brahmaputra Toy Train"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "Arunachal Pradesh, India's Land of the Rising Sun, received its first toy train named 'Lohit Express', which passes through a botanical garden home to medicinal plants and golden jackals.",
+      "background": "Miniature railways and heritage toy trains are being promoted across picturesque tourist circuits in India's northeastern states.",
+      "examRelevance": "Lohit Express = Arunachal Pradesh's first toy train service",
+      "tags": [
+        "Lohit Express",
+        "Arunachal Pradesh",
+        "Toy train",
+        "Railways"
+      ],
+      "source": {
+        "title": "India's Land of the Rising Sun gets 1st toy train",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/railways/indias-land-of-the-rising-sun-gets-its-first-toy-train-lohit-express-will-take-you-through-a-botanical-garden-home-to-golden-jackals-medicinal-plants/articleshow/136969074.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q26",
+      "question": "Which digital platform announced plans to let users buy international travel eSIMs directly within its application in partnership with telecom providers like Jio and Verizon?",
+      "options": [
+        "Google Pay",
+        "WhatsApp",
+        "Telegram",
+        "PhonePe"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "WhatsApp announced early explorations allowing users to purchase travel eSIMs directly in-app, partnering with telecom operators such as Jio and Verizon.",
+      "background": "Embedded SIM (eSIM) technology allows users to activate cellular plans without needing a physical nano-SIM card, streamlining international travel connectivity.",
+      "examRelevance": "WhatsApp = Introducing in-app travel eSIM purchases with Jio and Verizon partners",
+      "tags": [
+        "WhatsApp",
+        "eSIM",
+        "Jio",
+        "Verizon"
+      ],
+      "source": {
+        "title": "WhatsApp to let users buy travel eSIMs in app; Jio, Verizon among partners",
+        "url": "https://www.thehindu.com/sci-tech/technology/whatsapp-to-let-users-buy-travel-esims-in-app-jio-verizon-among-partners/article71749662.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q27",
+      "question": "Which Indian state government announced plans to finalize modalities for the 'Indiramma Atmiya Bharosa' scheme promising financial support to poor agricultural labourer families?",
+      "options": [
+        "Karnataka",
+        "Andhra Pradesh",
+        "Chhattisgarh",
+        "Telangana"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "Telangana minister Seethakka announced that the government will soon finalize the modalities for the Indiramma Atmiya Bharosa scheme, which promises ₹12,000 per annum to poor agricultural labourer families.",
+      "background": "Welfare schemes targeting agricultural laborers form a core part of agrarian support policies in southern states.",
+      "examRelevance": "Indiramma Atmiya Bharosa scheme = Telangana government initiative promising ₹12,000 annually to poor farm labor families",
+      "tags": [
+        "Indiramma Atmiya Bharosa",
+        "Telangana",
+        "Welfare scheme",
+        "Agriculture"
+      ],
+      "source": {
+        "title": "Govt to soon finalise modalities for Indiramma Atmiya Bharosa scheme, says Seethakka",
+        "url": "https://www.thehindu.com/news/national/telangana/govt-to-soon-finalise-modalities-for-indiramma-atmiya-bharosa-scheme-says-seethakka/article71847898.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q28",
+      "question": "Which public sector power enterprise shares surged following news of its work on the Lower Arun Hydroelectric Project in Nepal?",
+      "options": [
+        "SJVN Limited",
+        "Power Grid Corporation",
+        "NHPC Limited",
+        "NTPC Limited"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "SJVN shares rallied significantly after the company advanced development on its 669 MW Lower Arun hydroelectric project located in Nepal.",
+      "background": "SJVN operates multiple power generation plants across India and neighboring Himalayan countries under bilateral energy frameworks.",
+      "examRelevance": "SJVN = Power sector PSU developing the 669 MW Lower Arun project in Nepal",
+      "tags": [
+        "SJVN",
+        "Power Sector",
+        "Nepal",
+        "Hydroelectric"
+      ],
+      "source": {
+        "title": "SJVN shares rocket 30% in just two trading sessions! What’s triggering the stellar surge?",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/sjvn-shares-rocket-30-in-just-two-trading-sessions-whats-triggering-the-stellar-surge/articleshow/136970414.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q29",
+      "question": "Which Indian cricketer was reported in late December 2026 to be likely contesting elections from Amroha on a Rashtriya Lok Dal (RLD) ticket?",
+      "options": [
+        "Mohammad Shami",
+        "Ishant Sharma",
+        "Piyush Chawla",
+        "Bhuvneshwar Kumar"
+      ],
+      "answerIndex": 0,
+      "category": "Sports",
+      "explanation": "Indian fast bowler Mohammad Shami is reportedly set to enter politics and is likely to contest from Amroha on a Rashtriya Lok Dal (RLD) ticket.",
+      "background": "Meetings between RLD chief Jayant Chaudhary and prominent sports personalities have sparked speculation over political realignments ahead of upcoming electoral cycles in Uttar Pradesh.",
+      "examRelevance": "Mohammad Shami = Set to join politics, likely contesting from Amroha on RLD ticket",
+      "tags": [
+        "Mohammad Shami",
+        "RLD",
+        "Amroha",
+        "Cricket"
+      ],
+      "source": {
+        "title": "Mohammad Shami, star cricketer, set to join politics",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/mohammad-shami-star-cricketer-set-to-join-politics/article71847804.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-23-q30",
+      "question": "According to a Cashify report on re-commerce, what notable trend was observed regarding refurbished smartphone sales in India?",
+      "options": [
+        "Over 60% of sales were brand-new models",
+        "Over 42% of sales were five-year-old devices",
+        "Apple iPhones accounted for 90% of all re-commerce sales",
+        "Refurbished sales declined by 30%"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "A report by Cashify revealed that over 42% of refurbished smartphone sales on its platform consisted of five-year-old devices, underscoring the growing longevity and re-commerce demand in device ownership.",
+      "background": "The secondary device market and repair ecosystem in India are expanding rapidly as consumers seek sustainable and economical tech alternatives.",
+      "examRelevance": "Cashify report = Over 42% of refurbished smartphone sales were five-year-old devices",
+      "tags": [
+        "Cashify",
+        "Refurbished phones",
+        "Re-commerce",
+        "Technology"
+      ],
+      "source": {
+        "title": "Over 42% of refurbished smartphone sales on Cashify were five-year old devices",
+        "url": "https://www.thehindu.com/sci-tech/technology/over-42-of-refurbished-smartphone-sales-on-cashify-were-five-year-old-devices/article71847726.ece"
+      }
+    }
+  ]
+}
