@@ -1,0 +1,754 @@
+{
+  "id": "daily-2026-12-24",
+  "type": "daily",
+  "date": "2026-12-24",
+  "title": "Current Affairs — 24 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-24-q1",
+      "question": "How many Aadhaar numbers of deceased persons has the Unique Identification Authority of India (UIDAI) deactivated to prevent potential identity fraud?",
+      "options": [
+        "Over 1 crore",
+        "Over 5 crore",
+        "Over 2 crore",
+        "Over 3 crore"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "The Unique Identification Authority of India (UIDAI) has deactivated over 3 crore Aadhaar numbers belonging to deceased individuals. These deactivated numbers will never be reassigned to anyone else in order to prevent potential identity fraud and unauthorised access to welfare benefits.",
+      "background": "UIDAI manages the Aadhaar database under the Ministry of Electronics and Information Technology. The organization has urged family members to use the myAadhaar portal to report deaths and keep records updated.",
+      "examRelevance": "UIDAI deactivated over 3 crore Aadhaar numbers of deceased individuals to prevent welfare fraud.",
+      "tags": [
+        "UIDAI",
+        "Aadhaar",
+        "Fraud Prevention"
+      ],
+      "source": {
+        "title": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased persons",
+        "url": "https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q2",
+      "question": "Which film bagged the best international film award at the concluding Kolkata International Film Festival (KIFF) 2026?",
+      "options": [
+        "Midday Meal",
+        "Kaati Ri Raati",
+        "Hunter's Moon",
+        "Angh"
+      ],
+      "answerIndex": 3,
+      "category": "Awards & Honours",
+      "explanation": "The Nagaland film 'Angh' bagged the best international film award at KIFF 2026. Iranian filmmaker Majid Majidi was also honoured at the festival as the best director for his film 'Midday Meal'.",
+      "background": "The Kolkata International Film Festival (KIFF) is an annual film festival held in Kolkata, West Bengal, celebrating national and international cinema.",
+      "examRelevance": "Nagaland film 'Angh' won best international film at KIFF 2026.",
+      "tags": [
+        "KIFF 2026",
+        "Angh",
+        "Nagaland",
+        "Awards"
+      ],
+      "source": {
+        "title": "KIFF 2026 concludes; Nagaland film ‘Angh’ bags best international film award",
+        "url": "https://www.thehindu.com/entertainment/movies/kiff-2026-concludes-nagaland-film-angh-bags-best-international-film-award/article71851815.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q3",
+      "question": "Which country was officially declared Ebola-free by its health ministry after recording its first-ever case on October 6?",
+      "options": [
+        "Tanzania",
+        "Democratic Republic of Congo",
+        "Kenya",
+        "Uganda"
+      ],
+      "answerIndex": 2,
+      "category": "International",
+      "explanation": "Kenya was officially declared Ebola-free by its health ministry. The East African country had recorded its first-ever case of the virus on October 6 involving a man who travelled from the Democratic Republic of Congo.",
+      "background": "Ebola virus disease is a severe, often fatal illness in humans, typically transmitted to people from wild animals and spread through human-to-human transmission.",
+      "examRelevance": "Kenya declared Ebola-free after its first case originating from DRC.",
+      "tags": [
+        "Kenya",
+        "Ebola-free",
+        "Health Ministry"
+      ],
+      "source": {
+        "title": "Kenya officially Ebola-free: health ministry",
+        "url": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q4",
+      "question": "Which health facility implementation ranking has Andhra Pradesh secured nationally in implementing the National Quality Assurance Standards (NQAS)?",
+      "options": [
+        "First",
+        "Second",
+        "Fourth",
+        "Third"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "Andhra Pradesh secured the second rank in India in implementing the National Quality Assurance Standards (NQAS) at government hospitals, with 6,319 government healthcare facilities receiving the certification.",
+      "background": "NQAS certification is granted to public health facilities that meet rigorous quality of care, hygiene, and patient satisfaction benchmarks established by the Ministry of Health and Family Welfare.",
+      "examRelevance": "Andhra Pradesh ranks second in India in implementing NQAS at government hospitals with 6,319 certified facilities.",
+      "tags": [
+        "Andhra Pradesh",
+        "NQAS",
+        "Government Hospitals"
+      ],
+      "source": {
+        "title": "Andhra Pradesh ranks second in India in implementing NQAS at government hospitals",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-ranks-second-in-india-in-implementing-nqas-at-government-hospitals/article71849567.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q5",
+      "question": "Which company's shares plunged 8% following profit-booking after a recent 1:5 stock split and 3:1 bonus issue?",
+      "options": [
+        "Reliance Industries",
+        "Tata Motors",
+        "Infosys",
+        "Bosch"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Shares of auto component maker Bosch tumbled 8% to hit an intraday low of Rs 2,955 as investors booked profits following a significant rally driven by its stock split and bonus issue corporate actions.",
+      "background": "Bosch had fixed a record date for a 1:5 stock split and a 3:1 bonus issue, which translated every existing share into 20 shares and adjusted its market price accordingly.",
+      "examRelevance": "Bosch stock split 1:5 and bonus 3:1, translating existing shares into 20.",
+      "tags": [
+        "Bosch",
+        "Stock Split",
+        "Bonus Issue",
+        "Stock Market"
+      ],
+      "source": {
+        "title": "Bosch shares tumble 8% as investors book profits after stock split, bonus-led rally",
+        "url": "https://www.thehindu.com/business/Industry/markets-decline-in-early-trade-amid-rate-hike-fears-by-us-fed/article71851518.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q6",
+      "question": "The Jhanjavati irrigation project, which has faced pressure for completion after 50 years, is proposed between Andhra Pradesh and which neighbouring State?",
+      "options": [
+        "Tamil Nadu",
+        "Telangana",
+        "Chhattisgarh",
+        "Odisha"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "Pressure has mounted to complete the Jhanjavati irrigation project in Andhra Pradesh, which was proposed in 1976. The project awaits Odisha's nod for nearly 1,100 acres of land required for its completion.",
+      "background": "Interstate irrigation projects in India often face prolonged delays due to land acquisition requirements and clearances required from riparian or neighbouring states.",
+      "examRelevance": "Jhanjavati irrigation project (proposed 1976) in Andhra Pradesh awaits Odisha's land nod.",
+      "tags": [
+        "Jhanjavati Project",
+        "Andhra Pradesh",
+        "Odisha",
+        "Irrigation"
+      ],
+      "source": {
+        "title": "Pressure mounts to complete Jhanjavati irrigation project in Andhra Pradesh after 50 years",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/pressure-mounts-to-complete-jhanjavati-irrigation-project-in-andhra-pradesh-after-50-years/article71851260.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q7",
+      "question": "The United States and China agreed to extend their bilateral trade truce for another 6 months until which month in 2027?",
+      "options": [
+        "December 2027",
+        "March 2027",
+        "May 2027",
+        "July 2027"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "The United States and China agreed to extend their trade truce for 6 months until July 10, 2027. The truce follows the trade tensions and tariff hikes initiated by former policies on Chinese imports.",
+      "background": "US-China trade relations have faced prolonged friction, leading to reciprocal tariffs and intermittent truces to stabilize global markets and supply chains.",
+      "examRelevance": "US and China extended trade truce until July 10, 2027.",
+      "tags": [
+        "US",
+        "China",
+        "Trade Truce",
+        "Tariffs"
+      ],
+      "source": {
+        "title": "U.S., China agree to extend their trade truce for 6 months until July",
+        "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q8",
+      "question": "What is India's currency in circulation as of October 15, 2026, according to a written reply by the Finance Ministry in the Lok Sabha?",
+      "options": [
+        "Rs 25.12 lakh crore",
+        "Rs 43.46 lakh crore",
+        "Rs 52.80 lakh crore",
+        "Rs 34.20 lakh crore"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "According to a written reply by the Finance Ministry in the Lok Sabha, currency in circulation in India rose to Rs 43.46 lakh crore as of October 15, 2026, marking a 142% increase over the past decade despite the digital payments boom.",
+      "background": "The growth in currency in circulation alongside expanding digital payments via UPI indicates continued demand for cash across the economy.",
+      "examRelevance": "India's currency in circulation reached Rs 43.46 lakh crore as of October 15, 2026.",
+      "tags": [
+        "Currency in Circulation",
+        "Finance Ministry",
+        "Lok Sabha",
+        "Economy"
+      ],
+      "source": {
+        "title": "Cash economy grows despite digital boom",
+        "url": "https://economictimes.indiatimes.com/news/india/indias-cash-economy-grows-despite-digital-payments-boom/articleshow/137004097.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q9",
+      "question": "Which railway corridor saw cargo train operations suspended by Bangladesh Railway over border security fears?",
+      "options": [
+        "Haldibari-Chilahati corridor",
+        "Petrapole-Benapole corridor",
+        "Singhabad-Rohanpur corridor",
+        "Gede-Darshana corridor"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "Bangladesh Railway requested an immediate halt to cargo operations along the Darshana-Gede corridor in Chuadanga district, suspending Indian cargo trains over border security fears.",
+      "background": "Cross-border rail links between India and Bangladesh facilitate bilateral trade and transit of goods under mutually agreed rail protocols.",
+      "examRelevance": "Bangladesh suspended Indian cargo trains on the Darshana-Gede corridor.",
+      "tags": [
+        "Bangladesh",
+        "Railways",
+        "Darshana-Gede",
+        "Cargo"
+      ],
+      "source": {
+        "title": "Bangladesh suspends Indian cargo trains over border security fears",
+        "url": "https://www.thehindu.com/news/international/bangladesh-suspends-indian-cargo-trains-over-border-security-fears/article71851604.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q10",
+      "question": "Which State government has decided to introduce 'Toddy Experience Tourism' by allowing homestays to serve toddy to tourists under its new liquor policy?",
+      "options": [
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu",
+        "Goa"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "Under Keralam's new liquor policy, homestays have welcomed the UDF government's decision to permit the serving of toddy to tourists as part of introducing 'Toddy Experience Tourism'.",
+      "background": "Toddy tapping is a traditional cottage industry in southern coastal states, and integrating it with tourism aims to boost local cultural experiences under regulated norms.",
+      "examRelevance": "Kerala introduced 'Toddy Experience Tourism' allowing homestays to serve toddy to tourists.",
+      "tags": [
+        "Kerala",
+        "Toddy Tourism",
+        "Liquor Policy",
+        "Homestays"
+      ],
+      "source": {
+        "title": "Keralam’s new liquor policy: Homestays welcome move to serve toddy to tourists but seek clear norms",
+        "url": "https://www.thehindu.com/news/national/kerala/keralams-new-liquor-policy-homestays-welcome-move-to-serve-toddy-to-tourists-but-seek-clear-norms/article71851830.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q11",
+      "question": "The Bombay High Court permitted the Brihanmumbai Municipal Corporation (BMC) to process 185 lakh tonnes of waste at which dumping site?",
+      "options": [
+        "Kanjurmarg",
+        "Deonar",
+        "Bhandup",
+        "Mulund"
+      ],
+      "answerIndex": 1,
+      "category": "Environment",
+      "explanation": "The Bombay High Court permitted the BMC to process 185 lakh tonnes of waste at Deonar. The court noted that the work will reduce fire hazards, reclaim land, and improve environmental conditions.",
+      "background": "Deonar is one of Mumbai's oldest and largest dumping grounds, requiring extensive biomining and waste processing to mitigate urban environmental and health hazards.",
+      "examRelevance": "Bombay HC permitted BMC to process 185 lakh tonnes of waste at Deonar.",
+      "tags": [
+        "Bombay HC",
+        "BMC",
+        "Deonar",
+        "Waste Processing"
+      ],
+      "source": {
+        "title": "Bombay High Court permits BMC to process 185 lakh tonnes of waste at Deonar",
+        "url": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-permits-bmc-to-process-185-lakh-tonnes-of-waste-at-deonar/article71849650.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q12",
+      "question": "Which State government is set to implement a comprehensive newborn screening programme for seven rare genetic diseases using a hub-and-spoke model?",
+      "options": [
+        "Tamil Nadu",
+        "Telangana",
+        "Andhra Pradesh",
+        "Karnataka"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "The Tamil Nadu government is implementing a comprehensive newborn screening programme for seven rare genetic diseases, covering babies born in government health facilities on a hub-and-spoke model at an estimated cost of ₹6.99 crore.",
+      "background": "Early detection of rare genetic disorders in newborns helps prevent severe developmental delays and mortality through timely clinical intervention.",
+      "examRelevance": "Tamil Nadu launched a newborn screening programme for 7 rare genetic diseases costing ₹6.99 crore.",
+      "tags": [
+        "Tamil Nadu",
+        "Newborn Screening",
+        "Genetic Diseases",
+        "Healthcare"
+      ],
+      "source": {
+        "title": "T.N. to implement comprehensive newborn screening programme for 7 rare genetic diseases",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-to-implement-comprehensive-newborn-screening-programme-for-seven-rare-genetic-diseases/article71845452.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q13",
+      "question": "National Conference (NC) moved the High Court challenging the Lieutenant Governor's nomination of how many MLAs in Jammu and Kashmir?",
+      "options": [
+        "Three",
+        "Five",
+        "Two",
+        "Four"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The National Conference (NC) moved the High Court against the Lieutenant Governor's nomination of five MLAs in Jammu and Kashmir, terming the move a 'colourable exercise of power'.",
+      "background": "The nominations included figures such as Neelam Devi, Chiter Rekha Katoch, Rechata Tikko, Rajinder Kaul Premi, and Sham Lal Choudhary.",
+      "examRelevance": "NC challenged J&K Lt Governor's nomination of 5 MLAs in the High Court.",
+      "tags": [
+        "Jammu and Kashmir",
+        "National Conference",
+        "MLAs",
+        "Lieutenant Governor"
+      ],
+      "source": {
+        "title": "NC moves HC against Lieutenant Governor’s nomination of five MLAs, calls it ‘colourable exercise of power’",
+        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/nc-moves-hc-against-lieutenant-governors-nomination-of-five-mlas-calls-it-colourable-exercise-of-power/article71851650.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q14",
+      "question": "Which film directed by Iranian filmmaker Majid Majidi was honoured at KIFF 2026?",
+      "options": [
+        "Hunter's Moon",
+        "Kaati Ri Raati",
+        "Angh",
+        "Midday Meal"
+      ],
+      "answerIndex": 3,
+      "category": "Awards & Honours",
+      "explanation": "Iranian filmmaker Majid Majidi was honoured as the best director at KIFF 2026 for his film 'Midday Meal'.",
+      "background": "Majid Majidi is an acclaimed international filmmaker known for humanistic and poignant cinema such as 'Children of Heaven'.",
+      "examRelevance": "Majid Majidi won best director at KIFF 2026 for 'Midday Meal'.",
+      "tags": [
+        "Majid Majidi",
+        "KIFF 2026",
+        "Midday Meal",
+        "Awards"
+      ],
+      "source": {
+        "title": "KIFF 2026 concludes; Nagaland film ‘Angh’ bags best international film award",
+        "url": "https://www.thehindu.com/entertainment/movies/kiff-2026-concludes-nagaland-film-angh-bags-best-international-film-award/article71851815.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q15",
+      "question": "What is the projected direct employment generation of India's media and entertainment sector in FY 2027 as announced by the government?",
+      "options": [
+        "22.8 lakh",
+        "15.2 lakh",
+        "35.0 lakh",
+        "29.5 lakh"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "The government projected that the media and entertainment sector will generate 29.5 lakh direct employment opportunities in FY 2027, driven by strong growth in digital media.",
+      "background": "Digital media experienced rapid expansion in India between 2021 and 2025, growing significantly from ₹439 billion to ₹1,110 billion.",
+      "examRelevance": "Media and entertainment sector projected to generate 29.5 lakh direct jobs in FY 2027.",
+      "tags": [
+        "Media and Entertainment",
+        "Employment",
+        "FY 2027",
+        "Economy"
+      ],
+      "source": {
+        "title": "Media & entertainment sector projected to generate 29.5 lakh direct employment opportunities in FY 2027: Government",
+        "url": "https://www.thehindu.com/news/national/media-entertainment-sector-projected-to-generate-295-lakh-direct-employment-opportunities-in-fy-2027-government/article71849458.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q16",
+      "question": "Which regional film made in the rare Gaddi language was chosen as the best film in the Competition on Indian Languages Films category at KIFF 2026?",
+      "options": [
+        "Angh",
+        "Midday Meal",
+        "Hunter's Moon",
+        "Sivalayam"
+      ],
+      "answerIndex": 2,
+      "category": "Awards & Honours",
+      "explanation": "A film made in the rare Gaddi language titled 'Hunter's Moon' (Kaati Ri Raati), directed by Ridham Janve, was picked as the best film in the Competition on Indian Languages Films category at KIFF 2026.",
+      "background": "The Gaddi language is spoken primarily by the Gaddi ethnic group residing in the Himalayan regions of Himachal Pradesh.",
+      "examRelevance": "'Hunter's Moon' (Kaati Ri Raati) won best film in Indian Languages category at KIFF 2026.",
+      "tags": [
+        "Hunters Moon",
+        "Gaddi Language",
+        "KIFF 2026",
+        "Awards"
+      ],
+      "source": {
+        "title": "KIFF 2026 concludes; Nagaland film ‘Angh’ bags best international film award",
+        "url": "https://www.thehindu.com/entertainment/movies/kiff-2026-concludes-nagaland-film-angh-bags-best-international-film-award/article71851815.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q17",
+      "question": "How many rare genetic diseases will Tamil Nadu's new comprehensive newborn screening programme cover?",
+      "options": [
+        "10",
+        "7",
+        "12",
+        "5"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "Tamil Nadu is implementing a comprehensive newborn screening programme to cover seven rare genetic diseases for babies born in government health facilities.",
+      "background": "The initiative is structured on a hub-and-spoke model at an estimated implementation cost of approximately ₹6.99 crore.",
+      "examRelevance": "Tamil Nadu newborn screening programme covers 7 rare genetic diseases.",
+      "tags": [
+        "Tamil Nadu",
+        "Genetic Diseases",
+        "Newborn Screening"
+      ],
+      "source": {
+        "title": "T.N. to implement comprehensive newborn screening programme for 7 rare genetic diseases",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-to-implement-comprehensive-newborn-screening-programme-for-seven-rare-genetic-diseases/article71845452.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q18",
+      "question": "Customs officials seized 10 kg of concealed cocaine in which coastal town of Tamil Nadu?",
+      "options": [
+        "Kanyakumari",
+        "Nagapattinam",
+        "Thoothukudi",
+        "Rameswaram"
+      ],
+      "answerIndex": 2,
+      "category": "Miscellaneous",
+      "explanation": "Customs officials conducted a search at Inigo Nagar in Thoothukudi and seized 10 kg of cocaine which had been concealed beneath fishing nets.",
+      "background": "Coastal towns along Tamil Nadu are frequently monitored by enforcement agencies to curb international drug trafficking rings.",
+      "examRelevance": "Customs seized 10 kg of cocaine concealed under fishing nets in Thoothukudi.",
+      "tags": [
+        "Thoothukudi",
+        "Cocaine Seizure",
+        "Customs",
+        "Tamil Nadu"
+      ],
+      "source": {
+        "title": "Customs officials seize 10 kg of cocaine in Thoothukudi; one detained",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/customs-officials-seize-10-kg-of-cocaine-in-thoothukudi-one-detained/article71851546.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q19",
+      "question": "Which revenue department slapped a ₹17.16 crore tax demand on ICICI Bank?",
+      "options": [
+        "Tamil Nadu",
+        "Maharashtra",
+        "West Bengal",
+        "Karnataka"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "ICICI Bank faces a ₹17.16 crore tax demand issued by the West Bengal revenue department.",
+      "background": "State tax authorities routinely scrutinize corporate tax filings and banking transactions for state-level tax compliances.",
+      "examRelevance": "ICICI Bank received a ₹17.16 crore tax demand from the West Bengal revenue department.",
+      "tags": [
+        "ICICI Bank",
+        "Tax Demand",
+        "West Bengal",
+        "Economy"
+      ],
+      "source": {
+        "title": "ICICI Bank faces ₹17.16 crore tax demand from West Bengal revenue department",
+        "url": "https://www.thehindu.com/business/icici-bank-faces-1716crore-tax-demand-from-west-bengal-revenue-department/article71849673.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q20",
+      "question": "What is the cumulative driver earnings recorded across the country by the cooperative taxi platform mentioned in the report?",
+      "options": [
+        "₹196.69 crore",
+        "₹245.80 crore",
+        "₹150.25 crore",
+        "₹105.40 crore"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "Bharat Taxi recorded ₹196.69 crore in cumulative driver earnings across the country, while its proposed expansion into Karnataka drew attention over consultation procedures.",
+      "background": "Cooperative-led mobility platforms aim to provide driver-partners with fairer ownership models compared to traditional aggregator apps.",
+      "examRelevance": "Bharat Taxi recorded ₹196.69 crore in cumulative driver earnings nationwide.",
+      "tags": [
+        "Bharat Taxi",
+        "Driver Earnings",
+        "Cooperative",
+        "Karnataka"
+      ],
+      "source": {
+        "title": "Bharat Taxi launch in Karnataka: No consultations held with State government, BMTC or BMRCL, says Centre",
+        "url": "https://www.thehindu.com/news/national/karnataka/bharat-taxi-launch-in-karnataka-no-consultations-held-with-state-government-bmtc-or-bmrcl-says-centre/article71849109.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q21",
+      "question": "Who was appointed as the chief guest for the Bhumi Puja ceremony for the Mrityunjayakunta Sivalayam redevelopment in Kadapa?",
+      "options": [
+        "Kiren Rijiju",
+        "Amit Shah",
+        "Ashwini Vaishnaw",
+        "B.R. Naidu"
+      ],
+      "answerIndex": 3,
+      "category": "Art & Culture",
+      "explanation": "Former TTD trust board Chairman B.R. Naidu will be the chief guest at the Bhumi Puja ceremony for the Mrityunjayakunta Sivalayam redevelopment in Kadapa.",
+      "background": "Temple redevelopment projects in Andhra Pradesh often incorporate traditional architectural renewals and community participation.",
+      "examRelevance": "Former TTD Chairman B.R. Naidu is chief guest for Mrityunjayakunta Sivalayam redevelopment Bhumi Puja in Kadapa.",
+      "tags": [
+        "Kadapa",
+        "Sivalayam",
+        "Bhumi Puja",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "Bhumi Puja for Mrityunjayakunta Sivalayam redevelopment in Kadapa on December 25",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/bhumi-puja-for-mrityunjayakunta-sivalayam-redevelopment-in-kadapa-on-december-25/article71849531.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q22",
+      "question": "According to Union Minister Kiren Rijiju, how many complaints remained pending before the National Commission for Minorities as of November 30, 2026?",
+      "options": [
+        "210",
+        "187",
+        "150",
+        "137"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "Union Minister for Minority Affairs Kiren Rijiju stated in a reply that out of 565 complaints received nationally by the National Commission for Minorities, 187 remained pending as of November 30, 2026.",
+      "background": "The National Commission for Minorities monitors the safeguards provided for minorities under the Constitution and laws enacted by Parliament.",
+      "examRelevance": "National Commission for Minorities had 187 pending complaints out of 565 as of November 30, 2026.",
+      "tags": [
+        "Minorities Commission",
+        "Kiren Rijiju",
+        "Parliament",
+        "Pending Complaints"
+      ],
+      "source": {
+        "title": "Rajya Sabha MP Mansoor Ali Khan flags rising pendency before National Commission for Minorities",
+        "url": "https://www.thehindu.com/news/cities/bangalore/rajya-sabha-mp-mansoor-ali-khan-flags-rising-pendency-before-national-commission-for-minorities/article71849239.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q23",
+      "question": "Which organisation conducted searches in connection with the Sangrur BJP office petrol bomb attack case?",
+      "options": [
+        "Enforcement Directorate (ED)",
+        "National Investigation Agency (NIA)",
+        "Intelligence Bureau (IB)",
+        "Central Bureau of Investigation (CBI)"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The National Investigation Agency (NIA) conducted searches with local police assistance in connection with the Sangrur BJP office petrol bomb attack case, seizing electronic devices and documents.",
+      "background": "The NIA is India's premier counter-terrorism law enforcement agency tasked with investigating terror-related offenses across states.",
+      "examRelevance": "NIA conducted searches in the Sangrur BJP office petrol bomb attack case.",
+      "tags": [
+        "NIA",
+        "Sangrur",
+        "BJP Office",
+        "Investigation"
+      ],
+      "source": {
+        "title": "NIA conducts searches in Sangrur BJP office petrol bomb attack case",
+        "url": "https://www.thehindu.com/news/national/nia-conducts-searches-in-sangrur-bjp-office-petrol-bomb-attack-case/article71849502.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q24",
+      "question": "The Delhi High Court dismissed a Public Interest Litigation (PIL) filed against e-commerce delivery fees and handling charges. Who filed the PIL?",
+      "options": [
+        "Siddhant Tomar",
+        "Rahul Gandhi",
+        "Mansoor Ali Khan",
+        "Karti Chidambaram"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "A Delhi High Court Bench of Acting Chief Justice Nitin W Sambre and Justice Sanjay Sharma dismissed a PIL filed by Delhi resident Mr. Siddhant Tomar against e-commerce delivery fees and handling charges.",
+      "background": "The court observed that the petitioner was free to approach the appropriate consumer forum with his individual grievance regarding e-commerce charges.",
+      "examRelevance": "Delhi HC dismissed Siddhant Tomar's PIL challenging e-commerce delivery and handling fees.",
+      "tags": [
+        "Delhi HC",
+        "PIL",
+        "E-commerce",
+        "Delivery Fees"
+      ],
+      "source": {
+        "title": "Delhi HC rejects PIL against e-commerce delivery fees, handling charges",
+        "url": "https://www.thehindu.com/news/cities/Delhi/delhi-hc-rejects-pil-against-e-commerce-delivery-fees-handling-charges/article71849191.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q25",
+      "question": "What was the exchange rate of the Indian rupee against the US dollar when it rose 8 paise in early trade due to easing geopolitical concerns surrounding Iran?",
+      "options": [
+        "94.20",
+        "89.45",
+        "90.15",
+        "92.71"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "The Indian rupee rose 8 paise to 92.71 against the U.S. dollar in early trade as forex traders noted that easing geopolitical tensions around Iran reduced the risk premium in oil prices.",
+      "background": "Crude oil price fluctuations directly impact India's import bills and influence the valuation of the rupee in foreign exchange markets.",
+      "examRelevance": "Indian rupee rose to 92.71 against the US dollar amid easing Iran oil concerns.",
+      "tags": [
+        "Rupee",
+        "US Dollar",
+        "Forex",
+        "Economy"
+      ],
+      "source": {
+        "title": "Rupee rises 8 paise to 92.71 against U.S. dollar in early trade",
+        "url": "https://www.thehindu.com/business/Industry/markets-decline-in-early-trade-amid-rate-hike-fears-by-us-fed/article71851518.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q26",
+      "question": "Which international body urged India and Bangladesh to resolve the issue concerning the return of former Prime Minister Sheikh Hasina?",
+      "options": [
+        "United Nations (UN)",
+        "World Bank",
+        "Asian Development Bank",
+        "International Monetary Fund (IMF)"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "The United Nations (UN) urged India and Bangladesh to resolve the Sheikh Hasina return issue in the 'spirit of good neighbourly relations' after her return was deferred.",
+      "background": "Sheikh Hasina's stay in India and potential return to Bangladesh have been subjects of diplomatic discussion following political transitions in Dhaka.",
+      "examRelevance": "UN urged India and Bangladesh to resolve Sheikh Hasina's return issue amicably.",
+      "tags": [
+        "United Nations",
+        "India",
+        "Bangladesh",
+        "Sheikh Hasina"
+      ],
+      "source": {
+        "title": "UN urges India, Bangladesh to resolve Hasina return issue in 'spirit of good neighbourly relations'",
+        "url": "https://www.thehindu.com/news/international/un-urges-india-bangladesh-to-resolve-hasina-return-issue-in-spirit-of-good-neighbourly-relations/article71851915.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q27",
+      "question": "Which country declared a state of emergency in its San Gaban district following a deadly mudslide linked to El Nino that raised the death toll to 61?",
+      "options": [
+        "Ecuador",
+        "Chile",
+        "Colombia",
+        "Peru"
+      ],
+      "answerIndex": 3,
+      "category": "Environment",
+      "explanation": "Authorities in Peru declared a state of emergency in the San Gaban district as the death toll rose to 61 in a severe mudslide linked to El Nino and ongoing heavy rains.",
+      "background": "El Nino weather patterns frequently trigger extreme precipitation events and severe geological hazards like mudslides across parts of South America.",
+      "examRelevance": "Peru declared a state of emergency in San Gaban district after El Nino mudslides killed 61.",
+      "tags": [
+        "Peru",
+        "Mudslide",
+        "El Nino",
+        "State of Emergency"
+      ],
+      "source": {
+        "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
+        "url": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q28",
+      "question": "Which high-speed train speed capacity was highlighted by Railway Minister Ashwini Vaishnaw while discussing homegrown high-speed trains being made in India?",
+      "options": [
+        "280 kmph",
+        "250 kmph",
+        "320 kmph",
+        "220 kmph"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "Railway Minister Ashwini Vaishnaw stated that India is manufacturing 18 homegrown high-speed trains capable of running at a speed of 280 kmph.",
+      "background": "The development of indigenous high-speed rolling stock is part of India's broader modernization drive for railway infrastructure and faster transit networks.",
+      "examRelevance": "India is building 18 homegrown high-speed trains capable of running at 280 kmph.",
+      "tags": [
+        "Indian Railways",
+        "High-Speed Trains",
+        "Ashwini Vaishnaw",
+        "Infrastructure"
+      ],
+      "source": {
+        "title": "India's new trains promise 280 kmph speed",
+        "url": "https://economictimes.indiatimes.com/industry/transportation/railways/faster-than-a-chopper-ashwini-vaishnaw-says-india-is-making-18-homegrown-high-speed-trains-capable-of-running-at-280-kmph/articleshow/137005429.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q29",
+      "question": "Which political leader wrote to the Centre to revoke wildlife clearance granted for the Mekedatu project, citing Tamil Nadu's Cauvery rights?",
+      "options": [
+        "Udhayanidhi Stalin",
+        "M.K. Stalin",
+        "Edappadi K. Palaniswami",
+        "Karti Chidambaram"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "Tamil Nadu Chief Minister M.K. Stalin wrote to the Centre demanding the revocation of wildlife clearance for the Mekedatu project, stating there should be no backdoor clearances at the cost of the State's Cauvery rights.",
+      "background": "The Mekedatu balancing reservoir project proposed across the Cauvery river has been a point of contention between Karnataka and Tamil Nadu.",
+      "examRelevance": "TN Chief Minister M.K. Stalin urged the Centre to revoke wildlife clearance for the Mekedatu project.",
+      "tags": [
+        "M.K. Stalin",
+        "Mekedatu Project",
+        "Cauvery",
+        "Tamil Nadu"
+      ],
+      "source": {
+        "title": "Stalin writes to Centre to revoke wildlife clearance for Mekedatu project",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-writes-to-centre-to-revoke-wildlife-clearance-for-mekedatu-project/article71851901.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-24-q30",
+      "question": "Which bank faced a tax demand of ₹17.16 crore from the West Bengal revenue department?",
+      "options": [
+        "State Bank of India",
+        "Axis Bank",
+        "ICICI Bank",
+        "HDFC Bank"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "ICICI Bank disclosed that it is facing a tax demand of ₹17.16 crore raised by the West Bengal revenue department.",
+      "background": "Corporate tax assessments and state-level indirect tax scrutiny often result in administrative demands contested by major commercial banks.",
+      "examRelevance": "ICICI Bank faced a ₹17.16 crore tax demand from West Bengal.",
+      "tags": [
+        "ICICI Bank",
+        "Tax Demand",
+        "West Bengal"
+      ],
+      "source": {
+        "title": "ICICI Bank faces ₹17.16 crore tax demand from West Bengal revenue department",
+        "url": "https://www.thehindu.com/business/icici-bank-faces-1716crore-tax-demand-from-west-bengal-revenue-department/article71849673.ece"
+      }
+    }
+  ]
+}
