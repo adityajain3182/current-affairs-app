@@ -1,0 +1,761 @@
+{
+  "id": "daily-2026-12-25",
+  "type": "daily",
+  "date": "2026-12-25",
+  "title": "Current Affairs — 25 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-25-q1",
+      "question": "Which scheme was announced to provide own homes to Irula families in Agaram Then?",
+      "options": [
+        "Vetri Veedu Scheme",
+        "Amma Illam Scheme",
+        "Vanchit Awas Yojana",
+        "Pradhan Mantri Awas Yojana"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "Irula families living in Agaram Then are set to receive their own permanent homes under the Vetri Veedu Scheme. The initiative aims to uplift marginalized tribal communities by securing adequate housing for them.",
+      "background": "State governments frequently roll out targeted housing schemes for indigenous and vulnerable tribal groups like the Irulas to improve their socio-economic conditions.",
+      "examRelevance": "Vetri Veedu Scheme = provides homes to Irula families in Agaram Then",
+      "tags": [
+        "Vetri Veedu Scheme",
+        "Irula families",
+        "Agaram Then",
+        "Housing"
+      ],
+      "source": {
+        "title": "Irula families in Agaram Then to get own homes under Vetri Veedu Scheme",
+        "url": "https://www.thehindu.com/news/cities/chennai/irula-families-in-agaram-then-to-get-own-homes-under-vetri-veedu-scheme/article71854257.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q2",
+      "question": "Which Article of the Indian Constitution was controversially threatened to be invoked by a Madras High Court judge due to a reported breakdown of law and order in Tamil Nadu?",
+      "options": [
+        "Article 370",
+        "Article 360",
+        "Article 356",
+        "Article 352"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "Justice V. Lakshminarayanan of the Madras High Court made an angry oral remark during a hearing concerning encroachment removals in Kolathur, Chennai, stating he would invoke Article 356 due to a complete breakdown of law and order.",
+      "background": "Article 356 of the Constitution empowers the President to impose President's Rule in a State if there is a failure of constitutional machinery.",
+      "examRelevance": "Article 356 = Provisions in case of failure of constitutional machinery in States (President's Rule)",
+      "tags": [
+        "Article 356",
+        "Madras High Court",
+        "President's Rule",
+        "Tamil Nadu"
+      ],
+      "source": {
+        "title": "Why did a Madras High Court judge warn of President’s rule in Tamil Nadu? | Explained",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/why-did-a-madras-high-court-judge-warn-of-presidents-rule-in-tamil-nadu-explained/article71855615.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q3",
+      "question": "South Korea's customs agency reported a suspected cyberattack that breached its online traveller declaration system, potentially exposing personal information of how many people?",
+      "options": [
+        "Around 860,000",
+        "Around 450,000",
+        "Around 620,000",
+        "Around 1.2 million"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "South Korea's customs agency stated that a suspected artificial intelligence-powered cyberattack breached its online traveller declaration system, potentially exposing the personal data of approximately 860,000 people.",
+      "background": "The incident adds to a growing series of cyberattacks targeting critical South Korean institutions, including banks, state utilities, and the justice ministry.",
+      "examRelevance": "South Korea cyberattack breach figure = personal information of around 860,000 people exposed",
+      "tags": [
+        "South Korea",
+        "Cyberattack",
+        "Data Breach",
+        "Korea Customs Service"
+      ],
+      "source": {
+        "title": "South Korea probes AI-linked data breach",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/south-korea-probes-suspected-ai-powered-hack-exposing-data-of-860000-travellers/articleshow/137034545.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q4",
+      "question": "Identities of how many retrieved bodies from the Chinakuri Asansol mine explosion in West Bengal were confirmed through DNA profiling?",
+      "options": [
+        "28",
+        "34",
+        "42",
+        "50"
+      ],
+      "answerIndex": 1,
+      "category": "Miscellaneous",
+      "explanation": "Cabinet minister Ajay Poddar confirmed that the identities of 34 retrieved bodies from the Asansol mine explosion were verified through DNA profiling, with the process for remaining bodies underway.",
+      "background": "DNA profiling is standard procedure in mass-casualty industrial disasters where visual identification of victims is rendered impossible due to severe burns or trauma.",
+      "examRelevance": "Chinakuri Asansol mine disaster = identities of 34 bodies confirmed via DNA profiling",
+      "tags": [
+        "Asansol mine blast",
+        "West Bengal",
+        "DNA profiling",
+        "Chinakuri"
+      ],
+      "source": {
+        "title": "Bengal mine blast: Identities of 34 retrieved bodies confirmed through DNA profiling",
+        "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q5",
+      "question": "The Central government raised the job guarantee under MGNREGA to how many days in drought-hit areas across five States?",
+      "options": [
+        "175 days",
+        "200 days",
+        "125 days",
+        "150 days"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "The Centre raised the guaranteed unskilled manual work to 175 days in drought-hit areas of five States following reports highlighting a decline in rural employment in over 70% of analyzed gram panchayats.",
+      "background": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) typically guarantees 100 days of wage employment per year, but extra days are granted during severe droughts or natural calamities.",
+      "examRelevance": "MGNREGA job guarantee in drought-hit areas = raised to 175 days",
+      "tags": [
+        "MGNREGA",
+        "Job Guarantee",
+        "Drought-hit areas",
+        "Rural Employment"
+      ],
+      "source": {
+        "title": "Centre raises job guarantee to 175 days in drought-hit areas of five States",
+        "url": "https://www.thehindu.com/news/national/centre-raises-job-guarantee-to-175-days-in-drought-hit-areas-of-five-states/article71853653.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q6",
+      "question": "Who was present alongside Madhya Pradesh Chief Minister Mohan Yadav during the 63rd Raising Day ceremony of the Sashastra Seema Bal (SSB)?",
+      "options": [
+        "Anish Dayal Singh",
+        "Sanjay Singhal",
+        "Sujoy Lal Thaosen",
+        "Kuldiep Singh"
+      ],
+      "answerIndex": 1,
+      "category": "Appointments",
+      "explanation": "SSB Director General Sanjay Singhal and Madhya Pradesh Chief Minister Mohan Yadav attended the 63rd Raising Day ceremony where Union Home Minister Amit Shah lauded the force's role.",
+      "background": "Sashastra Seema Bal (SSB) guards India's borders with Nepal and Bhutan and plays vital internal security roles in counter-terrorism and anti-Maoist operations.",
+      "examRelevance": "Sashastra Seema Bal (SSB) Director General = Sanjay Singhal",
+      "tags": [
+        "Sashastra Seema Bal",
+        "Sanjay Singhal",
+        "Mohan Yadav",
+        "Amit Shah"
+      ],
+      "source": {
+        "title": "Sashastra Seema Bal played major role in ending Maoism, tackling terrorism in Kashmir: Shah",
+        "url": "https://www.thehindu.com/news/national/madhya-pradesh/63rd-raising-day-ceremony-amit-shah-sashastra-seema-bal/article71855752.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q7",
+      "question": "What is the name of the festival or event organized by the Corporation across multiple venues to ease pressure on Fort Kochi?",
+      "options": [
+        "Kerala Winter Fest",
+        "Kochi Heritage Gala",
+        "Kochi Fiesta 2026",
+        "Malabar Christmas Carnival"
+      ],
+      "answerIndex": 2,
+      "category": "Art & Culture",
+      "explanation": "The Corporation organized ‘Kochi Fiesta 2026’ across multiple venues in Kerala to disperse tourist crowds and ease festive pressure specifically on Fort Kochi.",
+      "background": "Fort Kochi traditionally experiences massive tourist congestion during Christmas and New Year celebrations, prompting local authorities to expand celebrations to other zones.",
+      "examRelevance": "Kochi Fiesta 2026 = festival organized to ease festive crowd pressure on Fort Kochi",
+      "tags": [
+        "Kochi Fiesta 2026",
+        "Fort Kochi",
+        "Kerala",
+        "Christmas"
+      ],
+      "source": {
+        "title": "City decked up for Christmas as festive celebrations spread beyond Fort Kochi",
+        "url": "https://www.thehindu.com/news/national/kerala/city-decked-up-for-christmas-as-festive-celebrations-spread-beyond-fort-kochi/article71852113.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q8",
+      "question": "According to the IMD, what was the minimum temperature recorded at the Safdarjung observatory in Delhi on Christmas morning?",
+      "options": [
+        "14.0 degrees Celsius",
+        "12.1 degrees Celsius",
+        "10.5 degrees Celsius",
+        "11.4 degrees Celsius"
+      ],
+      "answerIndex": 1,
+      "category": "Environment",
+      "explanation": "Delhi woke up to a foggy Christmas morning with 'very poor' air quality, while the Safdarjung observatory recorded a minimum temperature of 12.1 degrees Celsius at 8:30 a.m.",
+      "background": "Winter months in the Indo-Gangetic plains frequently combine low temperatures with dense fog and trapped particulate matter, creating severe air quality challenges.",
+      "examRelevance": "Safdarjung observatory minimum temperature (Christmas morning) = 12.1 degrees Celsius",
+      "tags": [
+        "IMD",
+        "Safdarjung",
+        "Delhi weather",
+        "Christmas"
+      ],
+      "source": {
+        "title": "Delhi wakes up to foggy Christmas morning, air quality 'very poor'",
+        "url": "https://www.thehindu.com/news/cities/Delhi/delhi-wakes-up-to-foggy-christmas-morning-air-quality-very-poor/article71855676.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q9",
+      "question": "Which regulatory body scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors that was introduced in August 2023?",
+      "options": [
+        "IRDAI",
+        "PFRDA",
+        "RBI",
+        "SEBI"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "During its 216th Board meeting, SEBI decided to scrap the Additional Disclosure Framework (ADF) for foreign portfolio investors, which was originally introduced following the Adani-Hindenburg controversy.",
+      "background": "The ADF required additional disclosures from FPIs that held a concentrated portion of their equity in a single corporate group, aimed at preventing circumvention of minimum public shareholding rules.",
+      "examRelevance": "SEBI 216th Board meeting = scraped Additional Disclosure Framework (ADF) for FPIs",
+      "tags": [
+        "SEBI",
+        "Foreign Portfolio Investors",
+        "Additional Disclosure Framework",
+        "Economy"
+      ],
+      "source": {
+        "title": "SEBI’s disclosure rollback: Ease of investment at the cost of market transparency?",
+        "url": "https://www.thehindu.com/business/Economy/sebis-disclosure-rollback-ease-of-investment-at-the-cost-of-market-transparency/article71855539.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q10",
+      "question": "Name the key accused in the Mahadev betting app case who was brought back to India from Dubai by the CBI.",
+      "options": [
+        "Vikrant Singh",
+        "Sourabh Chandrakar",
+        "Anil Agrawal",
+        "Ravi Uppal"
+      ],
+      "answerIndex": 2,
+      "category": "Miscellaneous",
+      "explanation": "The CBI successfully brought back Anil Agrawal, a key accused in the Mahadev betting app syndicate, from Dubai. Earlier in November 2026, promoter Sourabh Chandrakar was brought back from Oman.",
+      "background": "The Mahadev Online Book app case involves a massive illegal betting and money laundering network spanning multiple countries, investigated by central agencies like the CBI and ED.",
+      "examRelevance": "Mahadev app key accused brought from Dubai by CBI = Anil Agrawal",
+      "tags": [
+        "Mahadev app",
+        "CBI",
+        "Anil Agrawal",
+        "Dubai"
+      ],
+      "source": {
+        "title": "CBI brings back Mahadev app's Agrawal from Dubai",
+        "url": "https://economictimes.indiatimes.com/news/india/cbi-brings-back-mahadev-betting-app-key-accused-anil-agrawal-from-dubai/articleshow/137033494.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q11",
+      "question": "According to a report by Anarock Property Consultants, total institutional investment in Indian real estate increased by what percentage year-on-year to $7.04 billion in 2026?",
+      "options": [
+        "5%",
+        "25%",
+        "18%",
+        "11%"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Total institutional investment in Indian real estate increased 11% year-on-year to reach $7.04 billion in 2026, up from $6.36 billion in 2025, according to Anarock Property Consultants.",
+      "background": "Domestic institutional investments surged significantly by 77% to $3.03 billion, indicating robust domestic confidence in the Indian real estate market alongside foreign capital inflows.",
+      "examRelevance": "Indian real estate institutional investment in 2026 = $7.04 billion (11% Y-o-Y increase)",
+      "tags": [
+        "Anarock",
+        "Real Estate",
+        "Institutional Investment",
+        "Economy"
+      ],
+      "source": {
+        "title": "Indian real estate attracts $7 billion in institutional capital in 2026; domestic investments surge 77%",
+        "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/indian-real-estate-attracts-7-billion-in-institutional-capital-in-2026-domestic-investments-surge-77/articleshow/137032891.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q12",
+      "question": "Which national leader's 102nd birth anniversary was observed across India as Good Governance Day?",
+      "options": [
+        "Mahatma Gandhi",
+        "Sardar Vallabhbhai Patel",
+        "Atal Bihari Vajpayee",
+        "Pandit Deendayal Upadhyaya"
+      ],
+      "answerIndex": 2,
+      "category": "Dates & Days",
+      "explanation": "President Droupadi Murmu and Prime Minister Narendra Modi paid floral tributes to former Prime Minister Atal Bihari Vajpayee on his 102nd birth anniversary, which is officially observed as Good Governance Day.",
+      "background": "Good Governance Day was established in 2014 to honor Atal Bihari Vajpayee by fostering awareness among the Indian people of accountability in government.",
+      "examRelevance": "Atal Bihari Vajpayee birth anniversary = Observed as Good Governance Day",
+      "tags": [
+        "Atal Bihari Vajpayee",
+        "Good Governance Day",
+        "Narendra Modi",
+        "Droupadi Murmu"
+      ],
+      "source": {
+        "title": "President Murmu, PM Modi pay floral tributes to Vajpayee on 102nd birth anniversary",
+        "url": "https://www.thehindu.com/news/national/leaders-pay-tribute-former-pm-vajpayee-birth-annivesary/article71855572.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q13",
+      "question": "New Delhi-based Transline Technologies raised how much money from 12 anchor investors through its anchor book ahead of its IPO?",
+      "options": [
+        "Rs 105 crore",
+        "Rs 129 crore",
+        "Rs 85 crore",
+        "Rs 155 crore"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Transline Technologies raised Rs 128.7 crore (approx. Rs 129 crore) from 12 institutional investors, including Samsung India entities, through its anchor book prior to its initial public offering.",
+      "background": "Anchor book placements allow institutional investors to subscribe to shares ahead of an IPO launch, signaling institutional confidence and price discovery support.",
+      "examRelevance": "Transline Technologies IPO anchor book amount = Rs 129 crore",
+      "tags": [
+        "Transline Technologies",
+        "IPO",
+        "Anchor Investors",
+        "Samsung India"
+      ],
+      "source": {
+        "title": "Transline Technologies IPO: Samsung entities among 12 anchor investors as firm raises Rs 129 crore",
+        "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-ipo-samsung-entities-among-12-anchor-investors-as-firm-raises-rs-129-crore/articleshow/137032834.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q14",
+      "question": "Which institution added 215 apps to its mental health repository after a fresh review of quality standards?",
+      "options": [
+        "ICMR",
+        "AIIMS Delhi",
+        "Tata Memorial Hospital",
+        "NIMHANS"
+      ],
+      "answerIndex": 3,
+      "category": "Science & Tech",
+      "explanation": "The National Institute of Mental Health and Neurosciences (NIMHANS) added 215 applications that met minimum quality standards to its updated mental health repository.",
+      "background": "While repositories list vetted apps for accessibility, mental health professionals caution that inclusion does not automatically equate to proven clinical effectiveness.",
+      "examRelevance": "NIMHANS mental health app repository = added 215 apps after review",
+      "tags": [
+        "NIMHANS",
+        "Mental Health",
+        "Digital Health",
+        "Karnataka"
+      ],
+      "source": {
+        "title": "NIMHANS adds 215 apps to mental health repository after fresh review",
+        "url": "https://www.thehindu.com/news/national/karnataka/nimhans-adds-215-apps-to-mental-health-repository-after-fresh-review/article71853110.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q15",
+      "question": "Justice Rabindranath Samanta serves in which official capacity in West Bengal?",
+      "options": [
+        "Lokayukta",
+        "State Election Commissioner",
+        "Chief Information Commissioner",
+        "Chairman of Human Rights Commission"
+      ],
+      "answerIndex": 0,
+      "category": "Appointments",
+      "explanation": "Justice Rabindranath Samanta serves as the Lokayukta of West Bengal, having directed the police to investigate citizen grievances regarding administrative misconduct.",
+      "background": "The Lokayukta is an anti-corruption ombudsman organization in Indian states that investigates allegations of corruption and maladministration against public functionaries.",
+      "examRelevance": "Lokayukta of West Bengal = Justice Rabindranath Samanta",
+      "tags": [
+        "Justice Rabindranath Samanta",
+        "Lokayukta",
+        "West Bengal",
+        "Appointments"
+      ],
+      "source": {
+        "title": "Suspension and case against police officer after inquiry ordered by West Bengal Lokayukta",
+        "url": "https://www.thehindu.com/news/national/west-bengal/suspension-and-case-against-police-officer-after-inquiry-ordered-by-west-bengal-lokayukta/article71853523.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q16",
+      "question": "What is the estimated investment approved by the Union Cabinet for two key railway projects linking the Talcher coalfield in Odisha?",
+      "options": [
+        "₹11,220 crore",
+        "₹5,400 crore",
+        "₹15,600 crore",
+        "₹8,150 crore"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "The Union Cabinet approved two key railway projects with an estimated investment of ₹11,220 crore to link the Talcher coalfield, which is India's largest power-grade coal reserve located in Odisha.",
+      "background": "Infrastructure augmentation in major coalfields like Talcher significantly enhances evacuation capacity for power generation plants nationwide.",
+      "examRelevance": "Talcher coalfield railway connectivity projects investment = ₹11,220 crore",
+      "tags": [
+        "Talcher coalfield",
+        "Odisha",
+        "Railway projects",
+        "Union Cabinet"
+      ],
+      "source": {
+        "title": "Odisha govt. hails Union Cabinet’s approval of two key railway projects",
+        "url": "https://www.thehindu.com/news/national/odisha/odisha-govt-hails-union-cabinet-s-approval-of-two-key-railway-projects/article71852679.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q17",
+      "question": "Which institution's land in Arunachal Pradesh was ordered by the High Court to be demarcated within a month?",
+      "options": [
+        "NIT Arunachal Pradesh",
+        "IIM Arunachal Pradesh",
+        "IIT Arunachal Pradesh",
+        "AIIMS Arunachal Pradesh"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The High Court ordered the demarcation of the land allotted to the National Institute of Technology (NIT) Arunachal Pradesh within a month, as encroachments had restricted its usable area.",
+      "background": "NIT Arunachal Pradesh has been operating on a fraction of its originally allotted 301 acres due to ongoing land disputes and encroachment challenges since March 2011.",
+      "examRelevance": "NIT Arunachal Pradesh land demarcation = ordered by High Court within a month",
+      "tags": [
+        "NIT Arunachal Pradesh",
+        "High Court",
+        "Land Demarcation",
+        "Education"
+      ],
+      "source": {
+        "title": "High Court orders demarcation of Arunachal NIT land within a month",
+        "url": "https://www.thehindu.com/news/national/arunachal-pradesh/high-court-orders-demarcation-of-arunachal-nid-land-within-a-month/article71853204.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q18",
+      "question": "Who made the statement warning that artificial intelligence has reached a turning point and urging stronger federal oversight?",
+      "options": [
+        "Sam Altman",
+        "Dario Amodei",
+        "Satya Nadella",
+        "Sundar Pichai"
+      ],
+      "answerIndex": 0,
+      "category": "Science & Tech",
+      "explanation": "OpenAI CEO Sam Altman warned that artificial intelligence has reached a critical turning point and called for stronger federal agency oversight to manage emerging risks.",
+      "background": "Tech leaders and policymakers worldwide are increasingly debating the appropriate balance between fostering AI innovation and establishing regulatory guardrails for safety.",
+      "examRelevance": "OpenAI CEO who called for federal AI oversight = Sam Altman",
+      "tags": [
+        "Sam Altman",
+        "OpenAI",
+        "Artificial Intelligence",
+        "Federal Oversight"
+      ],
+      "source": {
+        "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
+        "url": "https://www.thehindu.com/news/international/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855650.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q19",
+      "question": "What is the primary focus of 'The Marine Store’s 2027 calendar' featured along India's coastline?",
+      "options": [
+        "Marine turtles and cetaceans",
+        "Migratory birds and waterfowl",
+        "Sea slugs and flatworms",
+        "Coral reefs and sponges"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "The Marine Store’s 2027 calendar features 12 photographs celebrating lesser-known marine life along India’s coastline, specifically focusing on sea slugs and flatworms, with proceeds supporting marine conservation.",
+      "background": "Highlighting micro-fauna and lesser-known invertebrates helps raise ecological awareness about fragile coastal biodiversity beyond charismatic megafauna.",
+      "examRelevance": "Marine Store’s 2027 calendar subject = sea slugs and flatworms of India's coastline",
+      "tags": [
+        "Marine Store",
+        "2027 calendar",
+        "Sea slugs",
+        "Flatworms",
+        "Environment"
+      ],
+      "source": {
+        "title": "The Marine Store’s 2027 calendar celebrates sea slugs and flatworms of India’s coastline",
+        "url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-marine-stores-2027-calendar-celebrates-sea-slugs-and-flatworms-of-indias-coastline/article71847813.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q20",
+      "question": "According to Siddhartha Rajagopal from the Cotton Textiles Export Promotion Council, Indian textile and apparel exports are expected to touch approximately how much for the current fiscal year?",
+      "options": [
+        "$40 billion",
+        "$30 billion",
+        "$34 billion",
+        "$48 billion"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Siddhartha Rajagopal, executive director of the Cotton Textiles Export Promotion Council, stated that textile exports stood at $34 billion in 2025-2026 and the current fiscal is expected to finish at nearly $40 billion.",
+      "background": "India's textile and apparel sector is a major employment generator and foreign exchange earner, though it often navigates global demand fluctuations and input cost pressures.",
+      "examRelevance": "Indian textile and apparel exports expected target (current fiscal) = $40 billion",
+      "tags": [
+        "Textile sector",
+        "Exports",
+        "Cotton Textiles Export Promotion Council",
+        "Economy"
+      ],
+      "source": {
+        "title": "Indian textile sector rounds off 2026 on a cautious note",
+        "url": "https://www.thehindu.com/business/indian-textile-sector-rounds-off-2026-on-a-cautious-note/article71853978.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q21",
+      "question": "What number of police personnel and CCTV cameras were deployed for Bengaluru New Year security arrangements?",
+      "options": [
+        "25,000 personnel and 3,100 cameras",
+        "18,200 personnel and 1,850 cameras",
+        "20,300 personnel and 2,201 cameras",
+        "15,400 personnel and 1,500 cameras"
+      ],
+      "answerIndex": 2,
+      "category": "Miscellaneous",
+      "explanation": "For Bengaluru New Year celebrations, authorities deployed 20,300 police personnel and 2,201 CCTV cameras, alongside watchtowers and drones, with Metro services extended until 3 a.m.",
+      "background": "Large-scale urban celebrations in metropolitan hubs like Bengaluru require massive multi-layered security deployments to manage huge crowds safely.",
+      "examRelevance": "Bengaluru New Year deployment = 20,300 police personnel and 2,201 CCTV cameras",
+      "tags": [
+        "Bengaluru New Year",
+        "Police deployment",
+        "CCTV",
+        "Karnataka"
+      ],
+      "source": {
+        "title": "20,300 police personnel, 2,201 CCTV cameras for Bengaluru New Year; Metro services extended till 3-am",
+        "url": "https://www.thehindu.com/news/national/karnataka/20300-police-personnel-2201-cctv-cameras-for-bengaluru-new-year-metro-services-extended-till-3-am/article71855727.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q22",
+      "question": "Which country's customs agency reported an AI-linked cyberattack affecting its online traveller declaration system?",
+      "options": [
+        "Singapore",
+        "Taiwan",
+        "Japan",
+        "South Korea"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "South Korea's customs agency announced that a suspected artificial intelligence-powered cyberattack breached its online traveller declaration database, compromising traveller information.",
+      "background": "South Korea has experienced a rising frequency of sophisticated cyber intrusions targeting government, banking, and public utility digital infrastructure.",
+      "examRelevance": "South Korea customs agency cyberattack target = online traveller declaration system",
+      "tags": [
+        "South Korea",
+        "Cyberattack",
+        "Customs agency",
+        "International"
+      ],
+      "source": {
+        "title": "South Korea probes AI-linked data breach",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/south-korea-probes-suspected-ai-powered-hack-exposing-data-of-860000-travellers/articleshow/137034545.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q23",
+      "question": "Which bank temporarily suspended fund transfers and beneficiary addition facilities across its retail and corporate internet banking platforms following security breaches?",
+      "options": [
+        "Punjab National Bank",
+        "State Bank of India",
+        "Bank of India",
+        "Canara Bank"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "Bank of India (BoI) temporarily suspended fund transfers and beneficiary addition features across its internet banking channels while conducting a detailed security assessment after a cyber security breach.",
+      "background": "Indian financial institutions have faced mounting cyber security challenges, prompting heightened regulatory and internal IT audits across commercial banks.",
+      "examRelevance": "Bank of India (BoI) cyber incident = temporarily suspended fund transfers and beneficiary additions",
+      "tags": [
+        "Bank of India",
+        "Cyberattack",
+        "Banking",
+        "Security Breach"
+      ],
+      "source": {
+        "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+        "url": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q24",
+      "question": "What is the name of the legislative bill introduced by a Shiv Sena MP that seeks to repeal the 1991 Places of Worship Act?",
+      "options": [
+        "Religious Structures (Repeal) Act Bill",
+        "Places of Worship (Special Provisions) Repeal Bill",
+        "Worship Rights Restoration Bill",
+        "Ancient Monuments and Places Repeal Bill"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "A Shiv Sena MP introduced a private member's bill in Parliament seeking to repeal the Places of Worship (Special Provisions) Act, 1991, which was originally enacted during P.V. Narasimha Rao's government.",
+      "background": "The 1991 Act froze the religious character of places of worship as they existed on August 15, 1947, except for the Ram Janmabhoomi Babri Masjid dispute, which was specifically litigated.",
+      "examRelevance": "Places of Worship Act enacted in = 1991 (P.V. Narasimha Rao government)",
+      "tags": [
+        "Places of Worship Act",
+        "Shiv Sena",
+        "Private Bill",
+        "Parliament"
+      ],
+      "source": {
+        "title": "Sena MP introduces private bill to repeal Places of Worship Act",
+        "url": "https://www.thehindu.com/news/national/sena-mp-introduces-private-bill-to-repeal-places-of-worship-act/article71855819.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q25",
+      "question": "How many days of delay did the Bombay High Court refuse to condone in a review petition filed by the State of Maharashtra, calling it reflective of a 'mindset of four decades ago'?",
+      "options": [
+        "1,028 days",
+        "365 days",
+        "1,500 days",
+        "750 days"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The Bombay High Court refused to condone a massive 1,028-day delay in Maharashtra's review petition, noting it was filed 34 times beyond the standard 30-day limitation period.",
+      "background": "Courts strictly enforce limitation periods for filing appeals and review petitions to prevent administrative delays and ensure legal finality for litigants.",
+      "examRelevance": "Bombay High Court rejected Maharashtra's review plea delay = 1,028 days",
+      "tags": [
+        "Bombay High Court",
+        "Maharashtra",
+        "Limitation Act",
+        "Review Plea"
+      ],
+      "source": {
+        "title": "‘Mindset of four decades ago’: Bombay HC refuses to condone 1,028-day delay in Maharashtra’s review plea",
+        "url": "https://www.thehindu.com/news/national/maharashtra/mindset-of-four-decades-ago-bombay-hc-refuses-to-condone-1028-day-delay-in-maharashtras-review-plea/article71853719.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q26",
+      "question": "Which WHO technical group convened to review scientific evidence regarding recent MERS cases reported by Chinese authorities without epidemiological links?",
+      "options": [
+        "GARD",
+        "STAG-IH",
+        "EPISCO",
+        "TAG-VE"
+      ],
+      "answerIndex": 3,
+      "category": "Science & Tech",
+      "explanation": "The World Health Organization convened its Technical Advisory Group on Virus Evolution (TAG-VE) to review scientific evidence following MERS detections in China with no epidemiological links.",
+      "background": "Middle East Respiratory Syndrome (MERS) is a viral respiratory illness caused by a coronavirus (MERS-CoV) that is monitored closely by global health bodies for mutation trends.",
+      "examRelevance": "WHO virus evolution advisory group = TAG-VE (Technical Advisory Group on Virus Evolution)",
+      "tags": [
+        "WHO",
+        "MERS",
+        "TAG-VE",
+        "China",
+        "Health"
+      ],
+      "source": {
+        "title": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
+        "url": "https://www.thehindu.com/sci-tech/health/who-says-chinese-authorities-reported-no-epidemiological-links-between-mers-cases/article71855696.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q27",
+      "question": "What plan was set out by the U.S. Centers for Disease Control and Prevention (CDC) to tackle public health challenges, as flagged by Director Erica Schwartz?",
+      "options": [
+        "Plan to regain measles elimination status",
+        "Plan to monitor multi-drug resistant tuberculosis",
+        "Plan to contain avian flu outbreaks",
+        "Plan to eradicate polio globally"
+      ],
+      "answerIndex": 0,
+      "category": "Science & Tech",
+      "explanation": "U.S. CDC Director Erica Schwartz highlighted a comprehensive plan focusing on outbreak detection, expanded vaccination, and stronger public health responses to regain measles elimination status.",
+      "background": "Maintaining or regaining measles elimination status requires high population immunity through sustained vaccination coverage and rapid contact tracing during outbreaks.",
+      "examRelevance": "U.S. CDC Director = Erica Schwartz (plan to regain measles elimination status)",
+      "tags": [
+        "U.S. CDC",
+        "Measles elimination",
+        "Erica Schwartz",
+        "Public Health"
+      ],
+      "source": {
+        "title": "U.S. CDC sets out plan to regain measles elimination status",
+        "url": "https://www.thehindu.com/sci-tech/health/us-cdc-sets-out-plan-to-regain-measles-elimination-status/article71855679.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q28",
+      "question": "Finance Minister Nirmala Sitharaman stated that a proposed amendment to which law would validate bunched Show Cause Notices (SCNs) and remove ambiguity caused by conflicting high court rulings?",
+      "options": [
+        "Income Tax Act",
+        "GST Law",
+        "Customs Act",
+        "Companies Act"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "The Finance Minister explained that an amendment to the GST law to validate bunched Show Cause Notices (SCNs) will resolve legal ambiguities stemming from contradictory rulings across various High Courts.",
+      "background": "While some high courts mandated separate notices for each financial year, others upheld bunched notices issued by tax authorities, necessitating legislative clarification.",
+      "examRelevance": "GST law amendment = validates bunched Show Cause Notices (SCNs) to remove conflicting rulings",
+      "tags": [
+        "GST Law",
+        "Show Cause Notices",
+        "Finance Minister",
+        "Economy"
+      ],
+      "source": {
+        "title": "GST law amendment to validate bunched SCNs will remove ambiguity due to conflicting rulings: FM",
+        "url": "https://www.thehindu.com/news/national/gst-law-amendment-to-validate-bunched-scns-will-remove-ambiguity-due-to-conflicting-rulings-fm/article71852465.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q29",
+      "question": "Which district's police department made security and prohibitory arrangements for the District Selection Committee (DSC) examinations?",
+      "options": [
+        "Nandyal district",
+        "Visakhapatnam district",
+        "Krishna district",
+        "Anantapur district"
+      ],
+      "answerIndex": 0,
+      "category": "Miscellaneous",
+      "explanation": "Comprehensive security measures and prohibitory orders were enforced in the vicinity of examination centers across Nandyal district to ensure the smooth conduct of DSC examinations.",
+      "background": "DSC examinations are competitive recruitment tests conducted for teacher positions in various states across India, requiring strict administrative and police oversight.",
+      "examRelevance": "DSC examinations security arrangements = Nandyal district",
+      "tags": [
+        "DSC examinations",
+        "Nandyal district",
+        "Andhra Pradesh",
+        "Police security"
+      ],
+      "source": {
+        "title": "All set for DSC examinations in Nandyal district",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/all-set-for-dsc-examinations-in-nandyal-district/article71855511.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-25-q30",
+      "question": "Which political party's MPs in Haryana introduced a Bill seeking a legal guarantee for the Minimum Support Price (MSP) for agricultural produce?",
+      "options": [
+        "Bharatiya Janata Party",
+        "Indian National Lok Dal",
+        "Aam Aadmi Party",
+        "Congress"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Haryana Congress MPs introduced a proposed legislation in the form of a private Bill seeking to establish a legal right for farmers to receive a guaranteed MSP for crops.",
+      "background": "Legal guarantee for MSP has been a central demand of farmer unions and opposition parties during agricultural policy protests across northern India.",
+      "examRelevance": "Haryana Congress MPs = introduced Bill seeking legal guarantee for MSP",
+      "tags": [
+        "Haryana Congress",
+        "MSP",
+        "Legal Guarantee",
+        "Agriculture Bill"
+      ],
+      "source": {
+        "title": "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
+        "url": "https://www.thehindu.com/news/national/haryana/haryana-congress-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71853507.ece"
+      }
+    }
+  ]
+}
