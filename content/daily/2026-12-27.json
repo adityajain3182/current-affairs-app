@@ -1,0 +1,734 @@
+{
+  "id": "daily-2026-12-27",
+  "type": "daily",
+  "date": "2026-12-27",
+  "title": "Current Affairs — 27 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-27-q1",
+      "question": "According to Prime Minister Narendra Modi's address in 'Mann Ki Baat', what was India's total exports figure approximately?",
+      "options": [
+        "$760 billion",
+        "$960 billion",
+        "$680 billion",
+        "$860 billion"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Prime Minister Narendra Modi highlighted in his 'Mann Ki Baat' broadcast that India's total exports have reached $860 billion, which is approximately ₹80 lakh crore, reflecting the country's economic achievements in 2026.",
+      "background": "The 'Mann Ki Baat' radio programme is frequently used by the Prime Minister to highlight significant developmental milestones, government achievements, and citizen initiatives across India.",
+      "examRelevance": "India's total exports reached $860 billion (approx. ₹80 lakh crore) as highlighted in Mann Ki Baat.",
+      "tags": [
+        "Mann Ki Baat",
+        "Exports",
+        "Economy"
+      ],
+      "source": {
+        "title": "2026 has been full of achievements for India: PM Modi in 'Mann Ki Baat'",
+        "url": "https://www.thehindu.com/news/national/pm-modi-mann-ki-baat-december-26-2026/article71861491.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q2",
+      "question": "S.C. Chandrahasan, who passed away at the age of 84, was the founder of which organization?",
+      "options": [
+        "Red Cross Sri Lanka",
+        "UNHCR India",
+        "Amnesty International South Asia",
+        "OfERR"
+      ],
+      "answerIndex": 3,
+      "category": "Obituaries",
+      "explanation": "S.C. Chandrahasan, son of Tamil leader Thanthai Chelva and a trained lawyer who began his career in the Supreme Court of Sri Lanka, passed away at the age of 84. He was the founder of the Organization for Eelam Refugees Rehabilitation (OfERR).",
+      "background": "Chandrahasan moved to India after multiple attempts were made on his life in Sri Lanka, dedicating decades of his life in India to the welfare and rehabilitation of Sri Lankan Tamil refugees through OfERR.",
+      "examRelevance": "S.C. Chandrahasan = Founder of OfERR, passed away at 84.",
+      "tags": [
+        "S.C. Chandrahasan",
+        "OfERR",
+        "Obituary"
+      ],
+      "source": {
+        "title": "S.C. Chandrahasan, son of Thanthai Chelva and founder of OfERR, dies at 84",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/sc-chandrahasan-son-of-thanthai-chelva-and-founder-of-oferr-dies-at-84/article71861395.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q3",
+      "question": "What is the name of the health scheme announced by Minister Satya Kumar Yadav aimed at providing health cover to 5.3 crore people in Andhra Pradesh?",
+      "options": [
+        "NTR Vaidya Seva",
+        "Sanjeevani",
+        "Arogya Sri",
+        "Andhra Suraksha"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "Health Minister Satya Kumar Yadav stated that the 'Sanjeevani' scheme will provide health cover to 5.3 crore people, supported by 930 health vehicles offering 42 medical tests free of cost at people's doorsteps.",
+      "background": "The initiative also features maternal support components such as the annual distribution of the NTR Baby Kit to mothers.",
+      "examRelevance": "Sanjeevani scheme in Andhra Pradesh covers 5.3 crore people with free doorstep medical tests.",
+      "tags": [
+        "Sanjeevani",
+        "Health Scheme",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q4",
+      "question": "Which city recorded its highest single-day snowfall in over 10 years, receiving nearly 30 cm of snow?",
+      "options": [
+        "Leh",
+        "Gulmarg",
+        "Srinagar",
+        "Shimla"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "Srinagar experienced nearly 30 cm of snow in a single day, marking its highest single-day snowfall in over a decade, which disrupted electricity lines and forced the cancellation of flights.",
+      "background": "The heavy snowfall led to severe disruptions across the Kashmir valley, trapping tourists and necessitating large-scale rescue operations along connecting mountain routes like the Jammu-Srinagar National Highway.",
+      "examRelevance": "Srinagar recorded nearly 30 cm of snow in a single day, highest in over 10 years.",
+      "tags": [
+        "Srinagar",
+        "Snowfall",
+        "Weather"
+      ],
+      "source": {
+        "title": "Srinagar receives nearly 30 cm of snow in a single day, highest in over 10 years",
+        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/srinagar-snowfall-highest-in-20-years-flight-disruptions-safety/article71861258.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q5",
+      "question": "Which institution has signed an MoU with the Manasu Foundation to take rare newspaper archives online by Ugadi?",
+      "options": [
+        "Telugu University",
+        "Andhra Pradesh Press Club",
+        "National Archives of India",
+        "C. Raghavachari Media Academy"
+      ],
+      "answerIndex": 3,
+      "category": "Art & Culture",
+      "explanation": "The C. Raghavachari Media Academy signed a Memorandum of Understanding (MoU) with the Manasu Foundation to provide free public access to digitised collections of rare newspaper archives by Ugadi.",
+      "background": "This archival preservation project seeks to protect historical journalism and make valuable regional historical records accessible to researchers and the public.",
+      "examRelevance": "C. Raghavachari Media Academy signed an MoU with Manasu Foundation to digitise newspaper archives.",
+      "tags": [
+        "Archives",
+        "Ugadi",
+        "C. Raghavachari Media Academy"
+      ],
+      "source": {
+        "title": "Rare newspaper archives to go online by Ugadi",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/rare-newspaper-archives-to-go-online-by-ugadi/article71859786.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q6",
+      "question": "Which university announced the launch of five online degrees starting in January 2027 through its Centre for Distance and Online Education?",
+      "options": [
+        "Andhra University",
+        "Pondicherry University",
+        "Annamalai University",
+        "University of Madras"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "Pondicherry University announced the launch of five online degrees starting in January 2027 through its newly renamed Centre for Distance and Online Education (CDOE), formerly known as the Directorate of Distance Education.",
+      "background": "The expansion reflects higher educational institutions transitioning toward digital-first remote learning frameworks to enhance higher education accessibility.",
+      "examRelevance": "Pondicherry University launched five online degrees through its CDOE in January 2027.",
+      "tags": [
+        "Pondicherry University",
+        "Online Degrees",
+        "Education"
+      ],
+      "source": {
+        "title": "Pondicherry University to launch five online degrees in January 2027",
+        "url": "https://www.thehindu.com/education/pondicherry-university-to-launch-five-online-degrees-in-january-2027/article71861315.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q7",
+      "question": "Who is the Chairman of the Securities and Exchange Board of India (SEBI) who remarked that 'trust attracts capital'?",
+      "options": [
+        "Madhabi Puri Buch",
+        "U.K. Sinha",
+        "Tuhin Kanta Pandey",
+        "Ajay Tyagi"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "SEBI Chairman Tuhin Kanta Pandey made the observation that trust attracts capital while discussing the market watchdog's initiatives, including exploring a domestic market AI model and framing new AI security guidelines.",
+      "background": "SEBI regulates India's securities markets and constantly updates technological and governance frameworks to maintain investor confidence and safeguard market integrity.",
+      "examRelevance": "Tuhin Kanta Pandey is the SEBI Chairman.",
+      "tags": [
+        "SEBI",
+        "Tuhin Kanta Pandey",
+        "Economy"
+      ],
+      "source": {
+        "title": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
+        "url": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q8",
+      "question": "What is the AQI recorded in Delhi that placed its air quality in the 'very poor' category?",
+      "options": [
+        "412",
+        "212",
+        "312",
+        "252"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "Delhi's Air Quality Index (AQI) touched 312, categorising it under the 'very poor' band alongside moderate fog and reduced visibility reported at key airport locations.",
+      "background": "Winter meteorological conditions in northern India frequently trap pollutants near the surface, elevating AQI levels into severe categories.",
+      "examRelevance": "Delhi AQI touched 312 ('very poor' category).",
+      "tags": [
+        "Delhi",
+        "AQI",
+        "Environment"
+      ],
+      "source": {
+        "title": "Delhi records ‘very poor’ quality with 312 AQI",
+        "url": "https://www.thehindu.com/news/cities/Delhi/delhi-records-very-poor-quality-with-312-aqi/article71861379.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q9",
+      "question": "Presidential assent has extended legal protection to unauthorized structures in which city till December 31, 2030?",
+      "options": [
+        "Mumbai",
+        "Kolkata",
+        "Delhi",
+        "Bengaluru"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "A law extending protection to unauthorized structures in Delhi until December 31, 2030, has received Presidential assent, extending safeguards that were previously set to expire.",
+      "background": "The protective legislation has seen periodic extensions over the years, including during the pandemic era, to prevent abrupt punitive civic actions.",
+      "examRelevance": "Protection for unauthorized structures in Delhi extended till December 31, 2030, via Presidential assent.",
+      "tags": [
+        "Delhi",
+        "Unauthorised Structures",
+        "Presidential Assent"
+      ],
+      "source": {
+        "title": "Law extending protection to unauthorised structures in Delhi till December 31, 2030, gets Presidential assent",
+        "url": "https://www.thehindu.com/news/national/law-extending-protection-to-unauthorised-structures-in-delhi-till-december-31-2030-gets-presidential-assent/article71860229.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q10",
+      "question": "Which player starred with the bat to power India to a five-wicket win in the 1st T20I match against South Africa Women (SAW vs INDW)?",
+      "options": [
+        "Smriti Mandhana",
+        "Shafali Verma",
+        "Jemimah Rodrigues",
+        "Harmanpreet Kaur"
+      ],
+      "answerIndex": 1,
+      "category": "Sports",
+      "explanation": "Shafali Verma played a key role with the bat, starting cautiously before accelerating to guide India to a five-wicket victory in the series opener against South Africa Women.",
+      "background": "Bilateral women's cricket series serve as vital testing grounds for players ahead of major International Cricket Council (ICC) tournaments.",
+      "examRelevance": "Shafali Verma powered India to a 5-wicket win in the 1st T20I against South Africa Women.",
+      "tags": [
+        "Shafali Verma",
+        "Cricket",
+        "INDW vs SAW"
+      ],
+      "source": {
+        "title": "SAW vs INDW 1st T20I: Shafali powers India to five-wicket win in series opener",
+        "url": "https://www.thehindu.com/sport/cricket/saw-vs-indw-1st-t20i-shafali-powers-india-to-five-wicket-win-in-series-opener/article71860236.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q11",
+      "question": "Margi Madhu's 60th birthday was celebrated with a day-long cultural extravaganza named what?",
+      "options": [
+        "Kala Utsav",
+        "Mudra",
+        "Madhuparvam",
+        "Natyanjali"
+      ],
+      "answerIndex": 2,
+      "category": "Art & Culture",
+      "explanation": "Margi Madhu's 60th birthday celebrations included a day-long cultural extravaganza titled 'Madhuparvam', which was inaugurated by acclaimed filmmaker Adoor Gopalakrishnan in Kerala.",
+      "background": "Margi Madhu is a well-known exponent and practitioner of traditional art forms in Kerala, contributing significantly to classical theatre preservation.",
+      "examRelevance": "'Madhuparvam' = cultural celebration marking Margi Madhu's 60th birthday.",
+      "tags": [
+        "Margi Madhu",
+        "Madhuparvam",
+        "Art & Culture"
+      ],
+      "source": {
+        "title": "Margi Madhu’s 60th birthday celebrated with day-long cultural extravaganza",
+        "url": "https://www.thehindu.com/news/national/kerala/margi-madhus-60th-birthday-celebrated-with-day-long-cultural-extravaganza/article71859571.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q12",
+      "question": "Which city slipped from its previous best ranking of 50 to 81st in the latest cleanliness rankings for 2025-26?",
+      "options": [
+        "Kochi",
+        "Thrissur",
+        "Thiruvananthapuram",
+        "Kozhikode"
+      ],
+      "answerIndex": 0,
+      "category": "Miscellaneous",
+      "explanation": "Kochi dropped from its previous best ranking of 50 to the 81st position in the cleanliness rankings for 2025-26, also falling from first to fifth place among clean cities in Kerala.",
+      "background": "Urban local bodies face intense scrutiny regarding waste management, sanitation infrastructure, and municipal fiscal management during annual cleanliness surveys.",
+      "examRelevance": "Kochi's cleanliness ranking dropped from 50 to 81 in 2025-26.",
+      "tags": [
+        "Kochi",
+        "Cleanliness Ranking",
+        "Civic Administration"
+      ],
+      "source": {
+        "title": "Kochi Mayor alleges political bias in cleanliness rankings; Opposition blames UDF council for city’s slide",
+        "url": "https://www.thehindu.com/news/national/kerala/kochi-mayor-alleges-political-bias-in-cleanliness-rankings-opposition-blames-udf-council-for-citys-slide/article71859182.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q13",
+      "question": "According to a recent report, which technology and e-commerce giants secured the most H-1B visa approvals in FY 2026?",
+      "options": [
+        "Microsoft, Apple, TCS",
+        "Netflix, Oracle, HCL",
+        "Meta, IBM, Wipro",
+        "Amazon, Google, Infosys"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "A report indicated that Amazon, Google, and Infosys received the highest number of H-1B visa approvals in fiscal year 2026 for hiring foreign workers in specialised professional roles.",
+      "background": "H-1B visas allow American and multinational employers to recruit global talent in fields like software engineering, data science, and advanced technical research.",
+      "examRelevance": "Amazon, Google, and Infosys received the most H-1B visa approvals in FY 2026.",
+      "tags": [
+        "H-1B Visa",
+        "Amazon",
+        "Google",
+        "Infosys"
+      ],
+      "source": {
+        "title": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: report",
+        "url": "https://www.thehindu.com/news/international/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report/article71861311.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q14",
+      "question": "Which country's presidential election was held amidst the backdrop of a student movement expected to win following deadly factory blasts?",
+      "options": [
+        "Romania",
+        "Serbia",
+        "Bulgaria",
+        "Hungary"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Serbia held a presidential election following public outrage and political fallout from deadly factory blasts, with a prominent student movement expected to make significant electoral gains.",
+      "background": "Elections in Eastern and Southeastern European nations frequently reflect domestic safety concerns, industrial governance issues, and shifting political alignments.",
+      "examRelevance": "Serbia held presidential elections following deadly factory blasts.",
+      "tags": [
+        "Serbia",
+        "Election",
+        "International"
+      ],
+      "source": {
+        "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+        "url": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q15",
+      "question": "Ankita Bhandari, whose parents recently staged a sit-in in Dehradun, was a receptionist at a resort in which district of Uttarakhand?",
+      "options": [
+        "Pauri",
+        "Almora",
+        "Chamoli",
+        "Nainital"
+      ],
+      "answerIndex": 0,
+      "category": "Miscellaneous",
+      "explanation": "Ankita Bhandari was a 19-year-old receptionist at Vanantra Resort located in Uttarakhand's Pauri district, whose murder in 2022 continues to draw public protests and demands for justice from her family.",
+      "background": "High-profile criminal cases in hill states often prompt prolonged civil mobilization and political solidarity from opposition parties.",
+      "examRelevance": "Ankita Bhandari case relates to Vanantra Resort in Pauri, Uttarakhand.",
+      "tags": [
+        "Ankita Bhandari",
+        "Uttarakhand",
+        "Pauri"
+      ],
+      "source": {
+        "title": "Ankita Bhandari’s parents stage sit-in in Dehradun; Congress extends solidarity",
+        "url": "https://www.thehindu.com/news/national/uttarakhand/ankita-bandaris-parents-stage-sit-in-in-dehradun-congress-extends-solidarity/article71861442.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q16",
+      "question": "Following a mine blast in West Bengal, a Parliamentary Panel warned about staff shortages in which regulatory body?",
+      "options": [
+        "National Mineral Regulatory Authority",
+        "Coal India Safety Board",
+        "Central Mine Planning Institute",
+        "Directorate General of Mines Safety (DGMS)"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The Parliamentary Standing Committee issued warnings regarding severe staff shortages in the Directorate General of Mines Safety (DGMS) in the wake of the Chinakuri mine blast in West Bengal.",
+      "background": "Industrial safety and regulatory oversight in mining sectors are critical areas scrutinized by parliamentary panels to prevent fatal operational disasters.",
+      "examRelevance": "Parliamentary panel warned about DGMS staff shortages after the West Bengal mine blast.",
+      "tags": [
+        "DGMS",
+        "Mine Blast",
+        "West Bengal"
+      ],
+      "source": {
+        "title": "Parliamentary Panel warns about DGMS staff shortage two weeks after Chinakuri mine blast",
+        "url": "https://www.thehindu.com/news/national/west-bengal/parliamentary-panel-warns-about-dgms-staff-shortage-two-weeks-after-chinakuri-mine-blast/article71861388.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q17",
+      "question": "Which Indian State's government websites remained inoperative for days amid a suspected ransomware threat?",
+      "options": [
+        "Gujarat",
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Uttar Pradesh"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "Several Rajasthan government websites remained inaccessible following a suspected ransomware cyberattack, with system logs shared with CERT-In for technical analysis.",
+      "background": "State digital infrastructure security incidents are routinely investigated by the Indian Computer Emergency Response Team (CERT-In) to mitigate malware propagation.",
+      "examRelevance": "Rajasthan government websites faced outages due to a suspected ransomware threat investigated by CERT-In.",
+      "tags": [
+        "Rajasthan",
+        "Ransomware",
+        "CERT-In",
+        "Cybersecurity"
+      ],
+      "source": {
+        "title": "Several Rajasthan Govt. websites remain inoperative for third day amid ransomware threat",
+        "url": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q18",
+      "question": "Which country acted as a backchannel between the United States and the Taliban to facilitate the recovery of remains of a missing Afghan-American?",
+      "options": [
+        "United Arab Emirates",
+        "Qatar",
+        "Saudi Arabia",
+        "Pakistan"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "Pakistan served as a diplomatic backchannel between Washington and the Taliban, relaying messages and helping facilitate a U.S. delegation's visit to collect DNA samples from Habibi's remains.",
+      "background": "Regional actors frequently play intermediary roles in diplomatic negotiations and humanitarian prisoner or remains exchanges in Afghanistan.",
+      "examRelevance": "Pakistan acted as a backchannel between the U.S. and the Taliban regarding a missing Afghan-American.",
+      "tags": [
+        "Pakistan",
+        "US",
+        "Taliban",
+        "Diplomacy"
+      ],
+      "source": {
+        "title": "Pakistan acted as backchannel between U.S., Taliban in case of missing Afghan-American",
+        "url": "https://www.thehindu.com/news/international/pakistan-acted-as-backchannel-between-us-taliban-in-case-of-missing-afghan-american/article71861460.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q19",
+      "question": "Which state's government initiated an assessment of 25 GW of legacy wind projects?",
+      "options": [
+        "Maharashtra",
+        "Gujarat",
+        "Union Government",
+        "Tamil Nadu"
+      ],
+      "answerIndex": 2,
+      "category": "Schemes & Projects",
+      "explanation": "The Union government initiated an assessment of 25 GW of legacy wind power projects across the country to address sector challenges and boost renewable energy capacity.",
+      "background": "Assessing older renewable energy assets is part of India's broader strategy to optimise clean energy generation and meet national climate targets.",
+      "examRelevance": "Union government initiated an assessment of 25 GW legacy wind projects.",
+      "tags": [
+        "Wind Projects",
+        "Renewable Energy",
+        "Union Govt"
+      ],
+      "source": {
+        "title": "Govt assesses 25 GW legacy wind projects",
+        "url": "https://economictimes.indiatimes.com/industry/renewables/govt-initiates-assessment-of-25-gw-legacy-wind-projects/articleshow/137076507.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q20",
+      "question": "Which financial institution declared an interim dividend of ₹8.50 per share with a record date of December 29, 2026?",
+      "options": [
+        "Can Fin Homes",
+        "PNB Housing Finance",
+        "HUDCO",
+        "LIC Housing Finance"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Can Fin Homes, a housing finance company promoted by Canara Bank, declared an interim dividend of ₹8.50 per share and set December 29 as the corporate action record date.",
+      "background": "Corporate actions like interim dividends require investors to hold shares on or before the specified record date to be eligible for payouts.",
+      "examRelevance": "Can Fin Homes declared an interim dividend of ₹8.50 per share for December 2026.",
+      "tags": [
+        "Can Fin Homes",
+        "Dividend",
+        "Canara Bank"
+      ],
+      "source": {
+        "title": "Dividends, buyback stock split alert: Indian Oil, Vedanta Aluminium and Hypersoft among stocks with record dates next week. Do you own any?",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/dividends-buyback-stock-split-arg-indian-oil-vedanta-aluminium-and-hypersoft-among-stocks-with-record-dates-next-week-do-you-own-any/articleshow/137074665.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q21",
+      "question": "Which automotive brand issued an emergency recall of 2,200 Alpine cars due to an engine fire risk?",
+      "options": [
+        "Porsche",
+        "Renault",
+        "Peugeot",
+        "Fiat"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Automotive manufacturer Renault issued an emergency recall affecting 2,200 Alpine vehicles over potential engine fire risks.",
+      "background": "Safety recalls are mandatory corporate actions undertaken by vehicle makers to rectify critical technical defects and prevent consumer hazards.",
+      "examRelevance": "Renault recalled 2,200 Alpine cars due to engine fire risks.",
+      "tags": [
+        "Renault",
+        "Alpine",
+        "Recall",
+        "Automotive"
+      ],
+      "source": {
+        "title": "Renault issues emergency recall of 2,200 Alpine cars",
+        "url": "https://economictimes.indiatimes.com/news/international/business/renault-issues-emergency-recall-of-2200-alpine-cars-over-engine-fire-risk/articleshow/137074383.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q22",
+      "question": "Which cryptocurrency exchange reported a cyberattack in which hackers stole a small amount of corporate cash?",
+      "options": [
+        "WazirX",
+        "Binance",
+        "Kraken",
+        "Coinbase"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Cryptocurrency exchange Coinbase disclosed that it suffered a cyberattack where hackers managed to steal a small amount of corporate cash.",
+      "background": "Exchanges handling digital assets face persistent cybersecurity threats, prompting tighter internal security controls and regulatory oversight.",
+      "examRelevance": "Coinbase suffered a cyberattack resulting in a minor theft of corporate cash.",
+      "tags": [
+        "Coinbase",
+        "Cryptocurrency",
+        "Cyberattack"
+      ],
+      "source": {
+        "title": "Crypto exchange Coinbase suffers cyberattack",
+        "url": "https://economictimes.indiatimes.com/news/international/business/crypto-exchange-coinbase-says-hackers-stole-small-amount-of-corporate-cash-in-cyberattack/articleshow/137073379.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q23",
+      "question": "Which political party in Tamil Nadu faced criticism and had to remove a deceased former MLA and a rival party functionary from its newly released office-bearers list?",
+      "options": [
+        "NTK",
+        "PMK",
+        "DMDK",
+        "TVK"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Tamilaga Vettri Kazhagam (TVK) faced criticism after its initial office-bearers list erroneously included deceased former DMK MLA C. Shanmugam and AMMK functionary R. Sundarraj, prompting a revised release.",
+      "background": "Political party organizational lists are closely watched by rivals and media for vetting errors and political alignments.",
+      "examRelevance": "TVK issued a revised office-bearer list after erroneous inclusion of a deceased leader and rival functionary.",
+      "tags": [
+        "TVK",
+        "Tamil Nadu",
+        "Politics"
+      ],
+      "source": {
+        "title": "TVK removes AMMK functionary’s name from office-bearers’ list following criticism over erroneous inclusion",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-removes-ammk-functionarys-name-from-office-bearers-list-following-criticism-over-erroneous-inclusion/article71861234.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q24",
+      "question": "Which country reported a massive surge with 11 lakh infection cases of COVID-19 in a single week, leading to school closures?",
+      "options": [
+        "Russia",
+        "South Korea",
+        "China",
+        "Germany"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "Russia reported 11 lakh COVID-19 infection cases within a week, resulting in the closure of hundreds of schools across dozens of regions.",
+      "background": "Sudden seasonal spikes in viral respiratory infections require public health interventions and regional institutional closures.",
+      "examRelevance": "Russia reported 11 lakh COVID-19 cases in a week, closing schools across regions.",
+      "tags": [
+        "Russia",
+        "COVID-19",
+        "Public Health"
+      ],
+      "source": {
+        "title": "Covid: 11 lakh infection cases reported in Russia",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/covid-19-alert-in-russia-11-lakh-cases-reported-in-a-week-564-schools-shut-across-47-regions-why-infections-are-rising/articleshow/137074530.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q25",
+      "question": "Which Caribbean nation seized 70,000 gallons of diesel from a ship destined for Cuba?",
+      "options": [
+        "Jamaica",
+        "Bahamas",
+        "Dominican Republic",
+        "Haiti"
+      ],
+      "answerIndex": 2,
+      "category": "International",
+      "explanation": "The Dominican Republic seized 70,000 gallons of diesel fuel from a vessel that was heading towards Cuba amid heightened regional tensions.",
+      "background": "Fuel shipments and maritime logistics bound for Cuba are subject to intense geopolitical scrutiny and regional cargo interdictions.",
+      "examRelevance": "Dominican Republic seized 70,000 gallons of diesel from a ship headed to Cuba.",
+      "tags": [
+        "Dominican Republic",
+        "Cuba",
+        "Diesel Seizure"
+      ],
+      "source": {
+        "title": "Dominic seizes 70,000 gallons of oil headed to Cuba",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/dominican-republic-seizes-70000-gallons-of-diesel-from-ship-headed-to-cuba/articleshow/137074142.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q26",
+      "question": "Which North Indian state's Deputy CM and NPF leader Losii Dikho called for a consensus and cautioned that the NRC process should not be rushed?",
+      "options": [
+        "Manipur",
+        "Assam",
+        "Tripura",
+        "Nagaland"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "Manipur Deputy Chief Minister and NPF leader Losii Dikho stated that the National Register of Citizens (NRC) compilation should not be rushed and called for a consensus on the cut-off year.",
+      "background": "NRC implementation in Northeast India remains a sensitive political issue involving demographic debates, border security, and regional coalition dynamics.",
+      "examRelevance": "Manipur Deputy CM Losii Dikho urged caution against rushing the NRC process.",
+      "tags": [
+        "Manipur",
+        "NRC",
+        "Losii Dikho"
+      ],
+      "source": {
+        "title": "NRC should not be rushed, says BJP ally in Manipur",
+        "url": "https://www.thehindu.com/news/national/nrc-should-not-be-rushed-says-bjp-ally-in-manipur/article71857110.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q27",
+      "question": "Which ride-hailing platform was involved in a Delhi High Court petition concerning digital accessibility and screen-reading software for visually impaired users?",
+      "options": [
+        "Namma Yatri",
+        "Rapido",
+        "Ola",
+        "Uber"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The Delhi High Court intervened in a petition regarding digital inclusion and the accessibility of ride-hailing platform Rapido for visually impaired users who rely on screen-reading software.",
+      "background": "Digital public infrastructure and commercial apps are increasingly mandated to comply with accessibility standards to accommodate persons with disabilities.",
+      "examRelevance": "Delhi High Court heard a petition on accessibility of ride-hailing platform Rapido for visually impaired users.",
+      "tags": [
+        "Delhi High Court",
+        "Rapido",
+        "Accessibility"
+      ],
+      "source": {
+        "title": "Delhi High Court and the ordinary citizen: Rulings that shaped everyday lives in 2026",
+        "url": "https://www.thehindu.com/news/cities/Delhi/the-high-court-and-the-ordinary-citizen-rulings-that-shaped-everyday-lives-in-2026/article71859014.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q28",
+      "question": "Which armed group claimed responsibility for an alleged attack on a U.S. base in Kuwait amidst wider regional conflicts?",
+      "options": [
+        "Kataeb Hezbollah",
+        "Hamas",
+        "Palestine Islamic Jihad",
+        "Houthi movement"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "Iraq's Kataeb Hezbollah claimed responsibility for targeting a U.S. military base in Kuwait, marking its first claimed attack since an earlier Iran-U.S. ceasefire broke down.",
+      "background": "Militant groups aligned with regional axis networks frequently launch cross-border rocket or drone operations amid West Asian escalations.",
+      "examRelevance": "Iraq's Kataeb Hezbollah claimed an attack on a U.S. base in Kuwait.",
+      "tags": [
+        "Kataeb Hezbollah",
+        "Iraq",
+        "Kuwait",
+        "US Base"
+      ],
+      "source": {
+        "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+        "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q29",
+      "question": "Which state recorded the highest number of fatalities among underage drivers in road accidents in 2025 according to official data?",
+      "options": [
+        "Uttar Pradesh",
+        "Haryana",
+        "Madhya Pradesh",
+        "Tamil Nadu"
+      ],
+      "answerIndex": 1,
+      "category": "Miscellaneous",
+      "explanation": "Haryana recorded the highest number of fatalities (449 deaths) among underage drivers in road accidents during 2025, closely followed by Uttar Pradesh (446 deaths).",
+      "background": "Underage driving remains a grave road safety challenge across India, prompting stricter enforcement of the Motor Vehicles Act by traffic authorities.",
+      "examRelevance": "Haryana recorded the highest underage driving road fatalities (449 deaths) in 2025.",
+      "tags": [
+        "Underage Driving",
+        "Road Accidents",
+        "Haryana"
+      ],
+      "source": {
+        "title": "Karnataka records 80 deaths, 265 injured cases among underage drivers in road accidents in 2025",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-records-80-deaths-265-injured-cases-among-underage-drivers-in-road-accidents-in-2025/article71853289.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-27-q30",
+      "question": "Which village along the southern coast of the Nicobar Islands is facing displacement due to a proposed transhipment port project?",
+      "options": [
+        "Galathea",
+        "Kombu",
+        "Indira Point",
+        "Chingenh"
+      ],
+      "answerIndex": 3,
+      "category": "Environment",
+      "explanation": "Residents of Chingenh village, situated along the southern coast of the island, reported being pressured to surrender their ancestral village for the Union government's Great Nicobar Island transhipment port project.",
+      "background": "Mega infrastructure projects in ecologically sensitive island territories frequently raise concerns regarding indigenous tribal rights and environmental conservation.",
+      "examRelevance": "Chingenh village in Nicobar is affected by the planned transhipment port project.",
+      "tags": [
+        "Great Nicobar",
+        "Chingenh",
+        "Tribal Rights"
+      ],
+      "source": {
+        "title": "Being pressured to give up ancestral village along southern coast, say Nicobar islanders",
+        "url": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/being-asked-to-give-up-ancestral-village-in-exchange-for-returning-to-others-nicobar-islanders/article71859665.ece"
+      }
+    }
+  ]
+}
