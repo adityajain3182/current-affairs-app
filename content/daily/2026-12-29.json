@@ -1,0 +1,759 @@
+{
+  "id": "daily-2026-12-29",
+  "type": "daily",
+  "date": "2026-12-29",
+  "title": "Current Affairs — 29 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-29-q1",
+      "question": "Which Indian state has declared the entire State as drought-affected and allocated a relief package along with rural employment funds?",
+      "options": [
+        "Telangana",
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Kerala"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "The Tamil Nadu government declared the entire State drought-affected following a huge deficit in rainfall during the Northeast monsoon, which ordinarily yields about 50% of the State's annual rainfall. Chief Minister Vijay ordered a relief of ₹3,000 crore, alongside an additional ₹3,000 crore allocated for rural employment generation under VB-G RAM G.",
+      "background": "The Northeast monsoon is vital for Tamil Nadu's agriculture and water security. Senior meteorologists have noted that twin monsoon failures have become increasingly frequent over the past two decades.",
+      "examRelevance": "Tamil Nadu declared drought-affected, ₹3,000 cr relief + ₹3,000 cr rural employment announced in Dec 2026.",
+      "tags": [
+        "Tamil Nadu",
+        "Drought",
+        "Monsoon",
+        "Agriculture"
+      ],
+      "source": {
+        "title": "Tamil Nadu govt. declares entire State drought-affected",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q2",
+      "question": "Which badminton coach recently ended his partnership with Indian star P.V. Sindhu after a two-year tenure?",
+      "options": [
+        "Agus Dwi Santoso",
+        "Irwansyah",
+        "Pullela Gopichand",
+        "Park Tae-sang"
+      ],
+      "answerIndex": 1,
+      "category": "Sports",
+      "explanation": "P.V. Sindhu confirmed the end of her partnership with Indonesian coach Irwansyah after two years. Under his guidance, Sindhu won the Japan Open in July (her first title in 19 months and maiden Super 750 crown), the Hylo Open in November, and finished as runner-up at the French Open.",
+      "background": "Coaching changes are frequent in elite badminton circuits as players recalibrate their training regimens ahead of major international tournaments and Olympic cycles.",
+      "examRelevance": "P.V. Sindhu split from Indonesian coach Irwansyah in December 2026.",
+      "tags": [
+        "P.V. Sindhu",
+        "Badminton",
+        "Irwansyah",
+        "Sports"
+      ],
+      "source": {
+        "title": "Two beautiful years: Sindhu confirms end of partnership with coach Irwansyah",
+        "url": "https://www.thehindu.com/sport/two-beautiful-years-sindhu-confirms-end-of-partnership-with-coach-irwansyah/article71867984.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q3",
+      "question": "Meera Velayudhan, who passed away at the age of 78, was known for which primary professions?",
+      "options": [
+        "Historian and women's rights activist",
+        "Classical dancer and Padma Shri recipient",
+        "Veteran politician and former Union Minister",
+        "Supreme Court lawyer and human rights jurist"
+      ],
+      "answerIndex": 0,
+      "category": "Obituaries",
+      "explanation": "Meera Velayudhan, a noted historian and women's rights activist, passed away at the age of 78. She was the daughter of Dakshayani Velayudhan, who was the only Dalit woman in the Constituent Assembly and one of its 15 women members.",
+      "background": "Her mother Dakshayani Velayudhan played a significant role in India's constitutional history, making Meera's lineage deeply tied to the foundational architects of the Indian Republic.",
+      "examRelevance": "Meera Velayudhan (historian & activist, daughter of Constituent Assembly member Dakshayani Velayudhan) died at 78.",
+      "tags": [
+        "Meera Velayudhan",
+        "Obituary",
+        "History",
+        "Activism"
+      ],
+      "source": {
+        "title": "Meera Velayudhan, historian and women’s rights activist, passes away at 78",
+        "url": "https://www.thehindu.com/news/national/kerala/meera-velayudhan-historian-and-womens-rights-activist-passes-away-at-78/article71867340.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q4",
+      "question": "Which student-built CubeSat was launched by Andhra Pradesh leader N. Chandrababu Naidu from Vignan University?",
+      "options": [
+        "AzaadiSAT",
+        "Anand-Sat",
+        "Kalam-Sat",
+        "DyuViksha-1"
+      ],
+      "answerIndex": 3,
+      "category": "Science & Tech",
+      "explanation": "The CubeSat named 'DyuViksha-1', built by school students from Kurnool, was launched by Chandrababu Naidu. It was one of six CubeSats built by schools across India and launched at Vignan University.",
+      "background": "Student satellite initiatives are increasingly encouraged across India to foster practical aerospace engineering and space science skills at the school level.",
+      "examRelevance": "DyuViksha-1 CubeSat built by Kurnool school students launched by Chandrababu Naidu.",
+      "tags": [
+        "CubeSat",
+        "DyuViksha-1",
+        "Space Tech",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "Kurnool school students build CubeSat DyuViksha-1 launched by Chandrababu Naidu",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/kurnool-school-students-build-cubesat-dyuviksha-1-launched-by-chandrababu-naidu/article71867636.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q5",
+      "question": "Who has been appointed to head the Kerala State Film Award Jury?",
+      "options": [
+        "P. Sukumar",
+        "Shaji N. Karun",
+        "Adoor Gopalakrishnan",
+        "Girish Kasaravalli"
+      ],
+      "answerIndex": 3,
+      "category": "Awards & Honours",
+      "explanation": "Renowned editor and filmmaker Girish Kasaravalli has been selected to head the Kerala State Film Award Jury. Additionally, Appu Bhattathiri and P. Sukumar were named to head the two sub-committees of the preliminary judging panel.",
+      "background": "The Kerala State Film Awards are among the most prestigious cinematic honors in India, recognizing excellence in Malayalam cinema and artistic film contributions.",
+      "examRelevance": "Girish Kasaravalli heads the Kerala State Film Award Jury.",
+      "tags": [
+        "Girish Kasaravalli",
+        "Kerala State Film Awards",
+        "Cinema",
+        "Awards"
+      ],
+      "source": {
+        "title": "Girish Kasaravalli to head Kerala State Film Award Jury",
+        "url": "https://www.thehindu.com/news/national/kerala/girish-kasaravalli-to-head-kerala-state-film-award-jury/article71865865.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q6",
+      "question": "What is the name of the mega cleaning drive launched by the Pathanamthitta district administration ahead of the Makaravilakku pilgrimage season?",
+      "options": [
+        "Swachh Sabarimala",
+        "Punya Kshetram",
+        "Nirmalam Sabarimala 2.0",
+        "Sabarimala Clean Green"
+      ],
+      "answerIndex": 2,
+      "category": "Schemes & Projects",
+      "explanation": "With the Mandala puja season ending on December 27, the Pathanamthitta district administration launched the second edition of its mega cleaning drive named 'Nirmalam Sabarimala 2.0' to clear plastic waste and debris from trekking routes and public spaces ahead of the Makaravilakku season.",
+      "background": "Managing massive crowds and waste accumulation during major hill shrine pilgrimages in Kerala requires sustained sanitation drives like Nirmalam Sabarimala.",
+      "examRelevance": "Nirmalam Sabarimala 2.0 cleaning drive launched ahead of Makaravilakku pilgrimage.",
+      "tags": [
+        "Sabarimala",
+        "Nirmalam Sabarimala",
+        "Kerala",
+        "Sanitation"
+      ],
+      "source": {
+        "title": "Nirmalam Sabarimala 2.0 cleaning drive launched ahead of Makaravilakku pilgrimage",
+        "url": "https://www.thehindu.com/news/national/kerala/nirmalam-20-cleaning-drive-launched-ahead-of-sabarimala-makaravilakku-pilgrimage/article71867866.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q7",
+      "question": "Which Indian seafarer was killed in a drone strike on the Antigua and Barbuda-flagged vessel MV OCEAN FREEDOM?",
+      "options": [
+        "Rubel Sheikh",
+        "Mashrafe Mortaza",
+        "Captain Rajesh Sharma",
+        "The specific identity of the seafarer was not mentioned in the report, though the vessel carried 17 Indian seafarers"
+      ],
+      "answerIndex": 3,
+      "category": "Defence",
+      "explanation": "An Indian seafarer was killed in a drone strike on the Antigua and Barbuda-flagged vessel MV OCEAN FREEDOM, which was carrying 17 Indian seafarers. Shipping Minister Sarbananda Sonowal assured the victim's family of full support in repatriating the body to India.",
+      "background": "Commercial shipping security in strategic international waters has faced continuous threats from maritime drone and missile attacks, prompting government intervention for crew safety.",
+      "examRelevance": "Indian seafarer killed in drone strike on Antigua and Barbuda-flagged MV OCEAN FREEDOM.",
+      "tags": [
+        "MV Ocean Freedom",
+        "Drone Attack",
+        "Shipping",
+        "Defence"
+      ],
+      "source": {
+        "title": "Indian seafarer killed in drone strike on Antigua and Barbuda-flagged vessel",
+        "url": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q8",
+      "question": "According to Union Minister Nityanand Rai's statement in Parliament, fatalities from heatwaves in India dropped from 2,040 in 2015 to how many in 2025?",
+      "options": [
+        "20",
+        "5",
+        "50",
+        "200"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "Minister of State for Home Nityanand Rai informed Parliament that disaster preparedness measures led to a sharp decline in deaths. Specifically, fatalities from heatwaves plummeted from 2,040 in 2015 to just 20 in 2025, while cyclone-related deaths dropped by 98%.",
+      "background": "Improved forecasting, early warning networks, and quicker deployment of disaster response teams have significantly enhanced India's disaster management framework over the past decade.",
+      "examRelevance": "Heatwave fatalities in India dropped from 2,040 (2015) to 20 (2025), per MoS Home Nityanand Rai.",
+      "tags": [
+        "Nityanand Rai",
+        "Disaster Management",
+        "Heatwave",
+        "Parliament"
+      ],
+      "source": {
+        "title": "Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai",
+        "url": "https://www.thehindu.com/news/national/disaster-preparedness-measures-led-to-sharp-decline-in-deaths-nityanand-rai/article71867735.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q9",
+      "question": "What is the incubation period for Nipah virus contacts requiring quarantine, as highlighted by the Telangana Health Department?",
+      "options": [
+        "7 days",
+        "14 days",
+        "21 days",
+        "28 days"
+      ],
+      "answerIndex": 2,
+      "category": "Science & Tech",
+      "explanation": "The Telangana Health Department announced that contacts will be allowed to step out only after a 21-day quarantine because the incubation period for Nipah virus in a few cases can be up to 21 days. Telangana successfully cleared 14 days without any new Nipah cases after its seventh and last positive test on December 12.",
+      "background": "Nipah virus is a zoonotic pathogen capable of causing severe disease and encephalitis in humans, requiring strict isolation and contact tracing protocols.",
+      "examRelevance": "Nipah virus incubation period can extend up to 21 days, requiring a 3-week quarantine for contacts.",
+      "tags": [
+        "Nipah Virus",
+        "Telangana",
+        "Health",
+        "Quarantine"
+      ],
+      "source": {
+        "title": "Telangana makes it through 14 days without any Nipah cases; seventh & last positive test result on December 12",
+        "url": "https://www.thehindu.com/news/national/telangana/telangana-makes-it-through-14-days-without-any-nipah-cases-seventh-last-positive-test-result-on-december-12/article71867954.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q10",
+      "question": "Which company entered into an agreement with Dabur India on December 28 to provide its 'Zaggle Zoyer Platform'?",
+      "options": [
+        "Zaggle Prepaid Ocean Services",
+        "Anjali LabTech",
+        "Ecofuel Systems",
+        "Dabur FinTech"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Zaggle Prepaid Ocean Services entered into an agreement with Dabur India on December 28 to provide its Zaggle Zoyer Platform. The contract is to be executed over a period of three years with a domestic entity.",
+      "background": "Corporate expense management and spend automation platforms like Zaggle Zoyer assist large FMCG companies in streamlining vendor payments and procurement workflows.",
+      "examRelevance": "Zaggle Prepaid signed a 3-year agreement with Dabur India for the Zaggle Zoyer platform.",
+      "tags": [
+        "Zaggle Prepaid",
+        "Dabur India",
+        "Business",
+        "Zaggle Zoyer"
+      ],
+      "source": {
+        "title": "Zaggle Prepaid shares jump 4% after deal with Dabur India for Zaggle Zoyer platform",
+        "url": "https://www.economictimes.indiatimes.com/markets/stocks/news/zaggle-prepaid-shares-jump-4-after-deal-with-dabur-india-for-zaggle-zoyer-platform/articleshow/137129900.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q11",
+      "question": "According to official reports from Telangana, the state's crime statistics for 2026 recorded an end to which major internal security challenge?",
+      "options": [
+        "Left-wing extremism",
+        "Maoist insurgency",
+        "Cross-border arms smuggling",
+        "Insurgency in the northern districts"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The Telangana Police crime report for 2026 officially recorded the end of Left-wing extremism in the State. The report also highlighted a 3.14% rise in overall crime, a four-year high conviction rate, and an 8.1% decline in murders.",
+      "background": "State police annual reports evaluate security milestones, shifting crime trends such as cyber fraud recoveries, and enforcement actions against narcotics (NDPS cases).",
+      "examRelevance": "Telangana Police report for 2026 records the complete end of Left-wing extremism in the State.",
+      "tags": [
+        "Telangana",
+        "Left-Wing Extremism",
+        "Police",
+        "Crime Report"
+      ],
+      "source": {
+        "title": "Telangana 2026 | State records end of Left-wing extremism; 3.14% rise in crime, conviction rate touches four-year high",
+        "url": "https://www.thehindu.com/news/national/telangana/telangana-2026-state-records-end-of-left-wing-extremism-314-rise-in-crime-conviction-rate-touches-four-year-high/article71867864.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q12",
+      "question": "Which international body scheduled an emergency meeting on December 29 following U.S. military strikes on Cuba?",
+      "options": [
+        "Organization of American States",
+        "UN General Assembly",
+        "International Court of Justice",
+        "UN Security Council"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "The UN Security Council scheduled an emergency meeting on December 29 to discuss the U.S. military strikes on a naval shipyard and military plant in Havana, Cuba. The attacks had triggered international concern and condemnation over national sovereignty.",
+      "background": "U.S. President Donald Trump justified the precision strikes by claiming the plant was building drones to attack the United States, an assertion denied by Cuba and met with skepticism by international observers.",
+      "examRelevance": "UN Security Council held an emergency meeting on December 29, 2026, regarding U.S. strikes on Cuba.",
+      "tags": [
+        "UN Security Council",
+        "Cuba",
+        "United States",
+        "International Relations"
+      ],
+      "source": {
+        "title": "UN Security Council to hold emergency meeting on Cuba on December 29",
+        "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q13",
+      "question": "How much plastic waste was collected from Sabarimala trekking routes during the Mandala puja pilgrimage season?",
+      "options": [
+        "2,648 kg",
+        "1,850 kg",
+        "1,200 kg",
+        "4,100 kg"
+      ],
+      "answerIndex": 0,
+      "category": "Environment",
+      "explanation": "Over 2,648 kg of plastic waste was collected from the Sabarimala trekking routes during the Mandala puja pilgrimage season, which concluded on December 27. This prompted the Pathanamthitta district administration to step up cleanliness efforts via Nirmalam Sabarimala 2.0.",
+      "background": "Eco-management in sensitive forest and hill shrine ecosystems requires rigorous waste collection and segregation campaigns during peak pilgrim influxes.",
+      "examRelevance": "Over 2,648 kg of plastic waste collected from Sabarimala trekking routes during Mandala puja season.",
+      "tags": [
+        "Sabarimala",
+        "Plastic Waste",
+        "Environment",
+        "Kerala"
+      ],
+      "source": {
+        "title": "Over 2,648 kg of plastic waste collected from Sabarimala trekking routes this pilgrimage season",
+        "url": "https://www.thehindu.com/news/national/kerala/over-2648-kg-of-plastic-waste-collected-from-sabarimala-trekking-routes-this-pilgrimage-season/article71867744.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q14",
+      "question": "Which state's anti-conversion law's repeal was recently welcomed by United Nations human rights experts?",
+      "options": [
+        "Madhya Pradesh",
+        "Karnataka",
+        "Gujarat",
+        "Uttar Pradesh"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "United Nations human rights experts welcomed the repeal of Karnataka's anti-conversion law and urged other Indian States with similar legislation to bring their laws into conformity with international human rights obligations.",
+      "background": "State-level freedom of religion or anti-conversion laws have been a subject of intense legal and international human rights scrutiny regarding personal liberties and minority rights.",
+      "examRelevance": "UN human rights experts welcomed the repeal of Karnataka's anti-conversion law in Dec 2026.",
+      "tags": [
+        "Karnataka",
+        "Anti-Conversion Law",
+        "UN",
+        "Human Rights"
+      ],
+      "source": {
+        "title": "UN human rights experts welcome repeal of Karnataka’s anti-conversion law, urge other States to follow",
+        "url": "https://www.thehindu.com/news/national/karnataka/un-human-rights-experts-welcome-repeal-of-karnatakas-anti-conversion-law-urge-other-states-to-follow/article71867512.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q15",
+      "question": "K. Jayakumar, whose passing away was marked by full State honours and subsequent political controversy over an unseemly social media post, previously served in which key administrative post?",
+      "options": [
+        "Chief Election Commissioner of India",
+        "Governor of Tamil Nadu",
+        "Kerala Chief Secretary",
+        "Chairman of ISRO"
+      ],
+      "answerIndex": 2,
+      "category": "Obituaries",
+      "explanation": "K. Jayakumar, who served as a former Kerala Chief Secretary and Travancore Devaswom Board (TDB) president, was cremated with full State honours. His passing led to widespread political condemnation after a local BJP leader posted an inappropriate video celebrating his hospitalisation.",
+      "background": "Senior bureaucrats who shape public administration and cultural institutions in states like Kerala often leave lasting legacies in governance and public service.",
+      "examRelevance": "K. Jayakumar = former Kerala Chief Secretary and TDB president, passed away in Dec 2026.",
+      "tags": [
+        "K. Jayakumar",
+        "Kerala",
+        "Obituary",
+        "Bureaucracy"
+      ],
+      "source": {
+        "title": "K. Jayakumar, former Keralam Chief Secretary and TDB president, cremated with full State honours",
+        "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-former-keralam-chief-secretary-and-tdb-president-cremated-with-full-state-honours/article71867836.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q16",
+      "question": "Which transit agency announced 7,308 special buses for the Sankranti festival rush from January 8-14 and 17-18?",
+      "options": [
+        "BMTC (Karnataka)",
+        "KSRTC (Kerala)",
+        "APSRTC (Andhra Pradesh)",
+        "TGSRTC (Telangana)"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "The Telangana State Road Transport Corporation (TGSRTC) announced the operation of 7,308 special buses to handle passenger rush during the Sankranti 2027 festival season between January 8-14 and 17-18.",
+      "background": "State road transport corporations routinely deploy thousands of special festival services to manage heavy outbound passenger traffic during major regional holidays like Sankranti/Pongal.",
+      "examRelevance": "TGSRTC announced 7,308 special buses for Sankranti 2027 rush.",
+      "tags": [
+        "TGSRTC",
+        "Telangana",
+        "Sankranti",
+        "Transport"
+      ],
+      "source": {
+        "title": "Telangana RTC announces 7,308 special buses for Sankranti 2027 rush from January 8-14, 17-18",
+        "url": "https://www.thehindu.com/news/national/telangana/telangana-rtc-announces-7308-special-buses-in-view-of-sankranti-rush/article71865981.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q17",
+      "question": "How many pillars of the Bhopal Metro were ordered to be rebuilt following alignment errors where they were found to be two to three inches off?",
+      "options": [
+        "5",
+        "15",
+        "10",
+        "22"
+      ],
+      "answerIndex": 2,
+      "category": "Miscellaneous",
+      "explanation": "Ten Bhopal Metro pillars found to be two to three inches off their designated alignment were demolished and rebuilt behind barricades following public and political scrutiny.",
+      "background": "Strict infrastructural alignment and engineering precision checks are vital during metro rail construction projects to ensure structural safety and compliance.",
+      "examRelevance": "10 Bhopal Metro pillars rebuilt over two-to-three-inch alignment errors.",
+      "tags": [
+        "Bhopal Metro",
+        "Madhya Pradesh",
+        "Infrastructure",
+        "Engineering"
+      ],
+      "source": {
+        "title": "10 Bhopal Metro pillars to be rebuilt over alignment errors; Congress demands probe",
+        "url": "https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q18",
+      "question": "Which country's former cricket captain Mashrafe Mortaza was reported arrested in Dhaka?",
+      "options": [
+        "Sri Lanka",
+        "Bangladesh",
+        "Afghanistan",
+        "Pakistan"
+      ],
+      "answerIndex": 1,
+      "category": "Sports",
+      "explanation": "Former Bangladesh cricket captain and political figure Mashrafe Mortaza was reported arrested in Dhaka by police authorities amid ongoing political unrest.",
+      "background": "The political landscape in Bangladesh has witnessed sweeping changes and crackdowns following political transitions and protests surrounding former leadership.",
+      "examRelevance": "Former Bangladesh captain Mashrafe Mortaza reported arrested in Dhaka in Dec 2026.",
+      "tags": [
+        "Mashrafe Mortaza",
+        "Bangladesh",
+        "Cricket",
+        "Arrest"
+      ],
+      "source": {
+        "title": "Former Bangladesh captain Mashrafe Mortaza arrested in Dhaka: Report",
+        "url": "https://www.thehindu.com/news/international/former-bangladesh-captain-mashrafe-mortaza-arrested-in-dhaka-report/article71867579.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q19",
+      "question": "What was the issue raised in an AIFF proposal that the Union Sports Ministry reportedly viewed with a 'cold' response?",
+      "options": [
+        "Grant of a special 'Sports Passport' to OCI and PIO card-holders",
+        "Direct funding of state football associations through corporate tax waivers",
+        "Hosting the FIFA World Cup in India",
+        "Mandatory inclusion of football in all central university sports quotas"
+      ],
+      "answerIndex": 0,
+      "category": "Sports",
+      "explanation": "The Ministry maintained a cold response to an All India Football Federation (AIFF) proposal for granting a special 'Sports Passport' to Overseas Citizen of India (OCI) and Person of Indian Origin (PIO) card-holders to represent Indian teams.",
+      "background": "The question of allowing foreign-passport holders or diaspora card-holders with Indian heritage to play for national sports squads has been debated multiple times by sports administrators.",
+      "examRelevance": "Sports Ministry cold to AIFF proposal for 'Sports Passport' for OCI/PIO card-holders.",
+      "tags": [
+        "AIFF",
+        "Sports Passport",
+        "Football",
+        "OCI/PIO"
+      ],
+      "source": {
+        "title": "Ministry cold to AIFF proposal for grant of sports passport to OCI and PIO card-holders",
+        "url": "https://www.thehindu.com/news/national/ministry-cold-to-aiff-proposal-for-grant-of-sports-passport-to-oci-and-pio-card-holders/article71867899.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q20",
+      "question": "Which destination in Jammu and Kashmir saw hundreds of tourists and travelers stranded following one of the heaviest snowfalls in recent years, requiring Army rescue operations?",
+      "options": [
+        "Patnitop",
+        "Gulmarg",
+        "Pahalgam",
+        "Sonamarg"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "Over 500 stranded tourists and individuals were rescued by the Army and local administration from snow-hit Sonamarg after heavy snowfall and fog disrupted normal life and blocked road connectivity.",
+      "background": "Heavy winter snowfalls in high-altitude passes of Jammu and Kashmir frequently strand travellers, triggering coordinated rescue missions by the Indian Army and civil administration.",
+      "examRelevance": "Tourists stranded in snow-hit Sonamarg rescued by Army in Dec 2026.",
+      "tags": [
+        "Sonamarg",
+        "Jammu and Kashmir",
+        "Snowfall",
+        "Rescue Operations"
+      ],
+      "source": {
+        "title": "J&K: 500 stranded people rescued from snow-hit Sonamarg; 300 more to be evacuated",
+        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated/article71867655.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q21",
+      "question": "What was the striking figure reported for LPG under-recovery per cylinder as stated by MoS Petroleum Suresh Gopi in Parliament?",
+      "options": [
+        "₹150",
+        "₹239",
+        "₹450",
+        "₹339"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Minister of State for Petroleum Suresh Gopi informed Parliament that LPG under-recovery stood at ₹339 per cylinder, while Oil Marketing Companies' (OMCs) accumulated losses topped ₹74,000 crore, driven by elevated Saudi CP prices at $766 per metric tonne.",
+      "background": "Global energy pricing and Saudi Contract Prices (CP) directly impact domestic under-recoveries of state-owned OMCs supplying subsidized cooking gas in India.",
+      "examRelevance": "LPG under-recovery at ₹339 per cylinder; OMCs' accumulated losses top ₹74,000 crore (Dec 2026).",
+      "tags": [
+        "LPG",
+        "Petroleum",
+        "Economy",
+        "Suresh Gopi"
+      ],
+      "source": {
+        "title": "LPG under-recovery at ₹339 per cylinder; OMCs’ accumulated losses top ₹74,000 crore",
+        "url": "https://www.thehindu.com/business/Economy/lpg-under-recovery-at-339-per-cylinder-omcs-accumulated-losses-top-74000-crore/article71865270.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q22",
+      "question": "Which stock market debutant company saw its shares retreat 4% after rallying 55% in a stellar D-Street debut following an ₹1,100 crore IPO?",
+      "options": [
+        "Anjali LabTech",
+        "Dabur India",
+        "Ecofuel Systems",
+        "Zaggle Prepaid"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Shares of Surat-based lab-grown diamond manufacturer Anjali LabTech fell 4% due to profit-booking after a blockbuster debut where the stock closed 55% above its issue price of ₹539 following strong investor demand for its ₹1,100 crore IPO.",
+      "background": "IPOs of specialized manufacturing and technology-driven sectors frequently experience high volatility and initial listing gains followed by profit booking.",
+      "examRelevance": "Anjali LabTech lab-grown diamond IPO of ₹1,100 crore debuted with a 55% gain in Dec 2026.",
+      "tags": [
+        "Anjali LabTech",
+        "IPO",
+        "Stock Market",
+        "Lab-Grown Diamonds"
+      ],
+      "source": {
+        "title": "Anjali LabTech shares retreat 4% after rallying 55% in stellar D-Street debut",
+        "url": "https://www.economictimes.indiatimes.com/markets/stocks/news/anjali-labtech-shares-retreat-4-after-rallying-55-in-stellar-d-street-debut/articleshow/137129792.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q23",
+      "question": "What was the venue of the 3rd Test match between Australia and New Zealand where Australia staged a second-innings comeback?",
+      "options": [
+        "The Gabba",
+        "Melbourne Cricket Ground (MCG)",
+        "Adelaide Oval",
+        "Sydney Cricket Ground"
+      ],
+      "answerIndex": 1,
+      "category": "Sports",
+      "explanation": "Australia staged a second-innings comeback against New Zealand in the 3rd Test at the Melbourne Cricket Ground (MCG). A victory for New Zealand would have marked their first Trans-Tasman Trophy series win in Australia in 41 years.",
+      "background": "The Trans-Tasman Trophy is contested between Australia and New Zealand in Test cricket, with matches at historic venues like the MCG holding immense traditional significance.",
+      "examRelevance": "Australia vs New Zealand 3rd Test played at the Melbourne Cricket Ground (MCG) in Dec 2026.",
+      "tags": [
+        "Cricket",
+        "Australia",
+        "New Zealand",
+        "MCG"
+      ],
+      "source": {
+        "title": "Australia stages a 2nd-innings comeback vs New Zealand in the 3rd Test at the MCG",
+        "url": "https://www.thehindu.com/sport/cricket/australia-stages-a-2nd-innings-comeback-vs-the-new-zealand-in-the-3rd-test-at-the-mcg/article71867945.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q24",
+      "question": "Which international organization's conclave in Davos is Tamil Nadu Chief Minister Vijay scheduled to attend in January?",
+      "options": [
+        "International Monetary Fund (IMF)",
+        "World Economic Forum (WEF)",
+        "G20 Leaders Summit",
+        "World Trade Organization (WTO)"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Tamil Nadu Chief Minister Vijay is scheduled to attend the World Economic Forum (WEF) conclave in Davos in January, potentially making him the first Chief Minister of the State to participate in the prestigious global summit.",
+      "background": "State leaders frequent the Davos WEF summit to pitch their states as prime investment hubs for global corporations and foreign direct investment.",
+      "examRelevance": "TN CM Vijay scheduled to attend World Economic Forum conclave in Davos in Jan 2027.",
+      "tags": [
+        "Tamil Nadu",
+        "World Economic Forum",
+        "Davos",
+        "Economy"
+      ],
+      "source": {
+        "title": "T.N. CM Vijay to attend World Economic Forum conclave in Davos in Jan.",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-cm-vijay-to-travel-to-davos-in-jan-to-attend-world-economic-forum-conclave/article71867716.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q25",
+      "question": "In which district of Manipur were seven Naga people killed in an attack on two vehicles, drawing condemnation from political leaders?",
+      "options": [
+        "Churachandpur",
+        "Kamjong",
+        "Imphal West",
+        "Kangpokpi"
+      ],
+      "answerIndex": 1,
+      "category": "Miscellaneous",
+      "explanation": "Former Chief Minister N. Biren Singh and NPF MLA Ram Muivah strongly condemned the attack on two vehicles in Kamjong district of Manipur, which resulted in the killing of seven Naga people and injured one.",
+      "background": "Ethnic tensions and localized violence in hill and valley districts of Manipur continue to require urgent peacebuilding and law enforcement intervention.",
+      "examRelevance": "Seven Naga people killed in an attack in Kamjong district, Manipur (Dec 2026).",
+      "tags": [
+        "Manipur",
+        "Kamjong",
+        "Naga",
+        "Violence"
+      ],
+      "source": {
+        "title": "Forces bent on fomenting discord continue to wreak havoc in Manipur: Biren condemned killing of Seven Nagas",
+        "url": "https://www.thehindu.com/news/national/manipur/forces-bent-on-fomenting-discord-continue-to-wreak-havoc-in-manipur-biren-condemned-killing-of-seven-nagas/article71867561.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q26",
+      "question": "What percentage below normal was India's monsoon rainfall in 2026, marking it as the weakest since 2015 according to meteorological assessments?",
+      "options": [
+        "12.6%",
+        "18.9%",
+        "8.2%",
+        "5.4%"
+      ],
+      "answerIndex": 0,
+      "category": "Environment",
+      "explanation": "India's monsoon rainfall was 12.6% below normal in 2026, making it the weakest monsoon season since 2015. Persistent El Niño conditions and above-normal winter temperatures point to continuing climate and water stress risks into 2027.",
+      "background": "Monsoon performance fluctuations directly impact kharif crop outputs, reservoir storage levels, and rural inflation across the Indian economy.",
+      "examRelevance": "India's 2026 monsoon rainfall was 12.6% below normal, the weakest since 2015.",
+      "tags": [
+        "Monsoon",
+        "El Nino",
+        "Climate Change",
+        "Environment"
+      ],
+      "source": {
+        "title": "El Niño, warmer temperatures: Why climate risks may persist for India in 2027",
+        "url": "https://www.livemint.com/economy/india-el-nino-climate-risks-heat-water-stress-2027-11798518251399.html"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q27",
+      "question": "Which public sector bank reported the restoration of its digital banking services following an overnight outage caused by a technical error?",
+      "options": [
+        "Bank of Baroda",
+        "State Bank of India (SBI)",
+        "Canara Bank",
+        "Punjab National Bank"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "State Bank of India (SBI) restored its digital banking services early Tuesday after an overnight outage caused by a technical error, following which its shares slipped over 1%.",
+      "background": "Digital infrastructure reliability for India's largest lender is critical for millions of retail and corporate banking customers executing daily online transactions.",
+      "examRelevance": "SBI digital banking services restored after an overnight technical outage in Dec 2026.",
+      "tags": [
+        "SBI",
+        "Digital Banking",
+        "Economy",
+        "Banking"
+      ],
+      "source": {
+        "title": "SBI digital services restored after overnight outage; shares slip over 1%",
+        "url": "https://www.thehindu.com/business/Industry/sbi-digital-services-restored-after-overnight-outage-shares-slip-over-1/article71867774.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q28",
+      "question": "According to the Lok Sabha discussions in the winter session of Parliament, deaths caused by which natural phenomena recorded a 98% drop due to improved forecasting?",
+      "options": [
+        "Cloudbursts",
+        "Earthquakes",
+        "Cyclones",
+        "Landslides"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "Minister of State for Home Nityanand Rai informed Parliament that fatalities resulting from cyclones had dropped by 98% due to enhanced early warning systems, improved forecasting, and rapid response deployment.",
+      "background": "India's advancement in satellite meteorology and cyclone tracking has drastically minimized human casualties during severe coastal storms compared to previous decades.",
+      "examRelevance": "Cyclone-related deaths dropped by 98% due to improved forecasting and disaster preparedness.",
+      "tags": [
+        "Cyclones",
+        "Disaster Management",
+        "Parliament",
+        "Nityanand Rai"
+      ],
+      "source": {
+        "title": "Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai",
+        "url": "https://www.thehindu.com/news/national/disaster-preparedness-measures-led-to-sharp-decline-deaths-nityanand-rai/article71867735.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q29",
+      "question": "During the winter session of Parliament, Lok Sabha Speaker Om Birla urged members to avoid allegations and counter-allegations during which parliamentary hour?",
+      "options": [
+        "Budget Discussion Hour",
+        "Question Hour",
+        "Zero Hour",
+        "Private Members' Business"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "Lok Sabha Speaker Om Birla urged MPs to avoid engaging in allegations and counter-allegations during Question Hour, as Agriculture Minister Shivraj Singh Chouhan was responding to supplementary questions on Geographical Indication (GI) tags.",
+      "background": "Question Hour is the first hour of a parliamentary sitting dedicated to members asking questions to ministers regarding governmental policies and departmental administration.",
+      "examRelevance": "Om Birla urged MPs to maintain decorum during Question Hour in Parliament.",
+      "tags": [
+        "Om Birla",
+        "Lok Sabha",
+        "Parliament",
+        "Question Hour"
+      ],
+      "source": {
+        "title": "Om Birla urges MPs to avoid allegations, counter-allegations during Question Hour",
+        "url": "https://www.thehindu.com/news/national/om-birla-urges-mps-to-avoid-allegations-counter-allegations-during-question-hour/article71867722.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-29-q30",
+      "question": "Which country's foreign ministry announced that it was breaking off diplomatic ties with the United States following military airstrikes?",
+      "options": [
+        "Syria",
+        "Nicaragua",
+        "Venezuela",
+        "Cuba"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "Cuba announced that it was breaking off diplomatic ties with the United States following U.S. airstrikes ordered by President Donald Trump targeting a military plant and naval shipyard in Havana.",
+      "background": "The military strikes marked a sharp escalation in bilateral tensions, pushing relations between Washington and Havana to their lowest point since the Cold War era.",
+      "examRelevance": "Cuba broke off diplomatic ties with the U.S. following military strikes in December 2026.",
+      "tags": [
+        "Cuba",
+        "United States",
+        "Diplomatic Ties",
+        "International Relations"
+      ],
+      "source": {
+        "title": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
+        "url": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece"
+      }
+    }
+  ]
+}
