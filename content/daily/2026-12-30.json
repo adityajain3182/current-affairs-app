@@ -1,0 +1,758 @@
+{
+  "id": "daily-2026-12-30",
+  "type": "daily",
+  "date": "2026-12-30",
+  "title": "Current Affairs — 30 Dec 2026",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2026-12-30-q1",
+      "question": "Who has assumed charge as India's new Foreign Secretary, succeeding Vikram Misri?",
+      "options": [
+        "Vinay Mohan Kwatra",
+        "Taranjit Singh Sandhu",
+        "Ajit Doval",
+        "Pavan Kapoor"
+      ],
+      "answerIndex": 3,
+      "category": "Appointments",
+      "explanation": "Pavan Kapoor has assumed charge as the new Foreign Secretary of India, succeeding Vikram Misri. Prior to this assignment, he was serving as the deputy national security adviser.",
+      "background": "The post of Foreign Secretary is the administrative head of the Ministry of External Affairs (MEA), Government of India, managing India's foreign relations and diplomatic missions worldwide.",
+      "examRelevance": "Pavan Kapoor = Foreign Secretary of India, succeeding Vikram Misri.",
+      "tags": [
+        "Pavan Kapoor",
+        "Foreign Secretary",
+        "Appointments",
+        "MEA"
+      ],
+      "source": {
+        "title": "Pavan Kapoor assumes charge as new Foreign Secretary",
+        "url": "https://www.thehindu.com/news/national/pavan-kapoor-assumes-charge-as-new-foreign-secretary/article71871831.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q2",
+      "question": "What is the total financial outlay of the government's newly prepared scheme to promote critical mineral processing, which offers a capital subsidy of 30%?",
+      "options": [
+        "₹1,500 crore",
+        "₹2,814 crore",
+        "₹5,000 crore",
+        "₹3,500 crore"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "The government is preparing guidelines for a ₹2,814-crore scheme aimed at promoting critical mineral processing. Under this scheme, a capital subsidy of 30% of eligible investment will be provided for setting up four critical mineral processing plants.",
+      "background": "Critical minerals are essential for high-tech equipment, renewable energy systems, and defense applications, making domestic processing capacity a key strategic objective for India.",
+      "examRelevance": "Critical mineral processing scheme outlay = ₹2,814 crore with 30% capital subsidy.",
+      "tags": [
+        "Critical Minerals",
+        "Schemes & Projects",
+        "Subsidy"
+      ],
+      "source": {
+        "title": "Govt preparing guidelines for ₹2,814-crore scheme to promote critical mineral processing: Reddy",
+        "url": "https://www.thehindu.com/news/national/govt-preparing-guidelines-for-2814-crore-scheme-to-promote-critical-mineral-processing-reddy/article71871804.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q3",
+      "question": "Which edition of the Kalinga Literary Festival is scheduled to bring together 400 writers from across the world in Bhubaneswar?",
+      "options": [
+        "13th",
+        "11th",
+        "12th",
+        "10th"
+      ],
+      "answerIndex": 0,
+      "category": "Art & Culture",
+      "explanation": "The 13th edition of the Kalinga Literary Festival is set to bring together 400 writers from India and across the world in Bhubaneswar. The three-day event features over 100 sessions focused on literature, cultural dialogue, and intellectual issues.",
+      "background": "The Kalinga Literary Festival is held annually in Odisha's capital, serving as a prominent platform for global literary and cultural exchanges.",
+      "examRelevance": "13th Kalinga Literary Festival = Bhubaneswar, featuring 400 writers.",
+      "tags": [
+        "Kalinga Literary Festival",
+        "Bhubaneswar",
+        "Art & Culture",
+        "Literature"
+      ],
+      "source": {
+        "title": "13th Kalinga Literary Festival to bring together 400 writers from across the world in Bhubaneswar",
+        "url": "https://www.thehindu.com/news/national/odisha/13th-kalinga-literary-festival-to-bring-together-400-writers-from-india-and-across-the-world-in-bhubaneswar/article71871753.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q4",
+      "question": "S.K. Bansal, who recently passed away, was associated with which sports domain?",
+      "options": [
+        "Football Refereeing",
+        "Hockey Coaching",
+        "Tennis Officiating",
+        "Cricket Umpiring"
+      ],
+      "answerIndex": 3,
+      "category": "Obituaries",
+      "explanation": "Former Test umpire S.K. Bansal passed away. He officiated in eight Tests and 42 ODIs, with his final on-field appearance occurring in 2002 during a women's Test match between India and England in Lucknow.",
+      "background": "S.K. Bansal was a respected figure in Indian cricket umpiring, having overseen international matches during a transitional era for cricket officiating.",
+      "examRelevance": "S.K. Bansal = Former Test and ODI cricket umpire.",
+      "tags": [
+        "S.K. Bansal",
+        "Obituaries",
+        "Cricket",
+        "Umpire"
+      ],
+      "source": {
+        "title": "Former Test umpire S.K. Bansal passes away",
+        "url": "https://www.thehindu.com/sport/cricket/former-test-umpire-sk-bansal-passes-away/article71871272.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q5",
+      "question": "Bird flu (H5N1 avian influenza) was confirmed in Kochi after crow carcasses tested positive at which prominent location?",
+      "options": [
+        "Willingdon Island",
+        "Marine Drive",
+        "Fort Kochi Beach",
+        "Mattancherry Palace"
+      ],
+      "answerIndex": 1,
+      "category": "Environment",
+      "explanation": "Bird flu was confirmed in Kochi after crow carcasses found at Marine Drive were tested. One of the samples sent to the ICAR-National Institute of High Security Animal Diseases tested positive for the H5N1 avian influenza virus.",
+      "background": "Outbreaks of H5N1 require swift containment protocols under national action plans to prevent cross-species transmission and protect poultry sectors.",
+      "examRelevance": "H5N1 Bird flu confirmed in Kochi (Marine Drive) via ICAR-NIHSAD tests.",
+      "tags": [
+        "Bird Flu",
+        "H5N1",
+        "Kochi",
+        "Environment"
+      ],
+      "source": {
+        "title": "Bird flu confirmed in Kochi after crow carcasses found",
+        "url": "https://www.thehindu.com/news/national/kerala/bird-flu-confirmed-in-kochi-after-crow-carcasses-found/article71871632.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q6",
+      "question": "Which infrastructure company emerged as the lowest bidder (L-1) and secured two Rajasthan Metro Rail Corporation projects worth ₹2,758.31 crore?",
+      "options": [
+        "AFCONS Infrastructure",
+        "Larsen & Toubro",
+        "Ashoka Buildcon",
+        "Tata Projects"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "Ashoka Buildcon secured two metro projects from the Rajasthan Metro Rail Corporation worth ₹2,758.31 crore (including GST), after emerging as the lowest bidder (L-1) for the works including elevated viaducts and stations for Jaipur Metro.",
+      "background": "Metro expansion projects across tier-2 Indian cities are crucial for modernizing urban public transport and boosting engineering and construction sector investments.",
+      "examRelevance": "Ashoka Buildcon = ₹2,758 crore Rajasthan Metro projects (Jaipur Metro).",
+      "tags": [
+        "Ashoka Buildcon",
+        "Rajasthan Metro",
+        "Economy & Business",
+        "Infrastructure"
+      ],
+      "source": {
+        "title": "Ashoka Buildcon shares rally 8% after receiving two Rajasthan Metro projects worth Rs 2,758 crore",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/ashoka-buildcon-shares-rally-8-after-receiving-two-rajasthan-metro-projects-worth-rs-2758-crore/articleshow/137160121.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q7",
+      "question": "Which rule of the Rajya Sabha proceedings was invoked by TMC MPs to give notice for suspension of listed business, leading to a walkout after it was declined?",
+      "options": [
+        "Rule 310",
+        "Rule 267",
+        "Rule 184",
+        "Rule 357"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "Trinamool Congress (TMC) MPs staged a walkout from the Rajya Sabha after Chairman C.P. Radhakrishnan declined to consider their notice under Rule 267. Rule 267 allows members to suspend the day's listed business to discuss matters of urgent public importance.",
+      "background": "Rule 267 notices are frequently a point of contention between the opposition and the presiding officers in the upper house of the Indian Parliament.",
+      "examRelevance": "Rajya Sabha Rule 267 = Suspension of daily business for urgent discussions.",
+      "tags": [
+        "Rajya Sabha",
+        "Rule 267",
+        "Parliament",
+        "Polity & Governance"
+      ],
+      "source": {
+        "title": "Parliament Winter Session Day 7 LIVE: Parliament adjourned sine die, ending the shortest Winter Session",
+        "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q8",
+      "question": "K. Thomas Oommen, who passed away recently, was a veteran in which profession and served as Dean of IIMC and ACJ?",
+      "options": [
+        "Civil Engineering",
+        "Medical Research",
+        "Law and Jurisprudence",
+        "Journalism and Education"
+      ],
+      "answerIndex": 3,
+      "category": "Obituaries",
+      "explanation": "K. Thomas Oommen, a veteran journalist and educator popularly known as KTO, passed away. He served as the Dean of the Asian College of Journalism (ACJ) and the Indian Institute of Mass Communication (IIMC).",
+      "background": "He was a guiding figure for generations of journalism students across premier media training institutions in India.",
+      "examRelevance": "K. Thomas Oommen (KTO) = Veteran journalist and former Dean of IIMC and ACJ.",
+      "tags": [
+        "K. Thomas Oommen",
+        "Obituaries",
+        "Journalism",
+        "Education"
+      ],
+      "source": {
+        "title": "K. Thomas Oommen, veteran journalist and educator, dies",
+        "url": "https://www.thehindu.com/news/national/kerala/k-thomas-oommen-veteran-journalist-and-educator-dies/article71871781.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q9",
+      "question": "What was the productivity percentage recorded by the Lok Sabha as its Winter Session concluded?",
+      "options": [
+        "141%",
+        "105%",
+        "155%",
+        "120%"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The Lok Sabha Winter Session ended with a high productivity rate of over 141%. Key legislations passed during the session included the Railways (Amendment) Bill, 2026, and the National Anti-Doping (Amendment) Bill, 2026.",
+      "background": "Despite being one of the shorter winter sessions, the house cleared multiple amendment bills relating to GST and railways.",
+      "examRelevance": "Lok Sabha Winter Session productivity = Over 141%.",
+      "tags": [
+        "Lok Sabha",
+        "Winter Session",
+        "Parliament",
+        "Polity & Governance"
+      ],
+      "source": {
+        "title": "Lok Sabha Winter Session ends at 141% productivity",
+        "url": "https://economictimes.indiatimes.com/news/politics-and-nation/lok-sabha-winter-session-ends-with-141-productivity-seven-bills-cleared/articleshow/137162276.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q10",
+      "question": "Which temple in Andhra Pradesh recently recorded a hundi collection of more than ₹8.44 crore within a span of 33 days?",
+      "options": [
+        "Srisailam Temple",
+        "Tirumala Venkateswara Temple",
+        "Kanaka Durga Temple",
+        "Ahobilam Temple"
+      ],
+      "answerIndex": 0,
+      "category": "Art & Culture",
+      "explanation": "The Srisailam temple registered a record hundi collection of more than ₹8.44 crore over a 33-day period. Devotees also offered over six kg of silver, 89 grams of gold, and currency from 11 different countries.",
+      "background": "Srisailam is a prominent Jyotirlinga and Shakti Peetha shrine located in the Nandyal district of Andhra Pradesh.",
+      "examRelevance": "Srisailam temple hundi collection = Over ₹8.44 crore in 33 days.",
+      "tags": [
+        "Srisailam Temple",
+        "Hundi Collection",
+        "Andhra Pradesh",
+        "Art & Culture"
+      ],
+      "source": {
+        "title": "Srisailam temple gets record hundi collection of more than ₹8.44 crore in 33 days",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/srisailam-temple-gets-record-hundi-collection-of-more-than-844-crore-in-33-days/article71871248.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q11",
+      "question": "According to a report by the Centre for Research on Energy and Clean Air (CREA), Delhi's air quality met WHO standards on how many days in 2026?",
+      "options": [
+        "28 days",
+        "12 days",
+        "3 days",
+        "45 days"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "According to an analysis by the Centre for Research on Energy and Clean Air (CREA), Delhi's air quality met World Health Organization (WHO) standards on only 3 days throughout the year 2026.",
+      "background": "WHO air quality guidelines set stringent limits for particulate matter like PM2.5 and PM10, which northern Indian metropolitan areas frequently exceed during winter months.",
+      "examRelevance": "Delhi air quality met WHO standards on only 3 days in 2026 (CREA report).",
+      "tags": [
+        "Delhi",
+        "Air Quality",
+        "CREA",
+        "Environment"
+      ],
+      "source": {
+        "title": "Delhi’s air quality met WHO standards on only 3 days in 2026: CREA",
+        "url": "https://www.thehindu.com/news/cities/Delhi/delhis-air-quality-met-who-standards-on-only-3-days-in-2026-crea/article71870111.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q12",
+      "question": "Which international body's World Test Championship standings were retained by New Zealand in second place behind South Africa following a rain-affected drawn series against Australia?",
+      "options": [
+        "World Test Championship",
+        "Test Nations Shield",
+        "ICC Test Championship",
+        "Global Cricket League"
+      ],
+      "answerIndex": 0,
+      "category": "Sports",
+      "explanation": "New Zealand secured second place behind South Africa in the World Test Championship standings after a draw in the third Test against Australia was forced by rain.",
+      "background": "The ICC World Test Championship determines the pinnacle test cricket champions through a multi-year cycle culminating in a final match.",
+      "examRelevance": "New Zealand retained 2nd place in World Test Championship behind South Africa.",
+      "tags": [
+        "Cricket",
+        "World Test Championship",
+        "New Zealand",
+        "Sports"
+      ],
+      "source": {
+        "title": "AUS vs NZ third Test: New Zealand denied historic series win against Australia due to rain",
+        "url": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-third-test-day-5-updates/article71871293.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q13",
+      "question": "Which agency opened an expanded probe into 3.7 million Tesla vehicles regarding door handle mechanisms?",
+      "options": [
+        "Environmental Protection Agency (EPA)",
+        "Federal Aviation Administration (FAA)",
+        "National Highway Traffic Safety Administration (NHTSA)",
+        "Federal Trade Commission (FTC)"
+      ],
+      "answerIndex": 2,
+      "category": "Science & Tech",
+      "explanation": "The U.S. National Highway Traffic Safety Administration's (NHTSA) Office of Defects Investigation expanded its probe into Tesla door handles, covering approximately 3.7 million vehicles.",
+      "background": "Federal safety regulators routinely investigate automotive hardware components to assess potential failure risks and ensure compliance with safety standards.",
+      "examRelevance": "NHTSA expanded Tesla door handle probe to 3.7 million vehicles.",
+      "tags": [
+        "Tesla",
+        "NHTSA",
+        "Science & Tech",
+        "Automotive"
+      ],
+      "source": {
+        "title": "U.S. regulator expands Tesla door handle probe to 3.7 million vehicles",
+        "url": "https://www.thehindu.com/sci-tech/technology/us-regulator-expands-tesla-door-handle-probe-to-37-million-vehicles/article71871211.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q14",
+      "question": "Nandyal MP Byreddy Shabari has proposed a tourism circuit linking five locations in Andhra Pradesh. Which of the following is NOT part of this proposed circuit?",
+      "options": [
+        "Belum Caves",
+        "Srisailam",
+        "Mahanandi",
+        "Araku Valley"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "Nandyal MP Byreddy Shabari sought Central aid to develop two temples and proposed a tourism circuit linking Srisailam, Mahanandi, Ahobilam, Yaganti, and the Belum Caves. Araku Valley is located in Visakhapatnam district, not this circuit.",
+      "background": "Developing localized tourism circuits helps boost regional employment and preserves important religious and geological heritage sites in Andhra Pradesh.",
+      "examRelevance": "Nandyal MP tourism circuit = Srisailam, Mahanandi, Ahobilam, Yaganti, Belum Caves.",
+      "tags": [
+        "Nandyal",
+        "Tourism Circuit",
+        "Andhra Pradesh",
+        "Schemes & Projects"
+      ],
+      "source": {
+        "title": "Nandyal MP Byreddy Shabari seeks Central aid to develop two temples in the district",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-mp-byreddy-shabari-seeks-central-aid-to-develop-two-temples-in-the-district/article71871640.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q15",
+      "question": "What is the name of the racing documentary directed by filmmaker Vijay and produced by Shalini under Golden Trophy Film Production, featuring Ajith Kumar, which joined the Pongal release race?",
+      "options": [
+        "Trackside",
+        "Apex",
+        "Speed",
+        "Gladiators"
+      ],
+      "answerIndex": 3,
+      "category": "Art & Culture",
+      "explanation": "The racing documentary featuring actor Ajith Kumar is titled 'Gladiators'. It is directed by filmmaker Vijay and produced by Shalini under the banner Golden Trophy Film Production for Pongal release.",
+      "background": "Actor Ajith Kumar has a well-known passion for motorsports, which is the central theme of this documentary project.",
+      "examRelevance": "‘Gladiators’ = Ajith Kumar's racing documentary directed by Vijay for Pongal release.",
+      "tags": [
+        "Ajith Kumar",
+        "Gladiators",
+        "Art & Culture",
+        "Movies"
+      ],
+      "source": {
+        "title": "‘Gladiators’ trailer: Ajith Kumar’s documentary on racing joins Pongal race",
+        "url": "https://www.thehindu.com/entertainment/movies/gladiators-trailer-ajith-kumar-racing-documentary-director-vijay-shalini-pongal-release/article71871622.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q16",
+      "question": "Which merchant vessel, sailing under the flag of Antigua and Barbuda, was attacked in the Strait of Hormuz, resulting in the death of Indian seafarer Fernando?",
+      "options": [
+        "MV Ocean Freedom",
+        "MV Sea Titan",
+        "MV Gulf Trader",
+        "MV Pearl of Arabia"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "Indian seafarer Fernando, aboard the merchant vessel MV Ocean Freedom sailing under the flag of Antigua and Barbuda, was killed in an attack in the Strait of Hormuz.",
+      "background": "The Strait of Hormuz is a critical global shipping chokepoint connecting the Persian Gulf with the Gulf of Oman, often experiencing geopolitical tensions affecting commercial vessels.",
+      "examRelevance": "MV Ocean Freedom = Attacked in Strait of Hormuz, resulting in seafarer Fernando's death.",
+      "tags": [
+        "MV Ocean Freedom",
+        "Strait of Hormuz",
+        "International",
+        "Shipping"
+      ],
+      "source": {
+        "title": "T.N. govt. coordinating with Indian Embassy to repatriate seafarer’s mortal remains: CM Vijay",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-coordinating-with-indian-embassy-to-repatriate-seafarers-mortal-remains-cm-vijay/article71871615.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q17",
+      "question": "In which district of Andhra Pradesh did security forces recently bust a Maoist arms manufacturing unit seizing 490 BGL shell bodies and grenade launchers?",
+      "options": [
+        "Alluri Sitharama Raju district",
+        "Palnadu district",
+        "Parvathipuram Manyam district",
+        "Polavaram district"
+      ],
+      "answerIndex": 3,
+      "category": "Defence",
+      "explanation": "Security forces successfully busted a Maoist arms manufacturing unit hidden in a forest within the Polavaram district of Andhra Pradesh, seizing 490 BGL shell bodies, copper sheets, and grenade launchers.",
+      "background": "Anti-naxal operations in remote forest tracts of Andhra Pradesh continue to target underground logistics and weapon production networks.",
+      "examRelevance": "Maoist arms manufacturing unit busted in Polavaram district, Andhra Pradesh.",
+      "tags": [
+        "Maoist",
+        "Polavaram",
+        "Andhra Pradesh",
+        "Defence"
+      ],
+      "source": {
+        "title": "Maoist arms manufacturing unit busted in forest in Polavaram district of Andhra Pradesh",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/maoist-arms-manufacturing-unit-busted-in-forest-in-polavaram-district-of-andhra-pradesh/article71871618.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q18",
+      "question": "According to recent official data, how many districts in Tamil Nadu were declared severely drought-affected following a Northeast monsoon deficit?",
+      "options": [
+        "35 districts",
+        "20 districts",
+        "30 districts",
+        "25 districts"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "Tamil Nadu recorded a 29% Northeast monsoon deficit, resulting in 30 districts being severely drought-affected and another eight districts being moderately affected.",
+      "background": "The Northeast monsoon is the primary source of rainfall for southern peninsular India, particularly Tamil Nadu, making deficits critical for agrarian economies.",
+      "examRelevance": "Tamil Nadu drought assessment = 30 districts severely affected due to 29% monsoon deficit.",
+      "tags": [
+        "Tamil Nadu",
+        "Drought",
+        "Monsoon",
+        "Environment"
+      ],
+      "source": {
+        "title": "30 districts in T.N. severely drought-affected, eight moderately affected",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/30-districts-in-tn-severely-drought-affected-eight-moderately-affected/article71871697.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q19",
+      "question": "Which organization's Charity Commissioner recently instructed Sir Ratan Tata Trust (SRTT) to expand its board to six and drop two perpetual members?",
+      "options": [
+        "Maharashtra Charity Commissioner",
+        "Gujarat Charity Commissioner",
+        "Delhi Charity Commissioner",
+        "Karnataka Charity Commissioner"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "In the Tata Trusts dispute, the Charity Commissioner directed Sir Ratan Tata Trust (SRTT) to expand its board to six members and remove two of its three perpetual trustees from that status.",
+      "background": "Tata Trusts form the philanthropic core holding substantial stakes in Tata Sons, making governance structures a matter of intense public and regulatory interest.",
+      "examRelevance": "Charity Commissioner directed SRTT board expansion to six and altering perpetual member status.",
+      "tags": [
+        "Tata Trusts",
+        "SRTT",
+        "Charity Commissioner",
+        "Economy & Business"
+      ],
+      "source": {
+        "title": "Tata Trusts dispute: Charity Commissioner asks SRTT to expand board to six, drop two perpetual members",
+        "url": "https://www.thehindu.com/business/Industry/tata-trusts-dispute-charity-commissioner-asks-srtt-to-expand-board-to-six-drop-two-perpetual-members/article71871403.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q20",
+      "question": "The Supreme Court of India was moved by Tamil Nadu against a Madras High Court order that struck down BC quota for which communities?",
+      "options": [
+        "Buddhist communities and converts",
+        "Parsi communities and converts",
+        "Jain communities and converts",
+        "Christian communities and converts"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The Tamil Nadu government moved the Supreme Court challenging a Madras High Court Madurai Bench order that struck down 10 entries covering Christian communities and converts in Schedule-I to the Tamil Nadu Government Servants (Conditions of Service) Act of 2016.",
+      "background": "Reservation policies and religious categorization for backward classes remain subjects of significant legal scrutiny and constitutional debate in India.",
+      "examRelevance": "Tamil Nadu moved Supreme Court against Madras HC striking down BC quota for Christian communities and converts.",
+      "tags": [
+        "Tamil Nadu",
+        "Supreme Court",
+        "Reservation",
+        "Polity & Governance"
+      ],
+      "source": {
+        "title": "Tamil Nadu moves Supreme Court against Madras HC order scrapping BC quota for Christian communities, converts",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-moves-supreme-court-against-madras-hc-order-scrapping-bc-quota-for-christian-communities-converts/article71871883.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q21",
+      "question": "How many names were added to the Uttar Pradesh voter list during the claims and objections period under Special Summary Revision 2027, according to the Chief Electoral Officer?",
+      "options": [
+        "At least 2.05 crore names",
+        "At least 1.12 crore names",
+        "At least 75 lakh names",
+        "At least 1.50 crore names"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "According to the Uttar Pradesh Chief Electoral Officer, at least 1.12 crore names were added to the voter list during the claims and objections period following the publication of the draft electoral roll under Special Summary Revision 2027.",
+      "background": "Special Summary Revisions are conducted annually by the Election Commission of India to ensure clean and updated electoral rolls ahead of upcoming state assembly elections.",
+      "examRelevance": "U.P. voter list addition = At least 1.12 crore names added under Special Summary Revision 2027.",
+      "tags": [
+        "Uttar Pradesh",
+        "Voter List",
+        "ECI",
+        "Polity & Governance"
+      ],
+      "source": {
+        "title": "At least 1.12 crore names added to U.P. voter list during claims and objections period: CEO",
+        "url": "https://www.thehindu.com/news/national/uttar-pradesh/at-least-112-crore-names-added-to-up-voter-list-during-claims-and-objections-period-ceo/article71871612.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q22",
+      "question": "Bird flu was confirmed in Kozhikode district after samples were tested, with officials implementing containment steps aligned with which national framework?",
+      "options": [
+        "National Disaster Management Plan",
+        "National Animal Disease Control Programme",
+        "National Action Plan of the Union Government",
+        "National Biosafety Regulatory Framework"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "Following the confirmation of bird flu in Kozhikode, officials initiated containment steps strictly in line with the national action plan of the Union government.",
+      "background": "Coordinated responses across local and central veterinary bodies are mandatory to contain avian influenza and prevent public health risks.",
+      "examRelevance": "Bird flu containment in Kozhikode followed the Union government's national action plan.",
+      "tags": [
+        "Bird Flu",
+        "Kozhikode",
+        "Kerala",
+        "Environment"
+      ],
+      "source": {
+        "title": "Bird flu confirmed in Kozhikode; officials begin containment steps",
+        "url": "https://www.thehindu.com/news/national/kerala/bird-flu-keralam-kozhikode-containment-steps-on-december-30-2026/article71871170.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q23",
+      "question": "Which financial institution recommended buying Jio Platforms shares with a base target price of ₹1,505 in its recent market report?",
+      "options": [
+        "Kotak Institutional Equities",
+        "HDFC Securities",
+        "Axis Capital",
+        "ICICI Securities"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "HDFC Securities recommended buying Jio Platforms shares with a target price of ₹1,505, valuing the stock at 23.75 times its estimated December 2028 earnings per share.",
+      "background": "Jio Platforms is a subsidiary of Reliance Industries, encompassing its digital services and telecom operations under Reliance Jio.",
+      "examRelevance": "HDFC Securities target price for Jio Platforms = ₹1,505.",
+      "tags": [
+        "Jio Platforms",
+        "HDFC Securities",
+        "Economy & Business",
+        "Stocks"
+      ],
+      "source": {
+        "title": "Jio Platforms shares fall 3% in one month; HDFC Securities sees up to 18% upside in bull case. Check buying strategy",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/jio_platforms-shares-fall-3-in-one-month-hdfc-securities-sees-up-to-18-upside-in-bull-case-check-buying-strategy/articleshow/137160454.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q24",
+      "question": "According to a House panel report, India continues to lack domestic manufacturing capacity in which key solar input?",
+      "options": [
+        "Silver paste",
+        "Polysilicon",
+        "Cadmium telluride",
+        "Copper ribbon"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "A parliamentary panel flagged India’s absent capacity in key solar inputs, noting that the absence of domestic manufacturing capacity in polysilicon, along with limited capacity in ingots and wafers, remains unaddressed.",
+      "background": "Building domestic upstream solar manufacturing capacity is vital for India's clean energy self-reliance and reducing import dependencies.",
+      "examRelevance": "House panel flagged India's absent domestic manufacturing capacity in polysilicon.",
+      "tags": [
+        "Solar Energy",
+        "Polysilicon",
+        "Economy & Business",
+        "Manufacturing"
+      ],
+      "source": {
+        "title": "House panel flags India’s ‘absent’ capacity in key solar inputs, calls for new scheme",
+        "url": "https://www.thehindu.com/news/national/the-specific-concern-regarding-the-absence-of-domestic-manufacturing-capacity-in-polysilicon-and-the-limited-capacity-in-ingots-and-wafers-remains-unaddressed-the-panel-stated/article71871727.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q25",
+      "question": "Which state's assembly recently adopted a resolution against the Centre's delimitation legislation, expressing concern over potential inter-state inequalities?",
+      "options": [
+        "Andhra Pradesh",
+        "Kerala",
+        "Telangana",
+        "Tamil Nadu"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Telangana Assembly adopted a resolution opposing the Centre's delimitation legislation, with Chief Minister A. Revanth Reddy expressing concern that the exercise would lead to political inequalities among States.",
+      "background": "Delimitation based on population censuses has been a contentious subject among southern states due to their successful implementation of population control measures.",
+      "examRelevance": "Telangana Assembly adopted resolution against Centre's delimitation legislation.",
+      "tags": [
+        "Telangana",
+        "Delimitation",
+        "Assembly",
+        "Polity & Governance"
+      ],
+      "source": {
+        "title": "Telangana opposes delimitation by the Centre as CM moves resolution seeking its roll back",
+        "url": "https://www.thehindu.com/news/national/telangana/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation/article71871452.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q26",
+      "question": "According to an RTI reply from the Public (Special A) Dept, who were appointed as Tamil Nadu Chief Minister’s Special Advisers on May 21?",
+      "options": [
+        "Jhon Arockiasamy and Vishnu Reddy",
+        "Senthil Balaji and K. Annamalai",
+        "D. Pandiarajan and Ma. Subramanian",
+        "T.R.B. Rajaa and PTR Palanivel Thiagarajan"
+      ],
+      "answerIndex": 0,
+      "category": "Appointments",
+      "explanation": "An RTI reply revealed that Jhon Arockiasamy and Vishnu Reddy were appointed as Tamil Nadu Chief Minister’s Special Advisers on May 21 under the Vijay-led government.",
+      "background": "Special advisers assist state chief executives on strategic governance, policy formulation, and administrative coordination.",
+      "examRelevance": "Jhon Arockiasamy and Vishnu Reddy = Special Advisers to Tamil Nadu CM.",
+      "tags": [
+        "Tamil Nadu",
+        "Appointments",
+        "RTI",
+        "Polity & Governance"
+      ],
+      "source": {
+        "title": "RTI reply reveals appointment of Jhon Arockiasamy, Vishnu Reddy as Tamil Nadu CM’s Special Advisers",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/rti-reply-reveals-appointment-of-jhon-arockiasamy-vishnu-reddy-as-tamil-nadu-cms-special-advisers/article71871465.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q27",
+      "question": "Which country's naval patrol arrested 10 Nagapattinam fishermen for allegedly crossing the international maritime boundary line to fish east of Kodiyakarai?",
+      "options": [
+        "Maldives",
+        "Myanmar",
+        "Sri Lanka",
+        "Bangladesh"
+      ],
+      "answerIndex": 2,
+      "category": "International",
+      "explanation": "The Sri Lankan Navy arrested 10 Nagapattinam fishermen after intercepting their boat east of Kodiyakarai for allegedly crossing the maritime boundary to fish.",
+      "background": "Fishermen detentions along the Palk Strait boundary remain a recurring humanitarian and diplomatic issue between India and Sri Lanka.",
+      "examRelevance": "Sri Lankan Navy arrested 10 Nagapattinam fishermen near Kodiyakarai.",
+      "tags": [
+        "Sri Lanka",
+        "Fishermen",
+        "Nagapattinam",
+        "International"
+      ],
+      "source": {
+        "title": "Sri Lankan Navy arrests 10 Nagapattinam fishermen",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/sri-lankan-navy-arrests-10-nagapattinam-fishermen/article71871580.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q28",
+      "question": "The Kerala government decided to revoke the appointment regularisation of T.V. Prashanth, who had previously accused which official of bribery?",
+      "options": [
+        "P. Bala Kiran",
+        "Naveen Babu",
+        "V. R. K. Babu",
+        "A. Shainamol"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The Kerala government moved to revoke the appointment regularisation of T.V. Prashanth, who had accused Kannur Additional District Magistrate (ADM) Naveen Babu of bribery, citing that his inclusion was a technical error.",
+      "background": "The controversy surrounding allegations against administrative officials has been a significant political topic in Kerala's governance circles.",
+      "examRelevance": "T.V. Prashanth (who accused Kannur ADM Naveen Babu of bribery) faced revocation of appointment regularisation.",
+      "tags": [
+        "Kerala",
+        "Naveen Babu",
+        "T.V. Prashanth",
+        "Polity & Governance"
+      ],
+      "source": {
+        "title": "Keralam govt to revoke appointment regularisation of T.V. Prashanth who accused Kannur ADM Naveen Babu of bribery",
+        "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-to-withdraw-appointment-of-tv-prashanth-who-accused-kannur-adm-naveen-babu-of-bribery/article71871726.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q29",
+      "question": "Mohamed Ikram Abdul Latheef, who was held at Chennai airport for six hours after being denied entry to India, served as the Under Secretary for Strategic Communications for which country's President's Office?",
+      "options": [
+        "Sri Lanka",
+        "Maldives",
+        "Mauritius",
+        "Seychelles"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Mohamed Ikram Abdul Latheef, the Under Secretary for Strategic Communications at the Maldivian President's Office, was held at Chennai airport for six hours after being denied entry to India due to arriving on the incorrect visa type.",
+      "background": "Visa documentation compliance is mandatory for foreign government officials visiting India, even during diplomatic engagements.",
+      "examRelevance": "Mohamed Ikram Abdul Latheef = Maldivian presidential aide held at Chennai airport over visa issue.",
+      "tags": [
+        "Maldives",
+        "Chennai Airport",
+        "International",
+        "Visas"
+      ],
+      "source": {
+        "title": "Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours",
+        "url": "https://www.thehindu.com/news/national/maldivian-presidential-aide-says-denied-entry-to-india-held-at-chennai-airport-for-six-hours/article71870221.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-30-q30",
+      "question": "Which tech giant disclosed that a hacker had accessed code from two of its AI models, though it did not confirm if underlying model weights were copied?",
+      "options": [
+        "Google",
+        "Microsoft",
+        "OpenAI",
+        "Meta"
+      ],
+      "answerIndex": 0,
+      "category": "Science & Tech",
+      "explanation": "Google reported that a hacker had accessed code from two of its AI models, while noting that it did not address whether the underlying model weights were copied.",
+      "background": "Security breaches involving advanced artificial intelligence model repositories highlight growing cybersecurity risks for tech conglomerates.",
+      "examRelevance": "Google reported hacker access to code from two of its AI models.",
+      "tags": [
+        "Google",
+        "Artificial Intelligence",
+        "Cybersecurity",
+        "Science & Tech"
+      ],
+      "source": {
+        "title": "Google says hacker accessed code from two AI models",
+        "url": "https://www.thehindu.com/sci-tech/technology/google-says-hacker-accessed-code-from-two-ai-models/article71871462.ece"
+      }
+    }
+  ]
+}
