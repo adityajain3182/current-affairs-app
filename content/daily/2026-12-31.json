@@ -1,0 +1,734 @@
+{
+  "id": "daily-2026-12-31",
+  "type": "daily",
+  "date": "2026-12-31",
+  "title": "Current Affairs — 31 Dec 2026",
+  "questionCount": 29,
+  "questions": [
+    {
+      "id": "daily-2026-12-31-q1",
+      "question": "Who has been appointed as the chairperson of the newly constituted Fifth Delimitation Commission?",
+      "options": [
+        "Justice Satish Chandra Sharma",
+        "Justice Abhay S. Oka",
+        "Justice Sanjiv Khanna",
+        "Justice D.Y. Chandrachud"
+      ],
+      "answerIndex": 0,
+      "category": "Appointments",
+      "explanation": "Retired Supreme Court judge Justice Satish Chandra Sharma has been appointed as the chairperson of the Fifth Delimitation Commission, which includes Chief Election Commissioner Gyanesh Kumar as an ex-officio member. The government constituted the panel to redraw Lok Sabha and Assembly constituencies following Parliament's approval of the legislation for a 33% women's quota.",
+      "background": "The Delimitation Commission is tasked with readjusting the division of each State into territorial constituencies for the Lok Sabha and State Legislative Assemblies based on census data, operating as a statutory body under a judicial chairperson.",
+      "examRelevance": "Justice Satish Chandra Sharma = Chairperson, Fifth Delimitation Commission",
+      "tags": [
+        "Satish Chandra Sharma",
+        "Delimitation Commission",
+        "Appointments",
+        "Supreme Court"
+      ],
+      "source": {
+        "title": "Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission",
+        "url": "https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q2",
+      "question": "Which Indian state recorded the highest number of tiger deaths in the year 2026 at 65, according to National Tiger Conservation Authority (NTCA) data?",
+      "options": [
+        "Uttarakhand",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Karnataka"
+      ],
+      "answerIndex": 1,
+      "category": "Environment",
+      "explanation": "Madhya Pradesh recorded the highest number of tiger deaths in 2026 with 65 fatalities, followed by Maharashtra and Tamil Nadu. Overall tiger mortality across the country in 2026 was lower compared to the 174 deaths recorded in 2025.",
+      "background": "The National Tiger Conservation Authority (NTCA) monitors tiger conservation, population figures, and mortality rates across India's network of tiger reserves under Project Tiger.",
+      "examRelevance": "Madhya Pradesh recorded the highest tiger deaths (65) in India in 2026",
+      "tags": [
+        "Madhya Pradesh",
+        "Tiger Deaths",
+        "NTCA",
+        "Environment"
+      ],
+      "source": {
+        "title": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
+        "url": "https://www.thehindu.com/news/national//article71875600.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q3",
+      "question": "António Guterres recently wrapped up his 10-year tenure holding which international leadership position?",
+      "options": [
+        "President of the World Bank",
+        "Director-General of the World Health Organization",
+        "Secretary-General of the Commonwealth",
+        "Secretary-General of the United Nations"
+      ],
+      "answerIndex": 3,
+      "category": "International",
+      "explanation": "António Guterres wrapped up his 10-year tenure as the Secretary-General of the United Nations, having served in the role since January 2017. His tenure at the helm contended with unprecedented global upheaval including wars, pandemics, and climate catastrophes.",
+      "background": "The UN Secretary-General acts as the chief administrative officer of the organization, appointed by the General Assembly upon the recommendation of the Security Council.",
+      "examRelevance": "António Guterres concluded his 10-year term as UN Secretary-General in January 2027",
+      "tags": [
+        "António Guterres",
+        "United Nations",
+        "International",
+        "Appointments"
+      ],
+      "source": {
+        "title": "António Guterres wraps up his 10-year tenure as UN Secretary-General",
+        "url": "https://www.thehindu.com/news/international/antonio-guterres-wraps-up-his-10-year-tenure-as-un-secretary-general/article71875457.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q4",
+      "question": "Which company's 5-MW wind turbine recently received approval from the Ministry of New and Renewable Energy (MNRE)?",
+      "options": [
+        "Suzlon Energy",
+        "Tata Power Renewable",
+        "ReNew Power",
+        "Adani Wind"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Adani Wind's 5-MW wind turbine received official approval from the Ministry of New and Renewable Energy (MNRE), alongside bagging substantial orders worth 1,000 MW.",
+      "background": "MNRE certification is mandatory for high-capacity wind turbine generators deployed under national renewable energy expansion programs and grid-connected wind power projects.",
+      "examRelevance": "Adani Wind's 5-MW wind turbine received MNRE nod",
+      "tags": [
+        "Adani Wind",
+        "MNRE",
+        "Renewable Energy",
+        "Economy & Business"
+      ],
+      "source": {
+        "title": "Adani Wind's 5-MW turbine gets MNRE nod",
+        "url": "https://economictimes.indiatimes.com/industry/renewables/adani-winds-5-mw-turbine-gets-mnre-nod-bags-1000-mw-orders/articleshow/137191846.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q5",
+      "question": "What is the name of the new framework proposed by NITI Aayog member Gobardhan Das to boost 'Make in India' and indigenous technology development?",
+      "options": [
+        "TEJAS",
+        "BHARAT",
+        "VIKSIT",
+        "SHIVAM"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "NITI Aayog member Gobardhan Das proposed a new framework called 'SHIVAM' (Solutions for High-impact Innovation, Ventures, AI and Manufacturing) aimed at bringing policymakers, scientists, and industry together to develop indigenous technologies.",
+      "background": "The framework supports the broader national vision of Viksit Bharat@2047 by moving beyond incremental industrial growth toward strategic technological self-reliance.",
+      "examRelevance": "SHIVAM framework = Solutions for High-impact Innovation, Ventures, AI and Manufacturing (proposed by NITI Aayog)",
+      "tags": [
+        "SHIVAM",
+        "NITI Aayog",
+        "Make in India",
+        "Technology"
+      ],
+      "source": {
+        "title": "NITI Aayog member calls for tech self-reliance",
+        "url": "https://economictimes.indiatimes.com/news/india/niti-aayogs-gobardhan-das-proposes-shivam-framework-to-boost-make-in-india-and-indigenous-technology-development/articleshow/137189619.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q6",
+      "question": "K. Thomas Oommen, who passed away recently, was widely known as a veteran figure in which field?",
+      "options": [
+        "Agricultural research and development",
+        "Classical Carnatic music",
+        "Journalism and education",
+        "Supreme Court jurisprudence"
+      ],
+      "answerIndex": 2,
+      "category": "Obituaries",
+      "explanation": "K. Thomas Oommen (fondly known as KTO) was a veteran journalist and educator who served as Dean of the Asian College of Journalism and Dean of the Indian Institute of Mass Communication (IIMC), mentoring generations of students.",
+      "background": "Institutional educators in media studies shape the standards of Indian journalism through premier public and private training academies.",
+      "examRelevance": "K. Thomas Oommen = Veteran journalist, former Dean of ACJ and IIMC",
+      "tags": [
+        "K. Thomas Oommen",
+        "Obituaries",
+        "Journalism",
+        "Education"
+      ],
+      "source": {
+        "title": "K. Thomas Oommen, veteran journalist and educator, dies",
+        "url": "https://www.thehindu.com/news/national/kerala/k-thomas-oommen-veteran-journalist-and-educator-dies/article71871781.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q7",
+      "question": "Which technology company recently reported a data breach, confirming that while app data was accessed, customer passwords remained unexposed?",
+      "options": [
+        "Wipro",
+        "Zoho",
+        "Infosys",
+        "Freshworks"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "Zoho reported a data breach, stating in its notification that customer passwords were not exposed and data stored in applications remained unaffected.",
+      "background": "Enterprise software providers routinely issue public disclosures and security updates following unauthorized access incidents to ensure user transparency.",
+      "examRelevance": "Zoho reported a data breach without exposure of customer passwords",
+      "tags": [
+        "Zoho",
+        "Data Breach",
+        "Cybersecurity",
+        "Science & Tech"
+      ],
+      "source": {
+        "title": "Zoho reports data breach, says customer passwords not exposed",
+        "url": "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q8",
+      "question": "Tejas Networks signed an agreement with an international customer to supply 4G base station telecom equipment over how many financial years starting from FY28?",
+      "options": [
+        "Two financial years",
+        "Five financial years",
+        "Four financial years",
+        "Three financial years"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Tejas Networks shares surged after it signed an agreement with an international customer for the supply of 4G base station telecom equipment, software, and associated services over three financial years commencing from FY28.",
+      "background": "Tejas Networks specializes in optical and wireless networking products, providing telecom infrastructure solutions to domestic and international telecommunications service providers.",
+      "examRelevance": "Tejas Networks 4G equipment supply deal = Spread over 3 financial years starting FY28",
+      "tags": [
+        "Tejas Networks",
+        "Telecom",
+        "Economy & Business",
+        "4G"
+      ],
+      "source": {
+        "title": "Tejas Networks shares surge 6% after signing 4G telecom equipment supply deal with international customer",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/tejas-networks-shares-surge-6-after-signing-4g-telecom-equipment-supply-deal-with-international-customer/articleshow/137190978.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q9",
+      "question": "Which Indian state's disaster management authority issued a heat alert warning that temperatures would remain 2-3 degrees Celsius above normal?",
+      "options": [
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Kerala",
+        "Karnataka"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "The Kerala State Disaster Management Authority issued a public heat alert cautioning that temperatures in isolated parts of the state would remain 2-3 degrees Celsius above normal.",
+      "background": "Disaster management authorities issue localized weather advisories during unseasonal thermal spikes to mitigate health risks like heat strokes among vulnerable populations.",
+      "examRelevance": "Kerala Disaster Management Authority issued heat alert for temperatures 2-3°C above normal",
+      "tags": [
+        "Kerala",
+        "Heat Alert",
+        "Disaster Management",
+        "Environment"
+      ],
+      "source": {
+        "title": "Heat alert: Keralam disaster management authority cautions public as temperatures set to rise",
+        "url": "https://www.thehindu.com/news/national/kerala/heat-alert-keralam-disaster-management-authority-cautions-public-as-temperatures-set-to-rise/article71875807.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q10",
+      "question": "What is the newly announced name for the Kerala Legislative International Book Festival (KLIBF)?",
+      "options": [
+        "Akshara Utsav",
+        "LitKerala Fest",
+        "Sahitya Mela",
+        "LiL Fest"
+      ],
+      "answerIndex": 3,
+      "category": "Art & Culture",
+      "explanation": "The Kerala Legislative International Book Festival (KLIBF) has been renamed 'LiL Fest 2027', scheduled to be held from January 7 to January 13 featuring 2.5 crore books and AI-recreated Chief Ministers.",
+      "background": "Legislative literary festivals promote reading habits, intellectual discourse, and public engagement with legislative libraries and democratic heritage.",
+      "examRelevance": "KLIBF renamed to LiL Fest 2027 (Legislative literary festival in Kerala)",
+      "tags": [
+        "LiL Fest",
+        "Kerala",
+        "Books",
+        "Art & Culture"
+      ],
+      "source": {
+        "title": "2.5 crore books, AI-recreated Chief Ministers to feature in Keralam Assembly literary fest",
+        "url": "https://www.thehindu.com/news/national/kerala/25-crore-books-ai-recreated-chief-ministers-to-feature-in-keralam-assembly-literary-fest/article71875706.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q11",
+      "question": "Reflective thermoplastic road markings were installed on NH-45 in Dindigul district specifically to protect which endangered native wildlife species?",
+      "options": [
+        "Indian pangolins",
+        "Nilgiri tahrs",
+        "Lion-tailed macaques",
+        "Slender lorises"
+      ],
+      "answerIndex": 3,
+      "category": "Environment",
+      "explanation": "Reflective thermoplastic road markings were installed on NH-45 in Dindigul to protect slender lorises by reducing vehicle speeds and preventing roadkill, drawing inspiration from similar wildlife interventions in Madhya Pradesh.",
+      "background": "Wildlife-sensitive road interventions are increasingly adopted across Indian national highways intersecting critical ecological corridors to reduce animal mortalities.",
+      "examRelevance": "Reflective thermoplastic road markings installed on NH-45 (Dindigul) to protect slender lorises",
+      "tags": [
+        "Slender Lorises",
+        "Dindigul",
+        "National Highways",
+        "Environment"
+      ],
+      "source": {
+        "title": "Reflective thermoplastic road markings installed on NH-45 to protect slender lorises in Dindigul",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/reflective-thermoplastic-road-markings-installed-on-nh-45-to-protect-slender-lorises-in-dindigul/article71868996.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q12",
+      "question": "Which state's Food and Drug Administration (FDA) recently suspended the licences of 39 food establishments, including outlets of Burger King, Zepto, and Blinkit in Mumbai?",
+      "options": [
+        "Maharashtra",
+        "Tamil Nadu",
+        "Karnataka",
+        "Gujarat"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The Maharashtra FDA suspended the licences of 39 food establishments in Mumbai—including Burger King, Zepto, and Blinkit outlets—following 115 state-wide inspections and crackdowns on prohibited food products.",
+      "background": "State FDA enforcement agencies conduct surprise inspections to ensure compliance with food safety and standards regulations, penalizing defaulting quick-commerce platforms and restaurants.",
+      "examRelevance": "Maharashtra FDA suspended licences of 39 food establishments in Mumbai",
+      "tags": [
+        "Maharashtra FDA",
+        "Food Safety",
+        "Mumbai",
+        "Governance"
+      ],
+      "source": {
+        "title": "Maharashtra FDA suspends licences of 39 food establishments; Burger King, Zepto, Blinkit outlets among those facing action in Mumbai",
+        "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-fda-suspends-licences-of-39-food-establishments-burger-king-zepto-blinkit-outlets-among-those-facing-action-in-mumbai/article71875560.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q13",
+      "question": "How many police personnel were deployed by the Tamil Nadu government for security and safety arrangements during the New Year celebrations across the state?",
+      "options": [
+        "35,000 personnel",
+        "70,000 personnel",
+        "50,000 personnel",
+        "1,00,000 personnel"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "A total of 70,000 police personnel were deployed across Tamil Nadu for New Year security, backed by 2,733 vehicle check points established to curb drunken driving, overspeeding, and illegal racing.",
+      "background": "Large-scale festive policing deployments involve strategic coordination, highway monitoring, and urban checkpoint enforcement to maintain public safety.",
+      "examRelevance": "Tamil Nadu deployed 70,000 police personnel for New Year security",
+      "tags": [
+        "Tamil Nadu Police",
+        "New Year",
+        "Security",
+        "Governance"
+      ],
+      "source": {
+        "title": "New Year celebrations in Tamil Nadu: 70,000 police personnel deployed for security across State",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/new-year-2027-celebrations-in-tamil-nadu-70000-police-personnel-deployed-for-security-across-state/article71875356.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q14",
+      "question": "The Lohit Forest Division issued a public safety advisory warning residents about a roaming tiger in which state?",
+      "options": [
+        "Assam",
+        "West Bengal",
+        "Uttarakhand",
+        "Arunachal Pradesh"
+      ],
+      "answerIndex": 3,
+      "category": "Environment",
+      "explanation": "The Lohit Forest Division issued a public safety advisory urging residents of Tezu town and adjoining villages in Arunachal Pradesh to remain vigilant due to a roaming tiger in the area.",
+      "background": "Forest divisions issue safety advisories when large carnivores move close to human habitations, ensuring precautionary measures to avoid human-wildlife conflict.",
+      "examRelevance": "Lohit Forest Division issued tiger advisory in Tezu town, Arunachal Pradesh",
+      "tags": [
+        "Arunachal Pradesh",
+        "Tiger",
+        "Lohit Forest Division",
+        "Environment"
+      ],
+      "source": {
+        "title": "Beware of roaming tiger, Arunachal town warned",
+        "url": "https://www.thehindu.com/news/national/arunachal-pradesh/beware-of-roaming-tiger-arunachal-town-warned/article71865064.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q15",
+      "question": "Which district police in Andhra Pradesh reported a 12% fall in overall crime and a 38% rise in murders for the year 2026?",
+      "options": [
+        "Kurnool district",
+        "Guntur district",
+        "Visakhapatnam district",
+        "Chittoor district"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "According to SP Vikrant Patil, crime fell by 12% in Kurnool district in 2026, though murders rose by nearly 38% and cybercrime cases increased while crimes against women and road accidents decreased.",
+      "background": "Annual district crime reviews provide empirical data on law enforcement performance, shifting criminal patterns, and regional security challenges.",
+      "examRelevance": "Kurnool district reported a 12% fall in overall crime and 38% rise in murders in 2026",
+      "tags": [
+        "Kurnool",
+        "Crime Statistics",
+        "Andhra Pradesh",
+        "Police"
+      ],
+      "source": {
+        "title": "Crime falls 12% in Kurnool district in 2026; murders rise by nearly 38%",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/crime-falls-12%EF%BB%BF-in-kurnool-district-in-2026-murders-rise-by-nearly-38/article71875666.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q16",
+      "question": "What relief measure was announced for farmers in drought-hit districts of Tamil Nadu, providing a moratorium on agricultural loan repayments?",
+      "options": [
+        "18-month moratorium",
+        "24-month moratorium",
+        "6-month moratorium",
+        "12-month moratorium"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "Under the Tamil Nadu drought relief package, farmers will receive a 12-month moratorium on agricultural loan repayments, with loan extension periods ranging from three to five years depending on district severity.",
+      "background": "State drought packages offer financial relief, loan restructuring, and administrative moratoriums to agrarian communities facing crop failure due to moisture stress.",
+      "examRelevance": "Tamil Nadu drought relief package offers 12-month moratorium on agricultural loans",
+      "tags": [
+        "Tamil Nadu",
+        "Drought Relief",
+        "Agriculture",
+        "Schemes"
+      ],
+      "source": {
+        "title": "Tamil Nadu drought relief package: Farmers to get 12-month moratorium on agricultural loan repayment",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-drought-relief-package-farmers-to-get-12-month-moratorium-on-agricultural-loan-repayment/article71875420.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q17",
+      "question": "How many Indian fishermen from Rameswaram were arrested by the Sri Lankan Navy near the Neduntheevu islet?",
+      "options": [
+        "12 fishermen",
+        "24 fishermen",
+        "16 fishermen",
+        "8 fishermen"
+      ],
+      "answerIndex": 2,
+      "category": "International",
+      "explanation": "Sixteen Indian fishermen hailing from Rameswaram were arrested by the Sri Lankan Navy while fishing near Neduntheevu islet and were taken to the Kankesanthurai Naval Port along with their two vessels.",
+      "background": "Palk Strait fishing disputes involve frequent apprehensions of Indian fishermen by the Sri Lankan Navy over maritime boundary transgressions.",
+      "examRelevance": "16 Rameswaram fishermen arrested by Sri Lankan Navy near Neduntheevu",
+      "tags": [
+        "Fishermen",
+        "Sri Lankan Navy",
+        "Rameswaram",
+        "International"
+      ],
+      "source": {
+        "title": "16 Indian fishermen from Rameswaram arrested by Sri Lankan Navy",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/16-indian-fishermen-from-rameswaram-arrested-by-sri-lankan-navy/article71875315.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q18",
+      "question": "How many 'clean air' days did Delhi government data claim for the year 2026 (as of late December)?",
+      "options": [
+        "226 days",
+        "185 days",
+        "250 days",
+        "205 days"
+      ],
+      "answerIndex": 0,
+      "category": "Environment",
+      "explanation": "According to Delhi government data shared by Environment Minister Manjinder Singh Sirsa, the number of days with 'good' to 'moderate' air quality reached 226 in 2026, marking the second-best air quality spell in 10 years after 2020.",
+      "background": "Air quality tracking in the National Capital Region evaluates seasonal AQI trends to assess the impact of anti-pollution measures and meteorological conditions.",
+      "examRelevance": "Delhi recorded 226 clean air ('good' to 'moderate') days in 2026",
+      "tags": [
+        "Delhi",
+        "Air Quality",
+        "Environment",
+        "Pollution"
+      ],
+      "source": {
+        "title": "Delhi govt. claims 226 ‘clean air’ days; only one ‘good’ air day in 2026: data",
+        "url": "https://www.thehindu.com/news/cities/Delhi/delhi-govt-claims-226-clean-air-days-only-one-good-air-day-in-2026-data/article71873648.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q19",
+      "question": "Police seized how many electric detonators during an investigation into a coal mine blast case in Meghalaya?",
+      "options": [
+        "25,000 detonators",
+        "2,000 detonators",
+        "5,000 detonators",
+        "10,000 detonators"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Following a coal mine blast in Meghalaya, police arrested the fifth accused and seized 10,000 electric detonators while investigating illegal mining links.",
+      "background": "Illegal rat-hole coal mining in Meghalaya has been subjected to strict National Green Tribunal (NGT) bans and rigorous policing due to severe environmental and safety hazards.",
+      "examRelevance": "10,000 electric detonators seized in Meghalaya coal mine blast probe",
+      "tags": [
+        "Meghalaya",
+        "Coal Mine",
+        "Detonators",
+        "Police"
+      ],
+      "source": {
+        "title": "Meghalaya coal mine blast: Fifth accused arrested, 10,000 detonators seized",
+        "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-coal-mine-blast-fifth-accused-arrested-10000-detonators-seized/article71875479.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q20",
+      "question": "Which security agency coordinated rescue operations, saving 195 civilians in avalanche-hit regions of Kashmir and Ladakh?",
+      "options": [
+        "Central Reserve Police Force (CRPF)",
+        "Indo-Tibetan Border Police (ITBP)",
+        "Border Security Force (BSF)",
+        "Indian Air Force (IAF)"
+      ],
+      "answerIndex": 3,
+      "category": "Defence",
+      "explanation": "Indian Air Force (IAF) choppers and task forces deployed in Kargil successfully rescued 195 civilians in avalanche-hit areas of Jammu & Kashmir and Ladakh in coordination with the NDRF and local administration.",
+      "background": "Military aviation assets play a critical role in high-altitude disaster response, search-and-rescue missions, and relief provisioning in remote Himalayan regions during extreme weather.",
+      "examRelevance": "IAF helicopters rescued 195 civilians in avalanche-hit Kashmir and Ladakh",
+      "tags": [
+        "IAF",
+        "Avalanche",
+        "Kashmir",
+        "Defence"
+      ],
+      "source": {
+        "title": "IAF choppers rescue 195 civilians in avalanche-hit Kashmir, Ladakh",
+        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/iaf-choppers-rescue-civilians-in-avalanche-hit-kashmir-ladakh/article71875435.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q21",
+      "question": "In which district did a massive avalanche strike G.G. Sheikh village, leading to rescue operations for dozens feared buried?",
+      "options": [
+        "Anantnag district",
+        "Bandipora district",
+        "Baramulla district",
+        "Kupwara district"
+      ],
+      "answerIndex": 1,
+      "category": "Environment",
+      "explanation": "A massive avalanche struck G.G. Sheikh village in the Gurez area of Bandipora district in Jammu and Kashmir, burying several houses and prompting immediate multi-agency rescue operations.",
+      "background": "The Gurez sector in Bandipora is prone to heavy winter snowfalls and avalanches, requiring constant weather monitoring and disaster preparedness by security forces.",
+      "examRelevance": "Massive avalanche struck Gurez area in Bandipora district, J&K",
+      "tags": [
+        "Bandipora",
+        "Gurez",
+        "Avalanche",
+        "Jammu and Kashmir"
+      ],
+      "source": {
+        "title": "Jammu and Kashmir avalanche LIVE: Dozens feared buried as massive avalanche strikes Gurez area of Bandipora district",
+        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q22",
+      "question": "Which specialized enforcement agencies modelled on HYDRAA were highlighted in civic administrative reviews of Hyderabad in 2026?",
+      "options": [
+        "HYD FORCE, SHIELD, RUSH",
+        "METRO VIGIL,HAWK, URBAN-PRO",
+        "TG SAFE, EAGLE, H-FAST",
+        "CYBER GRID, TASK, ZONE-ONE"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "In 2026, Hyderabad witnessed vigorous civic enforcement through newly created specialized enforcement agencies modelled on HYDRAA, namely TG SAFE, EAGLE, and H-FAST.",
+      "background": "Urban local governance in major Indian metropolitan regions increasingly utilizes specialized task forces for land protection, disaster response, and municipal code enforcement.",
+      "examRelevance": "TG SAFE, EAGLE, H-FAST = Specialized civic enforcement agencies in Hyderabad modelled on HYDRAA",
+      "tags": [
+        "Hyderabad",
+        "HYDRAA",
+        "TG SAFE",
+        "Governance"
+      ],
+      "source": {
+        "title": "2026, a year of supersized Hyderabad and super-bureaucrats",
+        "url": "https://www.thehindu.com/news/cities/Hyderabad/year-ender-2026-a-year-of-supersized-hyderabad-and-super-bureaucrats/article71875466.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q23",
+      "question": "Delhi Police solved more than 3,000 cybercrime cases and returned ₹73.43 crore to victims under how many editions of Operation CyHawk?",
+      "options": [
+        "Three editions",
+        "Five editions",
+        "Two editions",
+        "Four editions"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "Delhi Police conducted four editions of Operation CyHawk, leading to 2,741 arrests, solving over 3,000 cybercrime cases dominated by investment scams and UPI frauds, and recovering ₹73.43 crore for victims.",
+      "background": "Targeted police operations against digital financial fraud focus on dismantling syndicates involved in investment scams, fake trading apps, and account takeovers.",
+      "examRelevance": "Operation CyHawk (Delhi Police) completed 4 editions resulting in 2,741 arrests",
+      "tags": [
+        "Delhi Police",
+        "Operation CyHawk",
+        "Cybercrime",
+        "Governance"
+      ],
+      "source": {
+        "title": "Investment scams and UPI frauds dominate Delhi cybercrime crackdown; arrests rise 72% in 2026",
+        "url": "https://www.thehindu.com/news/cities/Delhi/investment-scams-account-takeovers-upi-frauds-dominate-delhi-cybercrime-crackdown-arrests-rise-72-in-2026/article71872972.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q24",
+      "question": "Which prominent company's CEO recently issued an apology after a leaked video showed him describing the firm's highest-spending customers as being 'milked like cows'?",
+      "options": [
+        "Hermès",
+        "Kering (Gucci)",
+        "LVMH (Louis Vuitton)",
+        "Chanel"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "The CEO of Kering, the French parent company of Gucci, apologised after a leaked video showed executive descriptions of top luxury consumers who spend up to 100,000 euros annually as 'crazy people' and being 'milked like cows'.",
+      "background": "Public relations crises in multinational luxury conglomerates often stem from leaked internal executive commentary regarding high-end consumer bases.",
+      "examRelevance": "Kering CEO apologised for remarks regarding Gucci's top spenders",
+      "tags": [
+        "Kering",
+        "Gucci",
+        "Luxury Goods",
+        "International"
+      ],
+      "source": {
+        "title": "Kering CEO apologises for saying Gucci's biggest spenders were milked 'like cows'",
+        "url": "https://www.thehindu.com/news/international/kering-ceo-apologises-for-saying-guccis-biggest-spenders-were-milked-like-cows/article71875380.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q25",
+      "question": "What was the name of the traditional forest path where a Sabarimala pilgrim was fatally attacked by a wild elephant?",
+      "options": [
+        "Chalakkayam-Swami Kovil path",
+        "Pampa-Neelimala path",
+        "Sathram-Sannidhanam path",
+        "Erumely-Azhutha path"
+      ],
+      "answerIndex": 2,
+      "category": "Environment",
+      "explanation": "A Sabarimala pilgrim was killed and another injured in a wild elephant attack that occurred along the Sathram-Sannidhanam traditional forest path.",
+      "background": "Pilgrim routes passing through dense forest tracts in Kerala require heightened wildlife monitoring and forest department escorts during peak pilgrimage seasons.",
+      "examRelevance": "Wild elephant attack on Sabarimala pilgrims occurred on Sathram-Sannidhanam forest path",
+      "tags": [
+        "Sabarimala",
+        "Wild Elephant",
+        "Kerala",
+        "Environment"
+      ],
+      "source": {
+        "title": "Sabarimala pilgrim killed in wild elephant attack on forest route",
+        "url": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-killed-in-wild-elephant-attack-on-forest-route/article71875839.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q26",
+      "question": "Kanchi Kamakoti Peetham seer Sri Vijayendra Saraswati recently called for enhanced pilgrim facilities and less plastic during which upcoming major river festival?",
+      "options": [
+        "Godavari Pushkarams",
+        "Kaveri Pushkarams",
+        "Krishna Pushkarams",
+        "Kumbh Mela"
+      ],
+      "answerIndex": 0,
+      "category": "Art & Culture",
+      "explanation": "Kanchi seer Vijayendra Saraswati called for spiritually enriching Godavari Pushkarams, urging authorities to ensure proper drinking water, shade, facilities for the elderly, and reduced plastic usage along the river.",
+      "background": "Pushkarams are major Hindu river festivals celebrated with holy dips and ritual bathing along designated sacred rivers across India based on planetary transits.",
+      "examRelevance": "Kanchi seer Vijayendra Saraswati addressed preparations for Godavari Pushkarams",
+      "tags": [
+        "Vijayendra Saraswati",
+        "Godavari Pushkarams",
+        "Culture",
+        "Andhra Pradesh"
+      ],
+      "source": {
+        "title": "Kanchi seer Vijayendra Saraswati calls for spiritually enriching Godavari Pushkarams",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-seer-vijayendra-saraswati-calls-for-spiritually-enriching-godavari-pushkarams/article71875369.ece"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q27",
+      "question": "What is the name of the mango variety developed by a Kota man that can successfully grow in pots and fruit beyond summer throughout the year?",
+      "options": [
+        "Mallika",
+        "Amrapali",
+        "Dusgari",
+        "Sadabahar"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "A man from Kota developed a unique mango variety named 'Sadabahar' that can grow in pots and flower and fruit beyond summer without requiring a large garden.",
+      "background": "Horticultural innovations focusing on urban container gardening enable home growers to cultivate fruit trees in limited domestic spaces.",
+      "examRelevance": "Sadabahar = Mango variety developed in Kota that grows in pots year-round",
+      "tags": [
+        "Sadabahar",
+        "Mango",
+        "Kota",
+        "Horticulture"
+      ],
+      "source": {
+        "title": "Kota man makes mango that can grow in pots",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/kota-man-makes-mango-that-can-grow-in-pots-throughout-the-year-meet-sadabahar-the-variety-which-needs-no-big-garden-to-flower-fruit-beyond-summer/articleshow/137191237.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q28",
+      "question": "Which prominent stock market entity experienced a steep tumble in its shares due to promoter and investment links with condom maker Cupid and its CMD Aditya Kumar Halwasiya?",
+      "options": [
+        "Tourism Finance Corporation of India (TFCI)",
+        "Rural Electrification Corporation (REC)",
+        "Industrial Finance Corporation of India (IFCI)",
+        "Power Finance Corporation (PFC)"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Shares of Tourism Finance Corporation of India (TFCI), alongside other firms linked to Cupid promoter Aditya Kumar Halwasiya, tumbled by up to 37% following a sharp crash in Cupid's stock price.",
+      "background": "Interconnected promoter shareholdings and directorships can create secondary stock market volatility when flagship companies undergo sudden equity corrections.",
+      "examRelevance": "TFCI shares tumbled due to promoter links with condom maker Cupid (Aditya Kumar Halwasiya)",
+      "tags": [
+        "TFCI",
+        "Cupid",
+        "Stock Market",
+        "Economy & Business"
+      ],
+      "source": {
+        "title": "Cupid crash rattles TFCI, PC Jeweller, V2 Retail and Baazar Style as stocks tumble up to 37% in 2 days. What's the Halwasiya link?",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/cupid-crash-rattles-tfci-pc-jeweller-v2-retail-and-baazar-style-as-stocks-tumble-up-to-37-in-2-days-whats-the-halwasiya-link/articleshow/137189244.cms"
+      }
+    },
+    {
+      "id": "daily-2026-12-31-q29",
+      "question": "Which veteran politician defeated a BJP MP in the elections to the National Jute Board?",
+      "options": [
+        "Sudip Bandyopadhyay",
+        "Saugata Roy",
+        "Kirti Azad",
+        "Abhishek Banerjee"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "Trinamool Congress leader Saugata Roy defeated a BJP MP in the statutory elections to the National Jute Board, which turned into a political slugfest across parliamentary bodies.",
+      "background": "Statutory boards and parliamentary committees often conduct internal elections for member representatives, reflecting broader legislative party dynamics.",
+      "examRelevance": "Saugata Roy won election to the National Jute Board",
+      "tags": [
+        "Saugata Roy",
+        "National Jute Board",
+        "Trinamool Congress",
+        "Polity"
+      ],
+      "source": {
+        "title": "Trinamool’s Saugata Roy defeats BJP MP in National Jute Board election; Kirti-Mahua row continues",
+        "url": "https://www.thehindu.com/news/national/trinamools-saugata-roy-defeats-bjp-mp-in-national-jute-board-election-kirti-mahua-row-continues/article71872947.ece"
+      }
+    }
+  ]
+}
