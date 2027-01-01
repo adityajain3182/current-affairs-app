@@ -1,0 +1,759 @@
+{
+  "id": "daily-2027-01-01",
+  "type": "daily",
+  "date": "2027-01-01",
+  "title": "Current Affairs — 01 Jan 2027",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2027-01-01-q1",
+      "question": "Which Indian city's region is set to receive ₹6.75 crore in job incentives during a Rozgar Mela event benefiting nearly 9,000 first-time employees?",
+      "options": [
+        "Visakhapatnam",
+        "Hyderabad",
+        "Chennai",
+        "Vijayawada"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "The Visakhapatnam region is set to receive ₹6.75 crore in job incentives at a Rozgar Mela event on January 2. Nearly 9,000 first-time employees and over 183 employers will benefit from events organized in Visakhapatnam and Atchutapuram.",
+      "background": "Rozgar Melas are part of the central and state employment generation initiatives aimed at facilitating direct recruitment letters and financial incentives to boost job creation across various regions.",
+      "examRelevance": "Visakhapatnam region received ₹6.75 crore in job incentives at Rozgar Mela on January 2.",
+      "tags": [
+        "Visakhapatnam",
+        "Rozgar Mela",
+        "Job Incentives",
+        "Employment"
+      ],
+      "source": {
+        "title": "Visakhapatnam region to get ₹6.75 crore in job incentives at Rozgar Mela on January 2",
+        "url": "https://www.thehindu.com/news/cities/Visakhapatnam/visakhapatnam-region-to-get-675-crore-in-job-incentives-at-rozgar-mela-on-january-2/article71877005.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q2",
+      "question": "Which automotive manufacturer recorded its highest domestic annual wholesales in three years, touching 48,307 units in 2026?",
+      "options": [
+        "Hyundai India",
+        "Renault India",
+        "Tata Motors",
+        "Kia India"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Renault India's domestic wholesales rose by 26.9% year-on-year to 48,307 units in 2026, marking its highest annual wholesales in three years. The new Duster accounted for 1,965 units or roughly 31% of its December wholesales.",
+      "background": "Automobile manufacturers track yearly wholesales to gauge domestic retail demand recovery and market share growth against evolving segment competition.",
+      "examRelevance": "Renault India 2026 wholesales hit 3-year high at 48,307 units.",
+      "tags": [
+        "Renault India",
+        "Auto Wholesales",
+        "Duster",
+        "Economy"
+      ],
+      "source": {
+        "title": "Renault India’s 2026 wholesales hit 3-yr high",
+        "url": "https://economictimes.indiatimes.com/industry/auto/auto-news/renault-indias-2026-wholesales-hit-three-year-high-rise-26-9-to-48307-units/articleshow/137219442.cms"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q3",
+      "question": "According to official data released for December 2026, what was India's gross GST collection?",
+      "options": [
+        "Over ₹2.16 lakh crore",
+        "Over ₹1.95 lakh crore",
+        "Over ₹1.85 lakh crore",
+        "Over ₹2.40 lakh crore"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Gross Goods and Services Tax (GST) collections grew by 24% to over ₹2.16 lakh crore in December 2026. For the April-December period of FY27, the gross GST mop-up grew 15.8% to over ₹19.10 lakh crore.",
+      "background": "Monthly GST collection figures serve as a critical health indicator for formal economic activity and indirect tax buoyancy in India.",
+      "examRelevance": "December 2026 gross GST collections stood at over ₹2.16 lakh crore.",
+      "tags": [
+        "GST",
+        "Economy",
+        "Revenue",
+        "Tax Collections"
+      ],
+      "source": {
+        "title": "Gross GST collections up 24% to over ₹2.16 lakh crore in December",
+        "url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q4",
+      "question": "Chief Minister Himanta Biswa Sarma announced that which State will implement the Uniform Civil Code (UCC) in 2027 following presidential assent?",
+      "options": [
+        "Madhya Pradesh",
+        "Gujarat",
+        "Assam",
+        "Uttarakhand"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "Assam Chief Minister Himanta Biswa Sarma announced that the State will implement the Uniform Civil Code (UCC) in 2027 after receiving presidential assent for the legislation, making Assam the third State in the country to do so.",
+      "background": "The Uniform Civil Code aims to establish a common set of laws governing personal matters such as marriage, divorce, inheritance, and adoption across all citizens regardless of religion.",
+      "examRelevance": "Assam to implement UCC in 2027 as President gives nod to legislation.",
+      "tags": [
+        "Assam",
+        "Uniform Civil Code",
+        "Himanta Biswa Sarma",
+        "Polity"
+      ],
+      "source": {
+        "title": "Will implement UCC in Assam in 2027 as President gives nod to legislation: Himanta",
+        "url": "https://www.thehindu.com/news/national/assam/will-implement-ucc-in-assam-in-2027-as-president-gives-nod-to-legislation-himanta/article71879466.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q5",
+      "question": "What was the total volume of Unified Payments Interface (UPI) transactions recorded in India in December 2026?",
+      "options": [
+        "₹28.1 lakh crore",
+        "₹35.6 lakh crore",
+        "₹25.9 lakh crore",
+        "₹32.4 lakh crore"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "UPI transactions in India reached a record high of ₹32.4 lakh crore in December 2026. The average daily transaction count stood at 834 million, with an average daily transaction value of ₹1,04,433 crore.",
+      "background": "Managed by the National Payments Corporation of India (NPCI), UPI continues to scale unprecedented volumes, cementing digital payments' dominance in retail transactions.",
+      "examRelevance": "UPI transactions hit a record high of ₹32.4 lakh crore in December 2026.",
+      "tags": [
+        "UPI",
+        "Digital Payments",
+        "NPCI",
+        "Economy"
+      ],
+      "source": {
+        "title": "UPI transactions hit record high of ₹32.4 lakh crore in December",
+        "url": "https://www.thehindu.com/business/upi-transactions-hit-record-high-of-324-lakh-crore-in-december/article71879279.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q6",
+      "question": "Which state recorded the highest number of tiger deaths in India in 2026 with 65 fatalities, according to the NTCA?",
+      "options": [
+        "Madhya Pradesh",
+        "Karnataka",
+        "Maharashtra",
+        "Uttarakhand"
+      ],
+      "answerIndex": 0,
+      "category": "Environment",
+      "explanation": "Madhya Pradesh recorded the highest number of tiger deaths in 2026 at 65, followed by Maharashtra and Tamil Nadu, according to the National Tiger Conservation Authority (NTCA). Total country-wide tiger deaths in 2026 were lower than the 174 deaths recorded in 2025.",
+      "background": "The NTCA monitors tiger mortality across India's reserves to assess anti-poaching measures, territorial conflicts, and natural causes of death.",
+      "examRelevance": "Madhya Pradesh recorded the highest tiger deaths in 2026 at 65.",
+      "tags": [
+        "Tiger Deaths",
+        "NTCA",
+        "Madhya Pradesh",
+        "Environment"
+      ],
+      "source": {
+        "title": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
+        "url": "https://www.thehindu.com/news/national//article71875600.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q7",
+      "question": "Which ministry suspended the Boxing Federation of India and the Indian Golf Union over governance failures and infighting?",
+      "options": [
+        "Ministry of Corporate Affairs",
+        "Ministry of Home Affairs",
+        "Ministry of Law and Justice",
+        "Ministry of Youth Affairs and Sports"
+      ],
+      "answerIndex": 3,
+      "category": "Sports",
+      "explanation": "The Sports Ministry suspended the Boxing Federation of India (BFI) and the Indian Golf Union (IGU) due to persistent governance failures and infighting. The Ministry requested the Indian Olympic Association (IOA) to establish ad hoc bodies to manage their day-to-day affairs.",
+      "background": "National sports federations in India must adhere to regulatory compliance and good governance guidelines set by the Sports Code to avoid ministerial suspension.",
+      "examRelevance": "Sports Ministry suspended BFI and IGU over governance failures.",
+      "tags": [
+        "Boxing Federation of India",
+        "Indian Golf Union",
+        "Sports Ministry",
+        "Sports"
+      ],
+      "source": {
+        "title": "Boxing Federation of India, Indian Golf Union suspended by Sports Ministry over governance failures, infighting",
+        "url": "https://www.thehindu.com/sport/boxing-federation-of-india-indian-golf-union-suspended-by-sports-ministry-over-governance-failures-infighting/article71878991.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q8",
+      "question": "Which company secured a ₹162 crore operation and maintenance contract from Bharat Petroleum Corporation Limited (BPCL) for its Kochi refinery?",
+      "options": [
+        "Thermax",
+        "Ion Exchange",
+        "Larsen & Toubro",
+        "NCC Limited"
+      ],
+      "answerIndex": 1,
+      "category": "Economy & Business",
+      "explanation": "Ion Exchange secured a ₹162 crore operation and maintenance (O&M) contract from BPCL for a period of five years. The contract covers the Reverse Osmosis De-mineralisation (RODM) plant, condensate polishing unit, and DM plant at the BPCL Kochi refinery.",
+      "background": "Water treatment and environmental solutions companies like Ion Exchange manage crucial utility infrastructure for major public sector oil refineries.",
+      "examRelevance": "Ion Exchange bagged ₹162 crore BPCL O&M order for Kochi refinery.",
+      "tags": [
+        "Ion Exchange",
+        "BPCL",
+        "Kochi Refinery",
+        "Business"
+      ],
+      "source": {
+        "title": "Ion Exchange shares gain 3% after bagging Rs 162 crore BPCL O M order",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/ion-exchange-shares-gain-3-after-bagging-rs-162-crore-bpcl-om-order/articleshow/137218124.cms"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q9",
+      "question": "The Trinamool Congress (TMC), which faced internal rebellions around its 29th foundation day, was originally set up by Mamata Banerjee on which date?",
+      "options": [
+        "November 2, 1999",
+        "December 15, 1995",
+        "January 1, 1998",
+        "January 26, 2001"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Trinamool Congress was set up by Mamata Banerjee on January 1, 1998. Marking its 29th year, the party faced political challenges with multiple factions observing foundation day events amidst growing internal dissension.",
+      "background": "TMC split away from the Indian National Congress in West Bengal following political differences, emerging as a dominant regional force in the state.",
+      "examRelevance": "Trinamool Congress was founded by Mamata Banerjee on January 1, 1998.",
+      "tags": [
+        "Trinamool Congress",
+        "Mamata Banerjee",
+        "West Bengal",
+        "Polity"
+      ],
+      "source": {
+        "title": "Trinamool’s symbol wars to dominate Bengal politics in 2027",
+        "url": "https://www.thehindu.com/news/national/west-bengal/trinamools-symbol-wars-to-dominate-bengal-politics-in-2027/article71877054.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q10",
+      "question": "What is the revised prosecution threshold under the newly assented GST legislation which also scraps arrest powers of tax officers?",
+      "options": [
+        "₹5 crore",
+        "₹2 crore",
+        "₹1 crore",
+        "₹10 crore"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The GST legislation that received presidential assent scraps the arrest powers of tax officers, raises the prosecution threshold to ₹5 crore, and imposes a minimum cap of ₹10,000 for issuing show-cause notices.",
+      "background": "These amendments aim to ease compliance burdens for businesses and rationalize penal provisions under India's indirect tax framework.",
+      "examRelevance": "GST legislation prosecution threshold raised to ₹5 crore while scrapping arrest powers.",
+      "tags": [
+        "GST Legislation",
+        "Presidential Assent",
+        "Tax Reforms",
+        "Polity"
+      ],
+      "source": {
+        "title": "GST legislation gets Presidential assent, scraps arrest powers of tax officers",
+        "url": "https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q11",
+      "question": "Which city's district administration and police managed rescue efforts following a severe avalanche in the Gurez sector?",
+      "options": [
+        "Bandipora",
+        "Kupwara",
+        "Anantnag",
+        "Baramulla"
+      ],
+      "answerIndex": 0,
+      "category": "Miscellaneous",
+      "explanation": "The Gurez sector, located in the Bandipora district of Jammu and Kashmir, witnessed a major avalanche that prompted immediate rescue operations by the Army and civil administration, airlifting dozens of people.",
+      "background": "High-altitude regions in Kashmir frequently experience heavy winter snowfalls, triggering avalanche warnings and isolation of remote sectors like Gurez.",
+      "examRelevance": "Gurez sector avalanche rescue operations carried out in Bandipora district, J&K.",
+      "tags": [
+        "Gurez Avalanche",
+        "Bandipora",
+        "Jammu and Kashmir",
+        "Rescue Operations"
+      ],
+      "source": {
+        "title": "J&K avalanche LIVE updates: Army airlifts 75 people from avalanche-hit Gurez sector; 107 rescued",
+        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q12",
+      "question": "Which state government notified that a 15-day notice is now mandatory before the removal of immovable encroachments on public streets, waterbodies, and municipal lands?",
+      "options": [
+        "Kerala",
+        "Andhra Pradesh",
+        "Karnataka",
+        "Tamil Nadu"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The Tamil Nadu government issued a circular making a 15-day notice mandatory prior to the removal of immovable encroachments. Violators can face imprisonment of up to three years and fines up to ₹50,000.",
+      "background": "Encroachment removal regulations are tightened periodically by state municipal administrations to clear public rights-of-way and protect natural water bodies.",
+      "examRelevance": "Tamil Nadu made 15-day notice mandatory before removing immovable encroachments.",
+      "tags": [
+        "Tamil Nadu",
+        "Encroachments",
+        "Municipal Law",
+        "Governance"
+      ],
+      "source": {
+        "title": "15-day notice mandatory before removal of immovable encroachments in Tamil Nadu",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/15-day-notice-mandatory-before-removal-of-immovable-encroachments-in-tamil-nadu/article71878820.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q13",
+      "question": "The Ministry of Information and Broadcasting revoked the broadcasting licence of which television channel following complaints of unauthorised licence transfers?",
+      "options": [
+        "Asianet News",
+        "Reporter TV",
+        "Manorama News",
+        "MediaOne TV"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The Ministry of Information and Broadcasting revoked the broadcasting licence of Reporter TV. The action followed legal petitions and complaints filed by Kitex Group Managing Director Sabu M. Jacob regarding unauthorised licence transfers.",
+      "background": "Broadcasting regulations in India strictly govern corporate ownership and license transfers under the framework overseen by the Ministry of Information and Broadcasting.",
+      "examRelevance": "MIB revoked the broadcasting licence of Reporter TV.",
+      "tags": [
+        "Reporter TV",
+        "Broadcasting Licence",
+        "MIB",
+        "Kerala"
+      ],
+      "source": {
+        "title": "Ministry of Information and Broadcasting revokes broadcasting licence of Reporter TV",
+        "url": "https://www.thehindu.com/news/national/kerala/ministry-of-information-and-broadcasting-revokes-broadcasting-licence-of-reporter-tv/article71877651.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q14",
+      "question": "Which state government gave administrative sanction for ₹555 crore to upgrade model schools in 10 districts into 'Perunthalaivar Kamarajar School of Excellence'?",
+      "options": [
+        "Tamil Nadu",
+        "Odisha",
+        "Kerala",
+        "Puducherry"
+      ],
+      "answerIndex": 0,
+      "category": "Schemes & Projects",
+      "explanation": "The Tamil Nadu government gave administrative sanction for ₹555 crore in the first phase of a scheme to upgrade model schools in 10 districts into the Perunthalaivar Kamarajar School of Excellence.",
+      "background": "State-level schools of excellence schemes focus on upgrading infrastructure, digital labs, and advanced learning facilities to match global educational standards in government institutions.",
+      "examRelevance": "Tamil Nadu sanctioned ₹555 crore to upgrade model schools to Perunthalaivar Kamarajar School of Excellence.",
+      "tags": [
+        "Tamil Nadu",
+        "School of Excellence",
+        "Education",
+        "Schemes"
+      ],
+      "source": {
+        "title": "Tamil Nadu govt. model schools in 10 districts to be upgraded as Perunthalaivar Kamarajar School of Excellence",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-model-schools-in-10-districts-to-be-upgraded-as-perunthalaivar-kamarajar-school-of-excellence/article71879285.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q15",
+      "question": "Which institution signed a deal with HYDRAA in Telangana for the identification, documentation, and heritage conservation of old water structures?",
+      "options": [
+        "Indian Institute of Technology (IIT) Hyderabad",
+        "Osmania University",
+        "Administrative Staff College of India (ASCI)",
+        "National Institute of Urban Management (NIUM)"
+      ],
+      "answerIndex": 3,
+      "category": "Environment",
+      "explanation": "The National Institute of Urban Management (NIUM) and the Disaster Response and Assets Monitoring Protection Agency (HYDRAA) signed an agreement to protect heritage water structures through hydrological revival and heritage documentation.",
+      "background": "Urban water bodies management and protection have gained immense administrative priority in metropolitan hubs like Hyderabad to prevent ecological degradation.",
+      "examRelevance": "NIUM and HYDRAA signed an agreement to protect heritage water structures.",
+      "tags": [
+        "NIUM",
+        "HYDRAA",
+        "Water Structures",
+        "Telangana"
+      ],
+      "source": {
+        "title": "NIUM, HYDRAA sign deal to protect heritage water structures",
+        "url": "https://www.thehindu.com/news/national/telangana/nium-hydraa-sign-deal-to-protect-heritage-water-structures/article71877162.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q16",
+      "question": "According to reports, what penalty are City Gas Distribution (CGD) entities required to pay for every domestic piped natural gas connection short of the stipulated target?",
+      "options": [
+        "₹250",
+        "₹1,000",
+        "₹500",
+        "₹750"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "City Gas Distribution (CGD) entities are mandated to pay a penalty of ₹750 for every domestic piped natural gas (D-PNG) connection falling short of the stipulated rollout targets. India had roughly 1.8 crore D-PNG connection households as of late 2026.",
+      "background": "The Petroleum and Natural Gas Regulatory Board (PNGRB) sets strict minimum work program targets for authorized entities expanding city gas networks across India.",
+      "examRelevance": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of target.",
+      "tags": [
+        "CGD",
+        "Piped Natural Gas",
+        "PNGRB",
+        "Economy"
+      ],
+      "source": {
+        "title": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of stipulated target",
+        "url": "https://www.thehindu.com/business/Industry/cgds-to-pay-750-penalty-for-every-domestic-piped-gas-connection-short-of-stipulated-target/article71879191.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q17",
+      "question": "Which two newly discovered Indian plant species were highlighted in botanical reports from Idukki and Tawang respectively?",
+      "options": [
+        "Rhododendron arboreum and Nelumbo nucifera",
+        "Cyananthus hookeri and Sonerila roxburghii",
+        "Dendrobium nobile and Bauhinia variegata",
+        "Hedychium coronarium and Impatiens balsamina"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "Botanical explorations highlighted two new Indian plant discoveries: Cyananthus hookeri, a pink blossom from Idukki, and Sonerila roxburghii, a purple-blue discovery from Tawang.",
+      "background": "Biodiversity documentation across the Western Ghats (Idukki) and the Eastern Himalayas (Tawang) continually reveals novel endemic flora species.",
+      "examRelevance": "Cyananthus hookeri (Idukki) and Sonerila roxburghii (Tawang) are new Indian plant discoveries.",
+      "tags": [
+        "Cyananthus hookeri",
+        "Sonerila roxburghii",
+        "Botany",
+        "Science & Tech"
+      ],
+      "source": {
+        "title": "India’s newest blooms: Cyananthus hookeri and Sonerila roxburghii",
+        "url": "https://www.thehindu.com/sci-tech/energy-and-environment/india-new-flowers-cyananthus-hookeri-sonerila-roxburghii-idukki-tawang-wild-again-2027/article71864060.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q18",
+      "question": "Tamil Nadu Chief Minister MK Stalin wrote to Prime Minister Narendra Modi seeking immediate Central drought relief assistance of how much amount in the first phase?",
+      "options": [
+        "₹5,000 crore",
+        "₹8,000 crore",
+        "₹3,500 crore",
+        "₹10,000 crore"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "Tamil Nadu Chief Minister wrote to Prime Minister Narendra Modi seeking ₹8,000 crore in Central financial aid in the first phase to tackle drought conditions, while also requesting an Inter-Ministerial Central Team visit.",
+      "background": "States experiencing acute monsoon deficits or agricultural distress seek assistance from the National Disaster Response Fund (NDRF) based on central assessment team evaluations.",
+      "examRelevance": "Tamil Nadu CM sought ₹8,000 crore Central aid in the first phase for drought relief.",
+      "tags": [
+        "Tamil Nadu",
+        "Drought Relief",
+        "Central Aid",
+        "Schemes"
+      ],
+      "source": {
+        "title": "Tamil Nadu drought relief: CM Vijay writes to PM Modi seeking ₹8,000 crore Central aid in first phase",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-drought-relief-cm-vijay-writes-to-pm-modi-seeking-8000-crore-central-aid-in-first-phase/article71879048.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q19",
+      "question": "What milestone does January 1, 2027 mark regarding Dr B.R. Ambedkar in connection with the Koregaon Bhima war memorial?",
+      "options": [
+        "Centenary of Dr B.R. Ambedkar’s historic visit to the Vijay Stambh",
+        "Golden jubilee of the Ambedkar memorial foundation",
+        "125th birth anniversary celebration",
+        "Centenary of the drafting of the Constitution"
+      ],
+      "answerIndex": 0,
+      "category": "Art & Culture",
+      "explanation": "January 1, 2027 marked the centenary of Dr B.R. Ambedkar’s historic visit to the Vijay Stambh at Koregaon Bhima on January 1, 1927, drawing leaders to pay floral tributes at the war memorial.",
+      "background": "Dr. Ambedkar's annual visits to the Vijay Stambh began in 1927 to honor the Mahar soldiers who fought in the historic 1818 Battle of Koregaon.",
+      "examRelevance": "January 1, 2027 marks the centenary of Dr B.R. Ambedkar’s historic visit to Vijay Stambh.",
+      "tags": [
+        "Koregaon Bhima",
+        "Vijay Stambh",
+        "Dr B.R. Ambedkar",
+        "History"
+      ],
+      "source": {
+        "title": "Sunetra Pawar, Prakash Ambedkar pay tributes at Koregaon Bhima war memorial",
+        "url": "https://www.thehindu.com/news/national/maharashtra/sunetra-pawar-prakash-ambedkar-pay-tributes-at-koregaon-bhima-war-memorial/article71879189.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q20",
+      "question": "Which company raised ₹444 crore from existing investors through a pre-IPO placement, leading to a dip in rival Swiggy's share price?",
+      "options": [
+        "BigBasket",
+        "Blinkit",
+        "Instamart",
+        "Zepto"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "Quick commerce major Zepto secured ₹444 crore from existing investors including Nexus Venture Partners, General Catalyst, Lightspeed, and Glade Brook Capital as part of its pre-IPO placement.",
+      "background": "The quick commerce sector in India is witnessing intense competition and capital raising rounds ahead of planned initial public offerings (IPOs) by major players.",
+      "examRelevance": "Zepto raised ₹444 crore in a pre-IPO placement.",
+      "tags": [
+        "Zepto",
+        "Swiggy",
+        "IPO",
+        "Quick Commerce"
+      ],
+      "source": {
+        "title": "Swiggy shares crash over 8% after rival Zepto raises Rs 444 crore as company eyes IPO. Buy the dip?",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-shares-crash-over-8-after-rival-zepto-raises-rs-444-crore-as-company-eyes-ipo-buy-the-dip/articleshow/137218820.cms"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q21",
+      "question": "Which fuel's price was cut by ₹19.68 per litre in January 2027, marking the second consecutive monthly reduction?",
+      "options": [
+        "Aviation Turbine Fuel (ATF)",
+        "Domestic LPG",
+        "Petrol",
+        "Diesel"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Aviation Turbine Fuel (ATF) prices were cut by ₹19.68 per litre, following an earlier reduction of ₹23.5 a litre on December 1, 2026. Prices for petrol, diesel, and LPG remained unchanged.",
+      "background": "ATF prices are revised on the 1st of every month based on international crude oil averages and foreign exchange rates.",
+      "examRelevance": "ATF prices reduced by ₹19.68 per litre in January 2027.",
+      "tags": [
+        "ATF",
+        "Fuel Prices",
+        "Economy",
+        "Aviation"
+      ],
+      "source": {
+        "title": "ATF prices cut ₹19.68/litre; petrol, diesel and LPG remain unchanged",
+        "url": "https://www.thehindu.com/business/Economy/atf-price-cut-no-change-in-lpg-rates/article71878892.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q22",
+      "question": "The newly notified Telecommunications (Television, Radio and Associated Services) Rules, 2026 cover which of the following broadcasting scopes?",
+      "options": [
+        "Only direct-to-home (DTH) and community radio operators",
+        "Internet service providers and satellite broadband providers exclusively",
+        "Television channels, teleport, DTH, HITS, IPTV, and private/community radio",
+        "Cellular mobile networks and domestic landline telecom operators"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Government notified the Telecommunications (Television, Radio and Associated Services) Rules, 2026, whose scope encompasses television channels, teleports, DTH, HITS, IPTV, television news agencies, private radio, and community radio.",
+      "background": "These rules provide the updated regulatory architecture under the overarching telecommunications legal framework for broadcasting services in India.",
+      "examRelevance": "Government notified Telecommunications (Television, Radio and Associated Services) Rules, 2026.",
+      "tags": [
+        "Telecom Rules",
+        "Broadcasting",
+        "DTH",
+        "Governance"
+      ],
+      "source": {
+        "title": "Government notifies Telecommunications (Television, Radio and Associated Services) Rules, 2026",
+        "url": "https://www.thehindu.com/news/national/government-notifies-telecommunications-television-radio-and-associated-services-rules-2026/article71879445.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q23",
+      "question": "Who is the Chief Technology Officer (CTO) of Anthropic who apologised for the company's handling of recent data privacy incidents and vendor ties?",
+      "options": [
+        "Sundar Pichai",
+        "Satya Nadella",
+        "Arvind Krishna",
+        "Rahul Patil"
+      ],
+      "answerIndex": 3,
+      "category": "Science & Tech",
+      "explanation": "Anthropic CTO Rahul Patil apologised for the company's handling of privacy incidents and notification delays, announcing that Anthropic would audit its data practices and vendor ties.",
+      "background": "AI companies face rigorous scrutiny regarding data governance, user privacy compliance, and third-party vendor security practices.",
+      "examRelevance": "Rahul Patil is the CTO of Anthropic who issued apologies regarding privacy incident handling.",
+      "tags": [
+        "Anthropic",
+        "Rahul Patil",
+        "AI",
+        "Data Privacy"
+      ],
+      "source": {
+        "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+        "url": "https://www.thehindu.com/sci-tech/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71879385.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q24",
+      "question": "Which Indian state reported that crimes fell by 29.23% in 2026, according to the district Superintendent of Police?",
+      "options": [
+        "Andhra Pradesh (Bapatla district)",
+        "Karnataka (Kodagu district)",
+        "Tamil Nadu (Salem district)",
+        "Kerala (Kannur district)"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "In Bapatla district, overall crimes fell by 29.23% in 2026, while cybercrimes rose, according to the district Superintendent of Police. Crimes against women fell by 22.6% and road deaths dropped by 13.97%.",
+      "background": "District-level annual crime reviews help local police forces assess law enforcement effectiveness, traffic safety interventions, and emerging cyber threats.",
+      "examRelevance": "Bapatla district crimes fell 29.23% in 2026 according to the SP.",
+      "tags": [
+        "Bapatla",
+        "Crime Statistics",
+        "Andhra Pradesh",
+        "Police"
+      ],
+      "source": {
+        "title": "Crimes in Bapatla district fall 29.23% in 2026 while cybercrime cases rise, says SP",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/crimes-in-bapatla-district-fall-2923-in-2026-while-cybercrime-cases-rise-says-sp/article71876194.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q25",
+      "question": "What milestone did JSW MG Motor India report for its December wholesales?",
+      "options": [
+        "A 54% growth with record 10,028 units",
+        "A 35% growth with 7,500 units",
+        "A 60% growth with 12,100 units",
+        "A 42% growth with 8,900 units"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "JSW MG Motor India reported a 54% growth in wholesales, reaching a record 10,028 units in December.",
+      "background": "Strategic joint ventures and new EV/SUV launches have propelled monthly sales growth for several major Indian automotive manufacturers.",
+      "examRelevance": "JSW MG Motor India wholesales rose 54% to a record 10,028 units in December.",
+      "tags": [
+        "JSW MG Motor",
+        "Auto Wholesales",
+        "December Sales",
+        "Business"
+      ],
+      "source": {
+        "title": "JSW MG Motor India reports 54% growth in Dec",
+        "url": "https://economictimes.indiatimes.com/industry/auto/auto-news/jsw-mg-motor-india-wholesales-rise-54-to-record-10028-units-in-december/articleshow/137218854.cms"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q26",
+      "question": "Which prominent political leader was admitted to a south Mumbai hospital for follow-up tests, having previously been treated for dehydration?",
+      "options": [
+        "Sharad Pawar",
+        "Nana Patole",
+        "Eknath Shinde",
+        "Uddhav Thackeray"
+      ],
+      "answerIndex": 0,
+      "category": "Obituaries",
+      "explanation": "Veteran leader and former Union minister Sharad Pawar was admitted to a south Mumbai hospital for follow-up health tests, as confirmed by MP Supriya Sule, following an earlier hospitalization for dehydration.",
+      "background": "Senior national political figures often undergo scheduled medical evaluations and post-treatment monitoring at premier Mumbai healthcare facilities.",
+      "examRelevance": "Sharad Pawar hospitalized in Mumbai for medical follow-up tests.",
+      "tags": [
+        "Sharad Pawar",
+        "Mumbai Hospital",
+        "Health",
+        "Politics"
+      ],
+      "source": {
+        "title": "Sharad Pawar admitted to south Mumbai hospital for follow-up tests: Supriya Sule",
+        "url": "https://www.thehindu.com/news/cities/mumbai/sharad-pawar-hospitalised-mumbai-supriya-sule-updates/article71879458.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q27",
+      "question": "According to the MeT Office in Chandigarh, which location in Punjab recorded the lowest temperature at 1.2°C during cold wave conditions?",
+      "options": [
+        "Patiala",
+        "Faridkot",
+        "Ludhiana",
+        "Amritsar"
+      ],
+      "answerIndex": 1,
+      "category": "Environment",
+      "explanation": "Faridkot reeled at a bone-chilling 1.2°C, emerging as the coldest place in Punjab, while Amritsar recorded a low of 3.9°C amidst intense cold weather prevailing across Punjab and Haryana.",
+      "background": "North-west India frequently experiences severe winter cold waves and dense fog conditions during late December and early January due to western disturbances and northern winds.",
+      "examRelevance": "Faridkot recorded a low of 1.2°C during cold weather conditions in Punjab.",
+      "tags": [
+        "Faridkot",
+        "Cold Wave",
+        "Punjab",
+        "Weather"
+      ],
+      "source": {
+        "title": "Cold weather prevails in Punjab and Haryana; Faridkot reels at 1.2°C",
+        "url": "https://www.thehindu.com/news/national/punjab/cold-weather-prevails-in-punjab-and-haryana-faridkot-reels-at-12c/article71879343.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q28",
+      "question": "Which company's new Duster model accounted for about 31% of its December wholesales?",
+      "options": [
+        "Volkswagen India",
+        "Skoda Auto India",
+        "Renault India",
+        "Kia India"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "Renault India reported robust sales figures for December, noting that the newly introduced Duster accounted for 1,965 units, or roughly 31% of its total monthly wholesales.",
+      "background": "The relaunch and performance of iconic SUV nameplates play a crucial role in reviving brand market share in the fiercely competitive Indian compact utility vehicle segment.",
+      "examRelevance": "New Duster accounted for 31% of Renault India's December wholesales.",
+      "tags": [
+        "Renault Duster",
+        "Renault India",
+        "Automobile",
+        "Business"
+      ],
+      "source": {
+        "title": "Renault India’s 2026 wholesales hit 3-yr high",
+        "url": "https://economictimes.indiatimes.com/industry/auto/auto-news/renault-indias-2026-wholesales-hit-three-year-high-rise-26-9-to-48307-units/articleshow/137219442.cms"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q29",
+      "question": "What is the primary focus of the mixed-media picture book titled 'The Lost Snow Leopard'?",
+      "options": [
+        "A historical account of wildlife photography in the Nilgiris",
+        "An exploration of marine ecosystems in the Arabian Sea",
+        "A story of conservation in Jammu and Kashmir",
+        "A botanical survey of rare alpine flora in Sikkim"
+      ],
+      "answerIndex": 2,
+      "category": "Books & Authors",
+      "explanation": "'The Lost Snow Leopard' is a mixed-media picture book that tells a compelling story of wildlife conservation set in the Himalayan landscape of Jammu and Kashmir.",
+      "background": "Children's literature and illustrated picture books are increasingly utilized to foster environmental awareness and snow leopard conservation consciousness in Himalayan regions.",
+      "examRelevance": "'The Lost Snow Leopard' is a mixed-media picture book about conservation in Jammu and Kashmir.",
+      "tags": [
+        "The Lost Snow Leopard",
+        "Books",
+        "Conservation",
+        "Jammu and Kashmir"
+      ],
+      "source": {
+        "title": "Review | ‘The Lost Snow Leopard’ will make you fall in love with the Himalayan landscape",
+        "url": "https://www.thehindu.com/books/books-reviews/the-lost-snow-leopard-picture-book-kashmir-munib-khanyari/article71864796.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-01-q30",
+      "question": "Which prominent quick-service food item topped Swiggy's New Year's Eve 2027 delivery orders across India with 5.2 lakh plates ordered?",
+      "options": [
+        "Pizzas",
+        "Burgers",
+        "Momos",
+        "Biryani"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "According to Swiggy's New Year's Eve 2027 report, India ordered 5.2 lakh plates of biryani alongside 3.2 lakh cakes, highlighting massive festive food delivery surges.",
+      "background": "Festive season delivery platform statistics offer granular insights into consumer spending habits and urban metropolitan culinary preferences on celebratory nights.",
+      "examRelevance": "Swiggy users ordered 5.2 lakh plates of biryani on New Year's Eve 2027.",
+      "tags": [
+        "Swiggy",
+        "Biryani",
+        "New Year 2027",
+        "Consumer Trends"
+      ],
+      "source": {
+        "title": "Swiggy NYE 2027: 5.2 lakh biryanis ordered",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/swiggy-new-year-2027-report-india-orders-5-2-lakh-plates-of-biryani-and-3-2-lakh-cakes-mumbai-customer-orders-170-burgers-kolkata-user-spends-19876-on-biryani/articleshow/137218987.cms"
+      }
+    }
+  ]
+}
