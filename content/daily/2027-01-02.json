@@ -1,0 +1,758 @@
+{
+  "id": "daily-2027-01-02",
+  "type": "daily",
+  "date": "2027-01-02",
+  "title": "Current Affairs — 02 Jan 2027",
+  "questionCount": 30,
+  "questions": [
+    {
+      "id": "daily-2027-01-02-q1",
+      "question": "According to the National Crisis Management Plan for Drought prepared by the relevant ministry, who bears the primary responsibility of managing drought in States?",
+      "options": [
+        "Union Ministry of Agriculture",
+        "District Collectorate",
+        "National Disaster Management Authority",
+        "State Governments"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "According to the National Crisis Management Plan for Drought prepared by the Ministry in 2026, the primary responsibility of managing drought is vested in the State Governments.",
+      "background": "The National Crisis Management Plan outlines responsibilities and standard operating procedures for crisis management across various natural disasters, emphasizing federal division of powers.",
+      "examRelevance": "Primary responsibility of managing drought rests with State Governments as per National Crisis Management Plan.",
+      "tags": [
+        "Drought",
+        "Crisis Management",
+        "State Governments"
+      ],
+      "source": {
+        "title": "What are the mitigation plans for drought-hit States? | Explained",
+        "url": "https://www.thehindu.com/news/national/what-are-the-mitigation-plans-for-drought-hit-states-explained/article71882667.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q2",
+      "question": "Which Indian State recorded the highest number of tiger deaths in the year 2026 at 65?",
+      "options": [
+        "Tamil Nadu",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Karnataka"
+      ],
+      "answerIndex": 1,
+      "category": "Environment",
+      "explanation": "Madhya Pradesh recorded the highest number of tiger deaths in 2026 at 65, followed by Maharashtra and Tamil Nadu, according to data from the National Tiger Conservation Authority (NTCA).",
+      "background": "The tiger mortality data for 2026 across the entire country shows a decline compared to the 174 deaths recorded in 2025.",
+      "examRelevance": "Madhya Pradesh recorded the highest tiger deaths in 2026 with 65 fatalities.",
+      "tags": [
+        "Tiger Deaths",
+        "NTCA",
+        "Madhya Pradesh",
+        "Wildlife Conservation"
+      ],
+      "source": {
+        "title": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
+        "url": "https://www.thehindu.com/news/national/madhya-pradesh-records-highest-number-of-tiger-deaths-in-2026-at-65-maharashtra-tamil-nadu-follow/article71875600.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q3",
+      "question": "Who has been appointed as the new Managing Director of the Hyderabad Water Board in the January 2027 Telangana IAS reshuffle?",
+      "options": [
+        "Chandra Prakash",
+        "Chevvuru Hari Kiran",
+        "Ahmad Ahmadizadeh",
+        "RV Karnan"
+      ],
+      "answerIndex": 3,
+      "category": "Appointments",
+      "explanation": "In the major Telangana IAS transfers in January 2027, RV Karnan was appointed as the new Managing Director of the Hyderabad Water Board.",
+      "background": "Major bureaucratic reshuffles are routinely undertaken by state governments to streamline urban infrastructure and administrative governance.",
+      "examRelevance": "RV Karnan = MD of Hyderabad Water Board (Jan 2027 reshuffle).",
+      "tags": [
+        "Telangana",
+        "IAS Transfers",
+        "RV Karnan",
+        "Appointments"
+      ],
+      "source": {
+        "title": "Telangana IAS transfers Jan 2027 | Major reshuffle; RV Karnan is new MD of Hyderabad Water Board",
+        "url": "https://www.thehindu.com/news/national/telangana/telangana-ias-transfers-jan-2027-major-reshuffle-rv-karnan-is-new-md-of-hyderabad-water-board/article71882750.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q4",
+      "question": "Who has been appointed to head the newly constituted Uniform Civil Code (UCC) panel for Delhi?",
+      "options": [
+        "Justice Dipak Misra",
+        "Justice (retd.) Ranjana Prakash Desai",
+        "Justice Indu Malhotra",
+        "Justice A.K. Sikri"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "Retired Supreme Court judge Ranjana Prakash Desai has been appointed to head the Delhi UCC panel. She previously served on a similar drafting committee for Uttarakhand.",
+      "background": "Uttarakhand, Assam, and Gujarat are among the states that have taken steps toward implementing a uniform legal framework.",
+      "examRelevance": "Justice (retd.) Ranjana Prakash Desai heads the Delhi UCC panel.",
+      "tags": [
+        "UCC",
+        "Delhi",
+        "Ranjana Prakash Desai",
+        "Polity"
+      ],
+      "source": {
+        "title": "Retired SC judge Ranjana Prakash Desai to head Delhi UCC panel",
+        "url": "https://www.thehindu.com/news/cities/Delhi/retired-sc-judge-ranjana-prakash-desai-to-head-delhi-ucc-panel/article71881307.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q5",
+      "question": "January 3, 2027, marks the birth centenary of I.K. Amitha, who is best remembered as a pioneer of which Indian industry?",
+      "options": [
+        "Automobile industry",
+        "Steel industry",
+        "Watch industry",
+        "Textile industry"
+      ],
+      "answerIndex": 2,
+      "category": "Obituaries",
+      "explanation": "January 3, 2027, marks the birth centenary of late I.K. Amitha, a pioneer of the Indian watch industry who founded the HMT Watch Factory for the Government of India and set up the Hosur factory of Titan Watches.",
+      "background": "I.K. Amitha played a pivotal role in building India's early precision manufacturing and watchmaking footprint through public and private sector ventures.",
+      "examRelevance": "I.K. Amitha = Pioneer of Indian watch industry, founder of HMT Watch Factory.",
+      "tags": [
+        "I.K. Amitha",
+        "Watch Industry",
+        "HMT",
+        "Titan"
+      ],
+      "source": {
+        "title": "I.K. Amitha: The forgotten pioneer of the watch industry from Karnataka",
+        "url": "https://www.thehindu.com/news/cities/bangalore/ik-amitha-the-forgotten-pioneer-of-the-watch-industry-from-karnataka/article71882711.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q6",
+      "question": "Which state government launched the 'Praja Balam' programme aimed at mitigating drought impact and ensuring water security?",
+      "options": [
+        "Madhya Pradesh",
+        "Karnataka",
+        "Telangana",
+        "Maharashtra"
+      ],
+      "answerIndex": 2,
+      "category": "Schemes & Projects",
+      "explanation": "The Telangana Chief Minister signed the first file related to 'Praja Balam', a two-phase programme aimed at mitigating drought impact, ensuring water security, agriculture, health, and livelihood support across villages.",
+      "background": "The initiative spans from January 17 to June 12, encompassing village-wide developmental and security camps.",
+      "examRelevance": "Praja Balam programme = Telangana government's drought mitigation and rural welfare initiative.",
+      "tags": [
+        "Praja Balam",
+        "Telangana",
+        "Drought Mitigation",
+        "Schemes"
+      ],
+      "source": {
+        "title": "Telangana CM signs first file related to ‘Praja Balam’ aimed at mitigating drought impact; drive across all villages from January 17 to June 12",
+        "url": "https://www.thehindu.com/news/national/telangana/telanganas-urban-transformation-gathers-pace-with-cure-act/article71881012.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q7",
+      "question": "How much financial push has been allocated to transform Warangal into a climate-resilient 'Sponge City'?",
+      "options": [
+        "₹1,200 crore",
+        "₹8,800 crore",
+        "₹6,500 crore",
+        "₹3,900 crore"
+      ],
+      "answerIndex": 2,
+      "category": "Schemes & Projects",
+      "explanation": "Warangal is set for a ₹6,500-crore push to transform into a 'Sponge City' by drawing on ancient Kakatiya water conservation practices to absorb rain, prevent flooding, and recycle wastewater.",
+      "background": "The initiative includes four major projects to rejuvenate tanks, restore historic moats around Warangal Fort, and strengthen drainage systems.",
+      "examRelevance": "Warangal 'Sponge City' project outlay = ₹6,500 crore.",
+      "tags": [
+        "Warangal",
+        "Sponge City",
+        "Telangana",
+        "Urban Infrastructure"
+      ],
+      "source": {
+        "title": "₹6,500-crore push to turn Warangal into ‘Sponge City’",
+        "url": "https://www.thehindu.com/news/national/telangana/6500-crore-push-to-turn-warangal-into-sponge-city/article71880216.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q8",
+      "question": "What is the name of the operation reportedly launched by Iran following renewed military strikes by the U.S. and Israel?",
+      "options": [
+        "Operation Desert Shield",
+        "Operation Manifest Triumph",
+        "Operation Iron Dome",
+        "Operation Epic Resolve"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Following renewed U.S.-Israel strikes, Iran announced the launch of 'Operation Manifest Triumph' as part of its cross-border counter-response.",
+      "background": "West Asia tensions escalated sharply with joint military campaigns targeting critical infrastructure and senior officials.",
+      "examRelevance": "Operation Manifest Triumph = Iran's military counter-operation.",
+      "tags": [
+        "Iran",
+        "Operation Manifest Triumph",
+        "West Asia",
+        "International Relations"
+      ],
+      "source": {
+        "title": "Iran launches 'Operation Manifest Triumph'",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/iran-launchs-operation-manifest-triumph-following-us-israel-strikes-declares-cross-border-war/articleshow/137240493.cms"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q9",
+      "question": "Which country recorded its highest-ever foreign tourist arrivals in 2026, with Indian nationals topping the list?",
+      "options": [
+        "Bhutan",
+        "Nepal",
+        "Maldives",
+        "Sri Lanka"
+      ],
+      "answerIndex": 1,
+      "category": "International",
+      "explanation": "Nepal recorded its highest-ever foreign tourist arrivals in the year 2026, with Indian nationals accounting for the largest share of visitors.",
+      "background": "Tourism remains a vital economic driver for Himalayan nations, with regional travel corridors strengthening bilateral footfalls.",
+      "examRelevance": "Nepal recorded highest-ever foreign tourist arrivals in 2026, topped by Indians.",
+      "tags": [
+        "Nepal",
+        "Tourism",
+        "Foreign Arrivals",
+        "International"
+      ],
+      "source": {
+        "title": "Nepal records highest-ever foreign tourist arrivals in 2026, Indians top list",
+        "url": "https://www.thehindu.com/news/international/nepal-records-highest-ever-foreign-tourist-arrivals-in-2026-indians-top-list/article71882776.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q10",
+      "question": "What is the weight of the massive non-nuclear destructive munition—referred to as the 'mother of all bombs'—reportedly used by the U.S. military against Iran?",
+      "options": [
+        "21,000 pounds",
+        "30,000 pounds",
+        "10,000 pounds",
+        "15,000 pounds"
+      ],
+      "answerIndex": 0,
+      "category": "Defence",
+      "explanation": "The 21,000-pound munition is considered the most powerful non-nuclear bomb in the U.S. military arsenal and is typically carried by C-130 cargo aircraft.",
+      "background": "The use of massive ordnance highlights the intensity of the strategic military escalation in West Asia.",
+      "examRelevance": "Mother of all bombs (MOAB) weight = 21,000 pounds.",
+      "tags": [
+        "MOAB",
+        "US Military",
+        "Defence",
+        "Iran Conflict"
+      ],
+      "source": {
+        "title": "A look at ‘mother of all bombs’ that U.S. Military says it used against Iran",
+        "url": "https://www.thehindu.com/news/international/a-look-at-mother-of-all-bombs-that-us-military-says-it-used-against-iran/article71882658.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q11",
+      "question": "Saeed Jalili, who was reportedly killed in recent U.S.-Israel strikes, previously served in which prominent official capacity for Iran?",
+      "options": [
+        "Nuclear negotiator and Supreme National Security Council representative",
+        "Foreign Minister",
+        "Defense Minister",
+        "Central Bank Governor"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "Saeed Jalili, former nuclear negotiator and representative of Supreme Leader Mojtaba Khamenei on the Supreme National Security Council, was reported killed in U.S.-Israel strikes.",
+      "background": "His death marks a significant escalation in targeted operations against high-ranking Iranian political and security figures.",
+      "examRelevance": "Saeed Jalili = Former Iranian nuclear negotiator and security council official.",
+      "tags": [
+        "Saeed Jalili",
+        "Iran",
+        "International",
+        "Obituaries"
+      ],
+      "source": {
+        "title": "Iran says ex-nuclear negotiator Saeed Jalili killed in U.S.-Israel strikes",
+        "url": "https://www.thehindu.com/news/international/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes/article71882589.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q12",
+      "question": "Under which legislation has the Enforcement Directorate (ED) attached nearly ₹37-crore assets in an Arunachal Pradesh fisheries department fund scam?",
+      "options": [
+        "Unlawful Activities Prevention Act, 1967",
+        "Foreign Exchange Management Act, 1999",
+        "Prevention of Money Laundering Act (PMLA), 2002",
+        "Central Vigilance Commission Act, 2003"
+      ],
+      "answerIndex": 2,
+      "category": "Polity & Governance",
+      "explanation": "The Enforcement Directorate's Itanagar sub-zonal office attached nearly ₹37 crore in assets under the provisions of the Prevention of Money Laundering Act (PMLA), 2002.",
+      "background": "Financial irregularities and fund misappropriation in state departments are investigated and prosecuted under the PMLA to attach proceeds of crime.",
+      "examRelevance": "Arunachal Pradesh fisheries scam assets attached under PMLA, 2002.",
+      "tags": [
+        "Enforcement Directorate",
+        "PMLA",
+        "Arunachal Pradesh",
+        "Scam"
+      ],
+      "source": {
+        "title": "Arunachal Pradesh: ED attaches nearly ₹37-crore assets in fisheries department fund scam",
+        "url": "https://www.thehindu.com/news/national/arunachal-pradesh/arunachal-pradesh-ed-attaches-nearly-37-crore-assets-in-fisheries-department-fund-scam/article71882727.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q13",
+      "question": "What is the new employment duration guaranteed under the rural employment guarantee scheme in Karnataka's Kodagu district amid drought conditions?",
+      "options": [
+        "150 days",
+        "175 days",
+        "200 days",
+        "130 days"
+      ],
+      "answerIndex": 1,
+      "category": "Schemes & Projects",
+      "explanation": "Amid severe drought conditions, the rural employment guarantee duration in Kodagu district was raised from 125 to 175 days under the VB-G RAM G scheme.",
+      "background": "Enhancing working days helps provide livelihood support and mitigate economic distress for agrarian and rural households during droughts.",
+      "examRelevance": "Rural employment guarantee in Kodagu raised from 125 to 175 days.",
+      "tags": [
+        "Employment Guarantee",
+        "Kodagu",
+        "Karnataka",
+        "Drought Relief"
+      ],
+      "source": {
+        "title": "Rural employment guarantee raised from 125 to 175 days amid drought in Kodagu district of Karnataka",
+        "url": "https://www.thehindu.com/news/national/karnataka/rural-employment-guarantee-raised-from-125-to-175-days-amid-drought-in-kodagu-district-of-karnataka/article71881142.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q14",
+      "question": "What is the percentage cap imposed by the Karnataka government on cab surge pricing across Bengaluru and surrounding limits?",
+      "options": [
+        "25%",
+        "30%",
+        "15%",
+        "20%"
+      ],
+      "answerIndex": 3,
+      "category": "Economy & Business",
+      "explanation": "The Karnataka government capped cab surge pricing at 20% and revised minimum fares across vehicle categories for taxis operating in Bengaluru and within 40 km of GBA limits.",
+      "background": "Regulatory oversight on aggregators aims to balance commuter protection with fair operational standards for transport providers.",
+      "examRelevance": "Karnataka caps cab surge pricing at 20%.",
+      "tags": [
+        "Karnataka",
+        "Cab Surge Pricing",
+        "Bengaluru",
+        "Transport Regulation"
+      ],
+      "source": {
+        "title": "Karnataka caps cab surge pricing at 20%, revises minimum fares across vehicle categories",
+        "url": "https://www.thehindu.com/news/national/karnataka/karnataka-caps-cab-surge-pricing-at-20-revises-minimum-fares-across-vehicle-categories/article71880640.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q15",
+      "question": "Which New York legislation recently took effect, requiring AI developers to report critical safety incidents within 72 hours?",
+      "options": [
+        "Artificial Intelligence Accountability Bill",
+        "Responsible AI Safety and Education Act",
+        "Tech Innovation and Safety Code",
+        "Algorithmic Transparency and Security Law"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "New York’s AI safety law took effect with the enforcement of the Responsible AI Safety and Education Act, mandating developers to report critical incidents within 72 hours.",
+      "background": "Governments globally are introducing stringent governance frameworks to monitor artificial intelligence models and mitigate systemic risks.",
+      "examRelevance": "Responsible AI Safety and Education Act = New York law requiring AI incident reporting in 72 hours.",
+      "tags": [
+        "AI Safety",
+        "New York",
+        "Technology Regulation",
+        "Legislation"
+      ],
+      "source": {
+        "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+        "url": "https://www.thehindu.com/sci-tech/technology/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/article71882555.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q16",
+      "question": "Who is the new Supreme Leader of Iran mentioned in context with the recent U.S.-Israel geopolitical conflict?",
+      "options": [
+        "Mojtaba Khamenei",
+        "Saeed Jalili",
+        "Masoud Pezeshkian",
+        "Ahmad Ahmadizadeh"
+      ],
+      "answerIndex": 0,
+      "category": "International",
+      "explanation": "Following renewed strikes by the U.S. and Israel, questions have been raised regarding the fate of Iran's new Supreme Leader, Mojtaba Khamenei.",
+      "background": "Leadership succession and geopolitical vulnerability remain central themes in ongoing West Asian conflicts.",
+      "examRelevance": "Mojtaba Khamenei = Iran's Supreme Leader referenced in recent conflict updates.",
+      "tags": [
+        "Mojtaba Khamenei",
+        "Iran",
+        "Supreme Leader",
+        "International Relations"
+      ],
+      "source": {
+        "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+        "url": "https://www.thehindu.com/news/international/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/article71882518.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q17",
+      "question": "What is the primary purpose of the newly launched mobile application by the Bangalore Metropolitan Region Development Authority (BMRDA)?",
+      "options": [
+        "To report traffic violations and congestion",
+        "To register complaints regarding municipal water supply",
+        "To book suburban train tickets across Bengaluru",
+        "To verify approved layouts, plots, and civic amenity details before purchase"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "The BMRDA launched an app enabling citizens to access layout approval details, approved layout plans, plot dimensions, developer information, and reserved civic amenity areas before purchasing land.",
+      "background": "Digital governance tools help curb unauthorized layouts and protect property buyers from fraudulent real estate developments.",
+      "examRelevance": "BMRDA app launched for verifying approved real estate layouts and plots.",
+      "tags": [
+        "BMRDA",
+        "Real Estate",
+        "Bengaluru",
+        "Mobile App"
+      ],
+      "source": {
+        "title": "BMRDA launches app to verify approved layouts, plots before purchase",
+        "url": "https://www.thehindu.com/news/national/karnataka/bmrda-launches-app-to-verify-approved-layouts-plots-before-purchase/article71880599.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q18",
+      "question": "Under which scheme did Prime Minister Narendra Modi disburse employment incentives worth around ₹3,900 crore?",
+      "options": [
+        "Aatmanirbhar Bharat Rozgar Yojana",
+        "Pradhan Mantri Shram Yogi Maandhan",
+        "Pradhan Mantri Kaushal Vikas Yojana",
+        "Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)"
+      ],
+      "answerIndex": 3,
+      "category": "Schemes & Projects",
+      "explanation": "Prime Minister Narendra Modi disbursed employment incentives worth around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY) while highlighting that trade deals expand foreign markets and domestic jobs.",
+      "background": "Employment-linked incentive frameworks encourage formal job creation and economic growth across manufacturing and service sectors.",
+      "examRelevance": "Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY) = Disbursed employment incentives worth ~₹3,900 crore.",
+      "tags": [
+        "PM-VBRY",
+        "Employment Incentives",
+        "Government Schemes",
+        "Economy"
+      ],
+      "source": {
+        "title": "India’s trade deals mean markets abroad, jobs at home: PM Modi",
+        "url": "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q19",
+      "question": "Which institution registered cases against six prison officials for an alleged ₹8.8-lakh embezzlement at Puzhal prison?",
+      "options": [
+        "Enforcement Directorate (ED)",
+        "Directorate of Vigilance and Anti-Corruption (DVAC)",
+        "State Crime Branch",
+        "Central Bureau of Investigation (CBI)"
+      ],
+      "answerIndex": 1,
+      "category": "Polity & Governance",
+      "explanation": "The Directorate of Vigilance and Anti-Corruption (DVAC) booked six prison officials for allegedly misappropriating ₹8.8 lakh by manipulating records related to essential commodity procurement for inmates at Puzhal prison.",
+      "background": "Anti-corruption agencies monitor state institutions to prevent fund mismanagement and administrative corruption.",
+      "examRelevance": "DVAC booked prison officials for embezzlement at Puzhal prison.",
+      "tags": [
+        "DVAC",
+        "Puzhal Prison",
+        "Corruption",
+        "Tamil Nadu"
+      ],
+      "source": {
+        "title": "DVAC books six prison officials for alleged ₹8.8-lakh embezzlement at Puzhal prison",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/dvac-books-six-prison-officials-for-alleged-88-lakh-embezzlement-at-puzhal-prison/article71882786.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q20",
+      "question": "What is 'Plaud', which recently informed its users about a security incident affecting some files?",
+      "options": [
+        "A cryptocurrency relay protocol platform",
+        "An automated land layout verification mobile application",
+        "A high-altitude wildlife safari tracking system",
+        "A subscription-based AI voice recorder and AI note-taker device"
+      ],
+      "answerIndex": 3,
+      "category": "Science & Tech",
+      "explanation": "Plaud is a subscription-based AI voice recorder and AI note-taker device designed to help users document and summarize calls, meetings, and other spoken interactions.",
+      "background": "AI-powered consumer hardware devices are increasingly targeted by security breaches, raising data privacy concerns.",
+      "examRelevance": "Plaud = Subscription-based AI voice recorder and note-taker device.",
+      "tags": [
+        "Plaud",
+        "AI Device",
+        "Cybersecurity",
+        "Technology"
+      ],
+      "source": {
+        "title": "Plaud informs users about hack, confirms some files were affected",
+        "url": "https://www.thehindu.com/sci-tech/technology/plaud-informs-users-about-hack-confirms-some-files-were-affected/article71882810.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q21",
+      "question": "Which protocol or service did Binance Wallet suspend following a security incident involving cross-network token swaps?",
+      "options": [
+        "Relay Protocol",
+        "Liquidity Swap Utility",
+        "Bridge Transfer Network",
+        "Cross-Chain Ledger Service"
+      ],
+      "answerIndex": 0,
+      "category": "Economy & Business",
+      "explanation": "Binance Wallet suspended its crypto relay services after a security incident. The Relay Protocol enables users to transfer and swap cryptocurrencies between different blockchain networks.",
+      "background": "Cross-chain bridges and relay protocols are frequent vectors for security exploits within the decentralized finance ecosystem.",
+      "examRelevance": "Binance Wallet suspended Relay Protocol services following a security incident.",
+      "tags": [
+        "Binance",
+        "Relay Protocol",
+        "Cryptocurrency",
+        "Security Incident"
+      ],
+      "source": {
+        "title": "Binance Wallet suspends crypto relay services after security incident",
+        "url": "https://www.thehindu.com/sci-tech/technology/binance-wallet-suspends-crypto-relay-services-after-security-incident/article71882552.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q22",
+      "question": "According to the National Tiger Conservation Authority (NTCA), tiger deaths across India in 2026 were lower than the deaths recorded in which previous year?",
+      "options": [
+        "2024",
+        "2025",
+        "2023",
+        "2022"
+      ],
+      "answerIndex": 1,
+      "category": "Environment",
+      "explanation": "The tiger deaths for the entire country in 2026 were lower than the 174 deaths recorded in 2025, with Madhya Pradesh leading the casualty tally at 65.",
+      "background": "Annual tiger mortality tracking by the NTCA provides vital metrics for assessing conservation efficacy across tiger reserves.",
+      "examRelevance": "India's tiger deaths in 2026 were lower than 174 deaths recorded in 2025.",
+      "tags": [
+        "NTCA",
+        "Tiger Mortality",
+        "Environment",
+        "Wildlife"
+      ],
+      "source": {
+        "title": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
+        "url": "https://www.thehindu.com/news/national/madhya-pradesh-records-highest-number-of-tiger-deaths-in-2026-at-65-maharashtra-tamil-nadu-follow/article71875600.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q23",
+      "question": "What is the name of the legislative act that restructured Hyderabad's civic governance as part of Telangana's urban transformation in 2026?",
+      "options": [
+        "Bharat Future City Act",
+        "Telangana Urban Infrastructure Act",
+        "Metropolitan Civic Overhaul Act",
+        "CURE Act"
+      ],
+      "answerIndex": 3,
+      "category": "Polity & Governance",
+      "explanation": "The CURE Act restructured Hyderabad's governance, marking a major milestone in Telangana's urban transformation story in 2026 alongside infrastructure expansions.",
+      "background": "Urban local body reforms are critical for managing expanding metropolitan regions and upgrading municipal service delivery.",
+      "examRelevance": "CURE Act restructured Hyderabad's governance.",
+      "tags": [
+        "CURE Act",
+        "Telangana",
+        "Hyderabad",
+        "Urban Governance"
+      ],
+      "source": {
+        "title": "Telangana’s urban transformation gathers pace with CURE Act",
+        "url": "https://www.thehindu.com/news/national/telangana/telanganas-urban-transformation-gathers-pace-with-cure-act/article71881012.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q24",
+      "question": "Which institution arrested three Union Bank of India officials in a bribery case involving a demand of ₹1 crore?",
+      "options": [
+        "Central Bureau of Investigation (CBI)",
+        "Directorate of Enforcement",
+        "Local Crime Branch",
+        "Reserve Bank of India Vigilance Cell"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "The Central Bureau of Investigation (CBI) arrested a bank manager and a credit officer of the Union Bank of India for allegedly demanding a bribe of ₹1 crore to secure the closure of a vigilance matter.",
+      "background": "Anti-corruption crackdowns by federal investigating agencies target graft within public sector banking institutions.",
+      "examRelevance": "CBI arrested Union Bank of India officials in a bribery case.",
+      "tags": [
+        "CBI",
+        "Union Bank of India",
+        "Bribery",
+        "Banking"
+      ],
+      "source": {
+        "title": "CBI arrests three Union Bank of India officials in bribery case",
+        "url": "https://www.thehindu.com/news/national/cbi-arrests-three-union-bank-of-india-officials-in-bribery-case/article71881457.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q25",
+      "question": "In which valley of Jammu and Kashmir have army rescue operations been intensified following a series of fatal avalanches?",
+      "options": [
+        "Lolab Valley",
+        "Pahalgam Valley",
+        "Gurez Valley",
+        "Nubra Valley"
+      ],
+      "answerIndex": 2,
+      "category": "Miscellaneous",
+      "explanation": "The Army and disaster response teams intensified search and rescue operations in the avalanche-hit Gurez Valley in Bandipora district, Jammu and Kashmir, where dozens of casualties and missing persons were reported.",
+      "background": "Heavy snowfall and extreme weather in high-altitude Himalayan regions frequently trigger avalanches, isolating remote settlements.",
+      "examRelevance": "Gurez Valley in J&K = Site of major avalanche rescue operations.",
+      "tags": [
+        "Avalanche",
+        "Gurez Valley",
+        "Jammu and Kashmir",
+        "Disaster Response"
+      ],
+      "source": {
+        "title": "Army intensifies rescue operations in avalanche-hit Gurez Valley in J&K",
+        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/army-intensifies-rescue-operations-in-avalanche-hit-gurez-valley-in-jk/article71882716.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q26",
+      "question": "What is the international benchmark for crude oil that experienced volatility, climbing above $100 on several occasions during 2026 amid West Asian geopolitical tensions?",
+      "options": [
+        "Dubai Crude",
+        "WTI crude",
+        "Brent crude",
+        "OPEC Basket"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "Brent crude, the international benchmark, experienced massive volatility in 2026, starting near $61 a barrel before climbing above $100 due to escalating tensions involving Israel, Iran, and the United States.",
+      "background": "Global energy markets remain highly sensitive to disruptions in West Asian shipping lanes and geopolitical conflicts.",
+      "examRelevance": "Brent crude served as the key international benchmark witnessing price surges above $100 in 2026.",
+      "tags": [
+        "Brent Crude",
+        "Energy Markets",
+        "Economy",
+        "West Asia"
+      ],
+      "source": {
+        "title": "Energy Markets in 2026: Geopolitical Shocks, Supply Disruptions and the Outlook for 2027",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/energy-markets-in-2026-geopolitical-shocks-supply-disruptions-and-the-outlook-for-2027/articleshow/137239384.cms"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q27",
+      "question": "Who is the Chief Minister of Kerala who inaugurated the 150th birth anniversary celebrations of Mannathu Padmanabhan organized by the NSS at Perunna?",
+      "options": [
+        "V. D. Satheesan",
+        "Oommen Chandy",
+        "Ramesh Chennithala",
+        "Pinarayi Vijayan"
+      ],
+      "answerIndex": 0,
+      "category": "Polity & Governance",
+      "explanation": "Chief Minister V. D. Satheesan inaugurated the 150th birth anniversary celebrations of Mannathu Padmanabhan organized by the NSS at Perunna, where discussions were held regarding Padmanabhan's vision for education.",
+      "background": "Mannathu Padmanabhan was a prominent social reformer and founder of the Nair Service Society (NSS) in Kerala.",
+      "examRelevance": "V. D. Satheesan inaugurated Mannathu Padmanabhan's 150th birth anniversary celebrations.",
+      "tags": [
+        "Mannathu Padmanabhan",
+        "NSS",
+        "Kerala",
+        "Polity"
+      ],
+      "source": {
+        "title": "Satheesan urges NSS to fulfil Mannathu Padmanabhan’s ‘last wish’ for a university",
+        "url": "https://www.thehindu.com/news/national/kerala/satheesan-urges-nss-to-fulfil-mannathu-padmanabhans-last-wish-for-a-university/article71882911.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q28",
+      "question": "According to reports surrounding the U.S.-Israel military campaign against Iran, what geological formation is cited as the complex challenge housing Iranian nuclear and military installations?",
+      "options": [
+        "Zagros Ridge",
+        "Pickaxe Mountain",
+        "Kopet-Dag Range",
+        "Alborz Massif"
+      ],
+      "answerIndex": 1,
+      "category": "Science & Tech",
+      "explanation": "The U.S. faces significant geological and technical challenges at Iran’s Pickaxe Mountain, where hardy rock formations and subterranean networks limit the effectiveness of standard bunker buster munitions.",
+      "background": "Subterranean military architecture is frequently utilized by nations to protect sensitive nuclear enrichment and centrifuge facilities from aerial bombardment.",
+      "examRelevance": "Pickaxe Mountain = Iranian location noted for subterranean installations and bunker buster challenges.",
+      "tags": [
+        "Pickaxe Mountain",
+        "Iran",
+        "Bunker Busters",
+        "Science & Tech"
+      ],
+      "source": {
+        "title": "Will Trump’s bunker buster bombs punch through Iran’s Pickaxe Mountain?",
+        "url": "https://www.thehindu.com/sci-tech/science/trump-bunker-buster-bombs-punch-through-iran-pickaxe-mountain-centrifuges/article71256189.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q29",
+      "question": "Which city's Koramangala area recorded an unprecedented footfall of 3.5 lakh people on New Year's Eve?",
+      "options": [
+        "Hyderabad",
+        "Chennai",
+        "Mumbai",
+        "Bengaluru"
+      ],
+      "answerIndex": 3,
+      "category": "Miscellaneous",
+      "explanation": "Bengaluru’s Koramangala recorded an unprecedented 3.5 lakh footfall on New Year’s Eve, with large crowds gathering around 4th B Cross Road and nearby pub zones.",
+      "background": "Major metropolitan commercial hubs witness massive public gatherings during festive and year-end celebrations, requiring extensive police deployment.",
+      "examRelevance": "Koramangala in Bengaluru recorded 3.5 lakh footfall on New Year's Eve.",
+      "tags": [
+        "Koramangala",
+        "Bengaluru",
+        "New Year Eve",
+        "Miscellaneous"
+      ],
+      "source": {
+        "title": "Bengaluru’s Koramangala records unprecedented 3.5 lakh footfall on New Year’s Eve",
+        "url": "https://www.thehindu.com/news/cities/bangalore/bengalurus-koramangala-records-unprecedented-35-lakh-footfall-on-new-years-eve/article71881340.ece"
+      }
+    },
+    {
+      "id": "daily-2027-01-02-q30",
+      "question": "What is the primary focus of Carnelian Capital's 2027 market outlook presented by Vikas Khemani regarding Indian equities?",
+      "options": [
+        "Strongly favoring IT services and telecom sectors over manufacturing",
+        "Anticipating a market contraction of 10% due to global crude price shocks",
+        "Expecting 12-15% returns supported by earnings growth and favoring pharma, financials, and manufacturing",
+        "Predicting valuation-driven returns exceeding 30% across all asset classes"
+      ],
+      "answerIndex": 2,
+      "category": "Economy & Business",
+      "explanation": "Vikas Khemani's Carnelian Capital expects Indian equities to deliver 12-15% returns in 2027, driven primarily by corporate earnings growth rather than valuations, while favoring pharma, financials, and manufacturing.",
+      "background": "Market outlook reports by financial experts provide retail and institutional investors with directional cues based on macroeconomic fundamentals.",
+      "examRelevance": "Carnelian Capital projects 12-15% returns for Indian equities in 2027, favoring pharma, financials, and manufacturing.",
+      "tags": [
+        "Carnelian Capital",
+        "Vikas Khemani",
+        "Indian Equities",
+        "Economy"
+      ],
+      "source": {
+        "title": "Vikas Khemani’s Carnelian sees 12-15% returns from Indian equities in 2027, favours pharma, financials and manufacturing",
+        "url": "https://economictimes.indiatimes.com/mf/mf-news/vikas-khemanis-carnelian-sees-12-15-returns-from-indian-equities-in-2027-favours-pharma-financials-and-manufacturing/articleshow/137239517.cms"
+      }
+    }
+  ]
+}
